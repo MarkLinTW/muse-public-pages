@@ -12194,6 +12194,1406 @@
   ],
   "foreign_net": [
    {
+    "date": "2025-10-28",
+    "value": -271.14,
+    "high": null,
+    "low": null,
+    "exact": -27113846791
+   },
+   {
+    "date": "2025-10-29",
+    "value": 71.88,
+    "high": null,
+    "low": null,
+    "exact": 7188118436
+   },
+   {
+    "date": "2025-10-30",
+    "value": 16.56,
+    "high": null,
+    "low": null,
+    "exact": 1655522597
+   },
+   {
+    "date": "2025-10-31",
+    "value": -283.97,
+    "high": null,
+    "low": null,
+    "exact": -28396614914
+   },
+   {
+    "date": "2025-11-03",
+    "value": -84.46,
+    "high": null,
+    "low": null,
+    "exact": -8445597152
+   },
+   {
+    "date": "2025-11-04",
+    "value": -76.31,
+    "high": null,
+    "low": null,
+    "exact": -7631187320
+   },
+   {
+    "date": "2025-11-05",
+    "value": -575.27,
+    "high": null,
+    "low": null,
+    "exact": -57527398939
+   },
+   {
+    "date": "2025-11-06",
+    "value": -51.61,
+    "high": null,
+    "low": null,
+    "exact": -5161228109
+   },
+   {
+    "date": "2025-11-07",
+    "value": -353.56,
+    "high": null,
+    "low": null,
+    "exact": -35356498169
+   },
+   {
+    "date": "2025-11-10",
+    "value": -52.92,
+    "high": null,
+    "low": null,
+    "exact": -5291526198
+   },
+   {
+    "date": "2025-11-11",
+    "value": -173.68,
+    "high": null,
+    "low": null,
+    "exact": -17367623754
+   },
+   {
+    "date": "2025-11-12",
+    "value": -84.84,
+    "high": null,
+    "low": null,
+    "exact": -8484304834
+   },
+   {
+    "date": "2025-11-13",
+    "value": -66.36,
+    "high": null,
+    "low": null,
+    "exact": -6635665606
+   },
+   {
+    "date": "2025-11-14",
+    "value": -603.99,
+    "high": null,
+    "low": null,
+    "exact": -60399178503
+   },
+   {
+    "date": "2025-11-17",
+    "value": 73.35,
+    "high": null,
+    "low": null,
+    "exact": 7335242780
+   },
+   {
+    "date": "2025-11-18",
+    "value": -485.38,
+    "high": null,
+    "low": null,
+    "exact": -48537891970
+   },
+   {
+    "date": "2025-11-19",
+    "value": -256.89,
+    "high": null,
+    "low": null,
+    "exact": -25689012839
+   },
+   {
+    "date": "2025-11-20",
+    "value": 131.07,
+    "high": null,
+    "low": null,
+    "exact": 13106672651
+   },
+   {
+    "date": "2025-11-21",
+    "value": -915.99,
+    "high": null,
+    "low": null,
+    "exact": -91599036019
+   },
+   {
+    "date": "2025-11-24",
+    "value": -299.56,
+    "high": null,
+    "low": null,
+    "exact": -29955849627
+   },
+   {
+    "date": "2025-11-25",
+    "value": 63.38,
+    "high": null,
+    "low": null,
+    "exact": 6338446345
+   },
+   {
+    "date": "2025-11-26",
+    "value": 124.23,
+    "high": null,
+    "low": null,
+    "exact": 12422608882
+   },
+   {
+    "date": "2025-11-27",
+    "value": 134.53,
+    "high": null,
+    "low": null,
+    "exact": 13452960146
+   },
+   {
+    "date": "2025-11-28",
+    "value": -194.7,
+    "high": null,
+    "low": null,
+    "exact": -19469555406
+   },
+   {
+    "date": "2025-12-01",
+    "value": -243.49,
+    "high": null,
+    "low": null,
+    "exact": -24349235260
+   },
+   {
+    "date": "2025-12-02",
+    "value": 135.75,
+    "high": null,
+    "low": null,
+    "exact": 13575293316
+   },
+   {
+    "date": "2025-12-03",
+    "value": 162.15,
+    "high": null,
+    "low": null,
+    "exact": 16214806020
+   },
+   {
+    "date": "2025-12-04",
+    "value": 103.46,
+    "high": null,
+    "low": null,
+    "exact": 10345999632
+   },
+   {
+    "date": "2025-12-05",
+    "value": 368.78,
+    "high": null,
+    "low": null,
+    "exact": 36878028912
+   },
+   {
+    "date": "2025-12-08",
+    "value": 140.88,
+    "high": null,
+    "low": null,
+    "exact": 14087614446
+   },
+   {
+    "date": "2025-12-09",
+    "value": -58.88,
+    "high": null,
+    "low": null,
+    "exact": -5888471251
+   },
+   {
+    "date": "2025-12-10",
+    "value": 196.07,
+    "high": null,
+    "low": null,
+    "exact": 19607451411
+   },
+   {
+    "date": "2025-12-11",
+    "value": -189.77,
+    "high": null,
+    "low": null,
+    "exact": -18976810065
+   },
+   {
+    "date": "2025-12-12",
+    "value": 166.24,
+    "high": null,
+    "low": null,
+    "exact": 16623924500
+   },
+   {
+    "date": "2025-12-15",
+    "value": -489.95,
+    "high": null,
+    "low": null,
+    "exact": -48994972132
+   },
+   {
+    "date": "2025-12-16",
+    "value": -595.01,
+    "high": null,
+    "low": null,
+    "exact": -59500908751
+   },
+   {
+    "date": "2025-12-17",
+    "value": -354.34,
+    "high": null,
+    "low": null,
+    "exact": -35433545584
+   },
+   {
+    "date": "2025-12-18",
+    "value": -268.41,
+    "high": null,
+    "low": null,
+    "exact": -26841406358
+   },
+   {
+    "date": "2025-12-19",
+    "value": -1.24,
+    "high": null,
+    "low": null,
+    "exact": -124354784
+   },
+   {
+    "date": "2025-12-22",
+    "value": 226.22,
+    "high": null,
+    "low": null,
+    "exact": 22621542928
+   },
+   {
+    "date": "2025-12-23",
+    "value": -81.75,
+    "high": null,
+    "low": null,
+    "exact": -8174762559
+   },
+   {
+    "date": "2025-12-24",
+    "value": -38.02,
+    "high": null,
+    "low": null,
+    "exact": -3801817255
+   },
+   {
+    "date": "2025-12-26",
+    "value": 84.17,
+    "high": null,
+    "low": null,
+    "exact": 8417223242
+   },
+   {
+    "date": "2025-12-29",
+    "value": 95.1,
+    "high": null,
+    "low": null,
+    "exact": 9509908064
+   },
+   {
+    "date": "2025-12-30",
+    "value": 44.72,
+    "high": null,
+    "low": null,
+    "exact": 4472379809
+   },
+   {
+    "date": "2025-12-31",
+    "value": -5.19,
+    "high": null,
+    "low": null,
+    "exact": -518748905
+   },
+   {
+    "date": "2026-01-02",
+    "value": 120.18,
+    "high": null,
+    "low": null,
+    "exact": 12017853596
+   },
+   {
+    "date": "2026-01-05",
+    "value": -76.43,
+    "high": null,
+    "low": null,
+    "exact": -7643473164
+   },
+   {
+    "date": "2026-01-06",
+    "value": 28.41,
+    "high": null,
+    "low": null,
+    "exact": 2841412934
+   },
+   {
+    "date": "2026-01-07",
+    "value": -295.1,
+    "high": null,
+    "low": null,
+    "exact": -29509905222
+   },
+   {
+    "date": "2026-01-08",
+    "value": -6.78,
+    "high": null,
+    "low": null,
+    "exact": -678489220
+   },
+   {
+    "date": "2026-01-09",
+    "value": -84.42,
+    "high": null,
+    "low": null,
+    "exact": -8442363369
+   },
+   {
+    "date": "2026-01-12",
+    "value": -121.67,
+    "high": null,
+    "low": null,
+    "exact": -12166567091
+   },
+   {
+    "date": "2026-01-13",
+    "value": 157.41,
+    "high": null,
+    "low": null,
+    "exact": 15741315371
+   },
+   {
+    "date": "2026-01-14",
+    "value": 132.83,
+    "high": null,
+    "low": null,
+    "exact": 13282502115
+   },
+   {
+    "date": "2026-01-15",
+    "value": -2.1,
+    "high": null,
+    "low": null,
+    "exact": -210224483
+   },
+   {
+    "date": "2026-01-16",
+    "value": 399.17,
+    "high": null,
+    "low": null,
+    "exact": 39916564467
+   },
+   {
+    "date": "2026-01-19",
+    "value": -277.95,
+    "high": null,
+    "low": null,
+    "exact": -27794762468
+   },
+   {
+    "date": "2026-01-20",
+    "value": -39.83,
+    "high": null,
+    "low": null,
+    "exact": -3983496875
+   },
+   {
+    "date": "2026-01-21",
+    "value": -445.68,
+    "high": null,
+    "low": null,
+    "exact": -44568289093
+   },
+   {
+    "date": "2026-01-22",
+    "value": 192.78,
+    "high": null,
+    "low": null,
+    "exact": 19278125481
+   },
+   {
+    "date": "2026-01-23",
+    "value": 232.09,
+    "high": null,
+    "low": null,
+    "exact": 23208504577
+   },
+   {
+    "date": "2026-01-26",
+    "value": -14.93,
+    "high": null,
+    "low": null,
+    "exact": -1492774680
+   },
+   {
+    "date": "2026-01-27",
+    "value": 222.79,
+    "high": null,
+    "low": null,
+    "exact": 22278875956
+   },
+   {
+    "date": "2026-01-28",
+    "value": 332.76,
+    "high": null,
+    "low": null,
+    "exact": 33275865867
+   },
+   {
+    "date": "2026-01-29",
+    "value": 146.59,
+    "high": null,
+    "low": null,
+    "exact": 14659217084
+   },
+   {
+    "date": "2026-01-30",
+    "value": -512.39,
+    "high": null,
+    "low": null,
+    "exact": -51239194984
+   },
+   {
+    "date": "2026-02-02",
+    "value": -480.5,
+    "high": null,
+    "low": null,
+    "exact": -48050347608
+   },
+   {
+    "date": "2026-02-03",
+    "value": 72.68,
+    "high": null,
+    "low": null,
+    "exact": 7267812207
+   },
+   {
+    "date": "2026-02-04",
+    "value": 120.66,
+    "high": null,
+    "low": null,
+    "exact": 12066044162
+   },
+   {
+    "date": "2026-02-05",
+    "value": -726.94,
+    "high": null,
+    "low": null,
+    "exact": -72694499199
+   },
+   {
+    "date": "2026-02-06",
+    "value": -71.53,
+    "high": null,
+    "low": null,
+    "exact": -7152994630
+   },
+   {
+    "date": "2026-02-09",
+    "value": 247.69,
+    "high": null,
+    "low": null,
+    "exact": 24768616529
+   },
+   {
+    "date": "2026-02-10",
+    "value": 557.11,
+    "high": null,
+    "low": null,
+    "exact": 55710830864
+   },
+   {
+    "date": "2026-02-11",
+    "value": 523.6,
+    "high": null,
+    "low": null,
+    "exact": 52360064736
+   },
+   {
+    "date": "2026-02-23",
+    "value": 83.52,
+    "high": null,
+    "low": null,
+    "exact": 8352180152
+   },
+   {
+    "date": "2026-02-24",
+    "value": 627.34,
+    "high": null,
+    "low": null,
+    "exact": 62733556548
+   },
+   {
+    "date": "2026-02-25",
+    "value": 411.48,
+    "high": null,
+    "low": null,
+    "exact": 41148172059
+   },
+   {
+    "date": "2026-02-26",
+    "value": -105.64,
+    "high": null,
+    "low": null,
+    "exact": -10563922762
+   },
+   {
+    "date": "2026-03-02",
+    "value": -389.89,
+    "high": null,
+    "low": null,
+    "exact": -38988677076
+   },
+   {
+    "date": "2026-03-03",
+    "value": -947.08,
+    "high": null,
+    "low": null,
+    "exact": -94708130956
+   },
+   {
+    "date": "2026-03-04",
+    "value": -966.15,
+    "high": null,
+    "low": null,
+    "exact": -96615044471
+   },
+   {
+    "date": "2026-03-05",
+    "value": -514.95,
+    "high": null,
+    "low": null,
+    "exact": -51495123598
+   },
+   {
+    "date": "2026-03-06",
+    "value": -352.36,
+    "high": null,
+    "low": null,
+    "exact": -35236485371
+   },
+   {
+    "date": "2026-03-09",
+    "value": -1208.17,
+    "high": null,
+    "low": null,
+    "exact": -120817164664
+   },
+   {
+    "date": "2026-03-10",
+    "value": -250.86,
+    "high": null,
+    "low": null,
+    "exact": -25085977065
+   },
+   {
+    "date": "2026-03-11",
+    "value": 371.81,
+    "high": null,
+    "low": null,
+    "exact": 37180947646
+   },
+   {
+    "date": "2026-03-12",
+    "value": -711.28,
+    "high": null,
+    "low": null,
+    "exact": -71127587063
+   },
+   {
+    "date": "2026-03-13",
+    "value": -580.17,
+    "high": null,
+    "low": null,
+    "exact": -58017304543
+   },
+   {
+    "date": "2026-03-16",
+    "value": -438.25,
+    "high": null,
+    "low": null,
+    "exact": -43825438238
+   },
+   {
+    "date": "2026-03-17",
+    "value": 4.72,
+    "high": null,
+    "low": null,
+    "exact": 472382101
+   },
+   {
+    "date": "2026-03-18",
+    "value": 90.21,
+    "high": null,
+    "low": null,
+    "exact": 9020754435
+   },
+   {
+    "date": "2026-03-19",
+    "value": -909.48,
+    "high": null,
+    "low": null,
+    "exact": -90947630537
+   },
+   {
+    "date": "2026-03-20",
+    "value": -403.11,
+    "high": null,
+    "low": null,
+    "exact": -40311039107
+   },
+   {
+    "date": "2026-03-23",
+    "value": -839.23,
+    "high": null,
+    "low": null,
+    "exact": -83922601792
+   },
+   {
+    "date": "2026-03-24",
+    "value": -123.06,
+    "high": null,
+    "low": null,
+    "exact": -12305739413
+   },
+   {
+    "date": "2026-03-25",
+    "value": 374.75,
+    "high": null,
+    "low": null,
+    "exact": 37474763788
+   },
+   {
+    "date": "2026-03-26",
+    "value": -79.2,
+    "high": null,
+    "low": null,
+    "exact": -7920352703
+   },
+   {
+    "date": "2026-03-27",
+    "value": -363.56,
+    "high": null,
+    "low": null,
+    "exact": -36355548400
+   },
+   {
+    "date": "2026-03-30",
+    "value": -639.37,
+    "high": null,
+    "low": null,
+    "exact": -63936723763
+   },
+   {
+    "date": "2026-03-31",
+    "value": -807.46,
+    "high": null,
+    "low": null,
+    "exact": -80745514607
+   },
+   {
+    "date": "2026-04-01",
+    "value": 232.51,
+    "high": null,
+    "low": null,
+    "exact": 23251318053
+   },
+   {
+    "date": "2026-04-02",
+    "value": -386.96,
+    "high": null,
+    "low": null,
+    "exact": -38695561840
+   },
+   {
+    "date": "2026-04-07",
+    "value": 100.97,
+    "high": null,
+    "low": null,
+    "exact": 10096606744
+   },
+   {
+    "date": "2026-04-08",
+    "value": 1177.73,
+    "high": null,
+    "low": null,
+    "exact": 117772619736
+   },
+   {
+    "date": "2026-04-09",
+    "value": 317.8,
+    "high": null,
+    "low": null,
+    "exact": 31779629982
+   },
+   {
+    "date": "2026-04-10",
+    "value": 288.08,
+    "high": null,
+    "low": null,
+    "exact": 28808271208
+   },
+   {
+    "date": "2026-04-13",
+    "value": -161.79,
+    "high": null,
+    "low": null,
+    "exact": -16178656824
+   },
+   {
+    "date": "2026-04-14",
+    "value": 689.08,
+    "high": null,
+    "low": null,
+    "exact": 68907903398
+   },
+   {
+    "date": "2026-04-15",
+    "value": 553.5,
+    "high": null,
+    "low": null,
+    "exact": 55350193810
+   },
+   {
+    "date": "2026-04-16",
+    "value": 440.08,
+    "high": null,
+    "low": null,
+    "exact": 44007512110
+   },
+   {
+    "date": "2026-04-17",
+    "value": -20.4,
+    "high": null,
+    "low": null,
+    "exact": -2039543335
+   },
+   {
+    "date": "2026-04-20",
+    "value": 43.46,
+    "high": null,
+    "low": null,
+    "exact": 4346379017
+   },
+   {
+    "date": "2026-04-21",
+    "value": 601.54,
+    "high": null,
+    "low": null,
+    "exact": 60153727909
+   },
+   {
+    "date": "2026-04-22",
+    "value": 116.09,
+    "high": null,
+    "low": null,
+    "exact": 11609397320
+   },
+   {
+    "date": "2026-04-23",
+    "value": -27.55,
+    "high": null,
+    "low": null,
+    "exact": -2754993997
+   },
+   {
+    "date": "2026-04-24",
+    "value": 439.08,
+    "high": null,
+    "low": null,
+    "exact": 43907871828
+   },
+   {
+    "date": "2026-04-27",
+    "value": -511.96,
+    "high": null,
+    "low": null,
+    "exact": -51196158919
+   },
+   {
+    "date": "2026-04-28",
+    "value": -392.98,
+    "high": null,
+    "low": null,
+    "exact": -39298034950
+   },
+   {
+    "date": "2026-04-29",
+    "value": -481.47,
+    "high": null,
+    "low": null,
+    "exact": -48147448725
+   },
+   {
+    "date": "2026-04-30",
+    "value": -535.62,
+    "high": null,
+    "low": null,
+    "exact": -53561725108
+   },
+   {
+    "date": "2026-05-04",
+    "value": 669.76,
+    "high": null,
+    "low": null,
+    "exact": 66975700753
+   },
+   {
+    "date": "2026-05-05",
+    "value": 39.9,
+    "high": null,
+    "low": null,
+    "exact": 3990267133
+   },
+   {
+    "date": "2026-05-06",
+    "value": 751.05,
+    "high": null,
+    "low": null,
+    "exact": 75104907794
+   },
+   {
+    "date": "2026-05-07",
+    "value": 464.12,
+    "high": null,
+    "low": null,
+    "exact": 46411526570
+   },
+   {
+    "date": "2026-05-08",
+    "value": -120.85,
+    "high": null,
+    "low": null,
+    "exact": -12084537571
+   },
+   {
+    "date": "2026-05-11",
+    "value": -109.84,
+    "high": null,
+    "low": null,
+    "exact": -10983504002
+   },
+   {
+    "date": "2026-05-12",
+    "value": -304.94,
+    "high": null,
+    "low": null,
+    "exact": -30493779941
+   },
+   {
+    "date": "2026-05-13",
+    "value": -434.29,
+    "high": null,
+    "low": null,
+    "exact": -43429473975
+   },
+   {
+    "date": "2026-05-14",
+    "value": 45.43,
+    "high": null,
+    "low": null,
+    "exact": 4542624703
+   },
+   {
+    "date": "2026-05-15",
+    "value": -104.27,
+    "high": null,
+    "low": null,
+    "exact": -10426586381
+   },
+   {
+    "date": "2026-05-18",
+    "value": -452.41,
+    "high": null,
+    "low": null,
+    "exact": -45240962622
+   },
+   {
+    "date": "2026-05-19",
+    "value": -632.35,
+    "high": null,
+    "low": null,
+    "exact": -63234953627
+   },
+   {
+    "date": "2026-05-20",
+    "value": -466.21,
+    "high": null,
+    "low": null,
+    "exact": -46620615982
+   },
+   {
+    "date": "2026-05-21",
+    "value": 603.41,
+    "high": null,
+    "low": null,
+    "exact": 60340682960
+   },
+   {
+    "date": "2026-05-22",
+    "value": 761.37,
+    "high": null,
+    "low": null,
+    "exact": 76136532653
+   },
+   {
+    "date": "2026-05-25",
+    "value": 494.59,
+    "high": null,
+    "low": null,
+    "exact": 49459164170
+   },
+   {
+    "date": "2026-05-26",
+    "value": 354.36,
+    "high": null,
+    "low": null,
+    "exact": 35436395452
+   },
+   {
+    "date": "2026-05-27",
+    "value": 381.28,
+    "high": null,
+    "low": null,
+    "exact": 38127903304
+   },
+   {
+    "date": "2026-05-28",
+    "value": -381.37,
+    "high": null,
+    "low": null,
+    "exact": -38136681812
+   },
+   {
+    "date": "2026-05-29",
+    "value": 801.45,
+    "high": null,
+    "low": null,
+    "exact": 80145461140
+   },
+   {
+    "date": "2026-06-01",
+    "value": 368.17,
+    "high": null,
+    "low": null,
+    "exact": 36817371952
+   },
+   {
+    "date": "2026-06-02",
+    "value": 108.43,
+    "high": null,
+    "low": null,
+    "exact": 10842948180
+   },
+   {
+    "date": "2026-06-03",
+    "value": 433.96,
+    "high": null,
+    "low": null,
+    "exact": 43396335647
+   },
+   {
+    "date": "2026-06-04",
+    "value": -756.85,
+    "high": null,
+    "low": null,
+    "exact": -75685430944
+   },
+   {
+    "date": "2026-06-05",
+    "value": -826.31,
+    "high": null,
+    "low": null,
+    "exact": -82631158863
+   },
+   {
+    "date": "2026-06-08",
+    "value": -938.52,
+    "high": null,
+    "low": null,
+    "exact": -93851546891
+   },
+   {
+    "date": "2026-06-09",
+    "value": -917.33,
+    "high": null,
+    "low": null,
+    "exact": -91733415946
+   },
+   {
+    "date": "2026-06-10",
+    "value": -935.74,
+    "high": null,
+    "low": null,
+    "exact": -93573711945
+   },
+   {
+    "date": "2026-06-11",
+    "value": -357.79,
+    "high": null,
+    "low": null,
+    "exact": -35779281338
+   },
+   {
+    "date": "2026-06-12",
+    "value": 286.9,
+    "high": null,
+    "low": null,
+    "exact": 28690268352
+   },
+   {
+    "date": "2026-06-15",
+    "value": 465.32,
+    "high": null,
+    "low": null,
+    "exact": 46531920437
+   },
+   {
+    "date": "2026-06-16",
+    "value": 407.98,
+    "high": null,
+    "low": null,
+    "exact": 40798197749
+   },
+   {
+    "date": "2026-06-17",
+    "value": -206.84,
+    "high": null,
+    "low": null,
+    "exact": -20683737771
+   },
+   {
+    "date": "2026-06-18",
+    "value": 211.47,
+    "high": null,
+    "low": null,
+    "exact": 21146738929
+   },
+   {
+    "date": "2026-06-22",
+    "value": 684.58,
+    "high": null,
+    "low": null,
+    "exact": 68457583377
+   },
+   {
+    "date": "2026-06-23",
+    "value": -385.92,
+    "high": null,
+    "low": null,
+    "exact": -38592352641
+   },
+   {
+    "date": "2026-06-24",
+    "value": -1774.03,
+    "high": null,
+    "low": null,
+    "exact": -177403206868
+   },
+   {
+    "date": "2026-06-25",
+    "value": -405.1,
+    "high": null,
+    "low": null,
+    "exact": -40510043503
+   },
+   {
+    "date": "2026-06-26",
+    "value": -1431.89,
+    "high": null,
+    "low": null,
+    "exact": -143189215451
+   },
+   {
+    "date": "2026-06-29",
+    "value": -43.36,
+    "high": null,
+    "low": null,
+    "exact": -4336207557
+   },
+   {
+    "date": "2026-06-30",
+    "value": -5.09,
+    "high": null,
+    "low": null,
+    "exact": -508728992
+   },
+   {
+    "date": "2026-07-01",
+    "value": 323.76,
+    "high": null,
+    "low": null,
+    "exact": 32375599806
+   },
+   {
+    "date": "2026-07-02",
+    "value": -890.47,
+    "high": null,
+    "low": null,
+    "exact": -89046513677
+   },
+   {
+    "date": "2026-07-03",
+    "value": -777.83,
+    "high": null,
+    "low": null,
+    "exact": -77782612615
+   },
+   {
+    "date": "2026-07-06",
+    "value": -255.04,
+    "high": null,
+    "low": null,
+    "exact": -25504496320
+   },
+   {
+    "date": "2026-07-07",
+    "value": -547.31,
+    "high": null,
+    "low": null,
+    "exact": -54731070648
+   },
+   {
+    "date": "2026-07-08",
+    "value": -379.49,
+    "high": null,
+    "low": null,
+    "exact": -37948987989
+   },
+   {
+    "date": "2026-07-09",
+    "value": -472.53,
+    "high": null,
+    "low": null,
+    "exact": -47252816429
+   },
+   {
+    "date": "2026-07-13",
+    "value": -195.6,
+    "high": null,
+    "low": null,
+    "exact": -19559763888
+   },
+   {
+    "date": "2026-07-14",
+    "value": -518.93,
+    "high": null,
+    "low": null,
+    "exact": -51892812507
+   },
+   {
+    "date": "2026-07-15",
+    "value": -14.15,
+    "high": null,
+    "low": null,
+    "exact": -1415388772
+   },
+   {
+    "date": "2026-07-16",
+    "value": -483.35,
+    "high": null,
+    "low": null,
+    "exact": -48334970779
+   },
+   {
+    "date": "2026-07-17",
+    "value": -1883.15,
+    "high": null,
+    "low": null,
+    "exact": -188314549057
+   },
+   {
+    "date": "2026-07-20",
+    "value": -60.84,
+    "high": null,
+    "low": null,
+    "exact": -6083677676
+   },
+   {
+    "date": "2026-07-21",
+    "value": -43.32,
+    "high": null,
+    "low": null,
+    "exact": -4331862847
+   },
+   {
+    "date": "2026-07-22",
+    "value": 173.44,
+    "high": null,
+    "low": null,
+    "exact": 17343992601
+   },
+   {
+    "date": "2026-07-23",
+    "value": 69.58,
+    "high": null,
+    "low": null,
+    "exact": 6957913275
+   },
+   {
+    "date": "2026-07-24",
+    "value": -609.5,
+    "high": null,
+    "low": null,
+    "exact": -60950489295
+   },
+   {
+    "date": "2026-07-27",
+    "value": 80.4,
+    "high": null,
+    "low": null,
+    "exact": 8040249858
+   },
+   {
+    "date": "2026-07-28",
+    "value": -874.85,
+    "high": null,
+    "low": null,
+    "exact": -87484625299
+   },
+   {
+    "date": "2026-07-29",
+    "value": -222.52,
+    "high": null,
+    "low": null,
+    "exact": -22251858551
+   },
+   {
+    "date": "2026-07-30",
+    "value": -483.12,
+    "high": null,
+    "low": null,
+    "exact": -48311819675
+   },
+   {
+    "date": "2026-07-31",
+    "value": 675.54,
+    "high": null,
+    "low": null,
+    "exact": 67553825161
+   },
+   {
+    "date": "2026-08-03",
+    "value": -191.91,
+    "high": null,
+    "low": null,
+    "exact": -19190915634
+   },
+   {
+    "date": "2026-08-04",
+    "value": -57.32,
+    "high": null,
+    "low": null,
+    "exact": -5731532826
+   },
+   {
+    "date": "2026-08-05",
+    "value": 903.08,
+    "high": null,
+    "low": null,
+    "exact": 90308325824
+   },
+   {
+    "date": "2026-08-06",
+    "value": 20.2,
+    "high": null,
+    "low": null,
+    "exact": 2019818140
+   },
+   {
+    "date": "2026-08-07",
+    "value": -407.16,
+    "high": null,
+    "low": null,
+    "exact": -40715743790
+   },
+   {
+    "date": "2026-08-10",
+    "value": 517.41,
+    "high": null,
+    "low": null,
+    "exact": 51740515132
+   },
+   {
+    "date": "2026-08-11",
+    "value": 223.29,
+    "high": null,
+    "low": null,
+    "exact": 22328683295
+   },
+   {
+    "date": "2026-08-12",
+    "value": 110.21,
+    "high": null,
+    "low": null,
+    "exact": 11020811994
+   },
+   {
+    "date": "2026-08-13",
+    "value": 756.95,
+    "high": null,
+    "low": null,
+    "exact": 75694516575
+   },
+   {
+    "date": "2026-08-14",
+    "value": 453.51,
+    "high": null,
+    "low": null,
+    "exact": 45351330421
+   },
+   {
+    "date": "2026-08-17",
+    "value": 454.47,
+    "high": null,
+    "low": null,
+    "exact": 45447285026
+   },
+   {
+    "date": "2026-08-18",
+    "value": -119.86,
+    "high": null,
+    "low": null,
+    "exact": -11985811420
+   },
+   {
+    "date": "2026-08-19",
+    "value": -416.39,
+    "high": null,
+    "low": null,
+    "exact": -41639443960
+   },
+   {
+    "date": "2026-08-20",
+    "value": 73.18,
+    "high": null,
+    "low": null,
+    "exact": 7317634368
+   },
+   {
+    "date": "2026-08-21",
+    "value": 283.05,
+    "high": null,
+    "low": null,
+    "exact": 28305420985
+   },
+   {
+    "date": "2026-08-24",
+    "value": -157.36,
+    "high": null,
+    "low": null,
+    "exact": -15736131327
+   },
+   {
     "date": "2026-08-25",
     "value": -7.87,
     "high": null,
