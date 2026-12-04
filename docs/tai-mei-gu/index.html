@@ -271,7 +271,7 @@
   <div class="phead">
     <div>
       <h3>美股 VIX vs 台股 VIX</h3>
-      <p class="desc">兩地波動率指數同軸對比，數值越高代表市場越恐慌。</p>
+      <p class="desc">兩地波動率指數同軸對比，數值越高代表市場越恐慌。台指 VIX 歷史資料自 2026-09-01 起（期交所回溯限制），本圖以兩者共同期間對比。</p>
     </div>
     <div class="legend">
       <span class="li"><span class="sw" style="background:#a78bfa"></span>美股 VIX</span>
@@ -285,7 +285,7 @@
   <div class="phead">
     <div>
       <h3>台股加權 vs 外資買賣超</h3>
-      <p class="desc">線：台股加權收盤（左軸）；棒：外資買賣超金額（右軸，億元，買超紅、賣超綠）。外資序列涵蓋期間較短，以有資料的日期為準。</p>
+      <p class="desc">線：台股加權收盤（左軸）；棒：外資買賣超金額（右軸，億元，買超紅、賣超綠）。外資序列與加權指數同期間（自 2025-10-28 起）；早期段以 FinMind 三大法人資料補齊，口徑同 BFI82U 並經逐月核對。</p>
     </div>
     <div class="legend">
       <span class="li"><span class="sw" style="background:#38bdf8"></span>台股加權</span>
@@ -609,8 +609,11 @@ Promise.all([
     { data: s.spx, color:"#38bdf8", axis:"r", name:"S&P 500" }
   ], { fixed: { l:[0,100] }, id:"fg", area:true, areaIndex:0, areaColor:"#f59e0b", fillGaps:true });
 
+  // 台指 VIX 歷史只回溯到 2026-09（期交所月檔限制），本圖以兩者共同期間對比，避免單邊缺資料的斷層
+  const vixStart = s.vix_tw.length? s.vix_tw[0].date : null;
+  const fromVix = arr => vixStart? arr.filter(p=>p.date>=vixStart) : arr;
   buildChart(document.getElementById("chartVix"), [
-    { data: s.vix_us, color:"#a78bfa", axis:"l", name:"美股 VIX" },
+    { data: fromVix(s.vix_us), color:"#a78bfa", axis:"l", name:"美股 VIX" },
     { data: s.vix_tw, color:"#fb7185", axis:"l", name:"台股 VIX" }
   ], { id:"vix", fillGaps:true });
 
