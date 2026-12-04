@@ -82,6 +82,25 @@
     transform:translate(-50%,-50%); }
   .gscale{ display:flex; justify-content:space-between; font-size:10.5px; color:var(--mut2); }
 
+  /* ---------- 市場情緒（英雄區） ---------- */
+  .hero{ display:grid; grid-template-columns:1.2fr 1fr; gap:12px; align-items:stretch; }
+  @media (max-width:820px){ .hero{ grid-template-columns:1fr; } }
+  .heroright{ display:flex; flex-direction:column; gap:12px; }
+  .vixpair{ display:grid; grid-template-columns:1fr 1fr; gap:12px; flex:1; }
+  .vixpair .card{ height:100%; }
+  @media (max-width:480px){ .vixpair{ grid-template-columns:1fr; } }
+  svg.fgauge{ width:100%; max-width:330px; height:auto; display:block; margin:2px auto 0; }
+  .glabels{ display:flex; justify-content:space-between; max-width:330px; margin:2px auto 0;
+    font-size:11.5px; color:var(--mut2); }
+  .vixnote{ font-size:12px; color:var(--mut); line-height:1.7; margin:10px 2px 0; }
+
+  /* ---------- 指數總覽 ---------- */
+  .grid5{ display:grid; grid-template-columns:repeat(5,1fr); gap:12px; }
+  @media (max-width:1020px){ .grid5{ grid-template-columns:repeat(3,1fr); } }
+  @media (max-width:640px){ .grid5{ grid-template-columns:repeat(2,1fr); } }
+  .chg{ font-size:14.5px; font-weight:650; margin-top:2px; font-variant-numeric:tabular-nums; }
+  .hl{ font-size:12px; color:var(--mut); margin-top:5px; font-variant-numeric:tabular-nums; }
+
   /* ---------- 圖表面板 ---------- */
   .panel{
     background:linear-gradient(165deg, #111e38, var(--panel) 60%, var(--panel2));
@@ -180,7 +199,18 @@
 <div class="rule"></div>
 <p class="sub">公開版：由 GitHub Actions 自動抓取更新。盤中／收盤一律分開標示，盤中價只是現價、不是收盤價。</p>
 
-<div class="grid" id="cards"><p>載入中…</p></div>
+<h2 class="sec" style="margin-top:6px">市場情緒</h2>
+<div class="hero">
+  <div class="card" id="fgCard" style="--acc:#f59e0b"><p>載入中…</p></div>
+  <div class="heroright">
+    <div class="vixpair" id="vixPair"></div>
+    <div class="card" id="foreignCard" style="--acc:#2dd4bf"><p>載入中…</p></div>
+  </div>
+</div>
+<p class="vixnote">註：VIX 愈高，代表市場預期未來 30 天的波動愈大。台指 VIX 由臺灣期貨交易所編製，數值通常高於美股 VIX，兩者不宜直接互比恐慌程度。</p>
+
+<h2 class="sec">指數總覽</h2>
+<div class="grid5" id="idxCards"><p>載入中…</p></div>
 
 <h2 class="sec">走勢圖</h2>
 <p class="secsub" id="histRange">歷史日資料載入中…</p>
@@ -200,7 +230,7 @@
   <div class="phead">
     <div>
       <h3>恐懼與貪婪 vs S&amp;P 500</h3>
-      <p class="desc">左軸：CNN 恐懼與貪婪指數（0–100）；右軸：S&amp;P 500 收盤。恐懼與貪婪從機房 IP 抓不到時會停在最近可得值，見報價卡標示。</p>
+      <p class="desc">左軸：CNN 恐懼與貪婪指數（0–100）；右軸：S&amp;P 500 收盤。恐懼與貪婪從機房 IP 抓不到時會停在最近可得值，見上方市場情緒區標示。</p>
     </div>
     <div class="legend">
       <span class="li"><span class="sw" style="background:#f59e0b"></span>恐懼與貪婪</span>
@@ -454,20 +484,69 @@ Promise.all([
   const tw=d.taiwan, us=d.us, fg=d.fear_greed;
   const fgStale = fg.status!=="updated";
   const chip = t => `<span class="chip">${t}</span>`;
-  const cards = [
-    `<div class="card" style="--acc:#38bdf8"><h3>台股加權 ${chip(tw.date+"・"+tw.state)}</h3><div class="num">${fmt(tw.close)} ${pctPill(tw.change_pct)}</div><div class="small">前收 ${fmt(tw.prev_close)}<br>當日高 ${fmt(tw.high)}／低 ${fmt(tw.low)}${tw.state==="盤中"?"（盤中高低）":""}</div></div>`,
-    `<div class="card" style="--acc:#38bdf8"><h3>S&amp;P 500 ${chip(us.date+"・"+us.state)}</h3><div class="num">${fmt(us.sp500.close)} ${pctPill(us.sp500.change_pct)}</div><div class="small">美國大型股基準指數</div></div>`,
-    `<div class="card" style="--acc:#38bdf8"><h3>Nasdaq ${chip(us.date+"・"+us.state)}</h3><div class="num">${fmt(us.nasdaq.close)} ${pctPill(us.nasdaq.change_pct)}</div><div class="small">那斯達克綜合指數</div></div>`,
-    `<div class="card" style="--acc:#38bdf8"><h3>道瓊 ${chip(us.date+"・"+us.state)}</h3><div class="num">${fmt(us.dow.close)} ${pctPill(us.dow.change_pct)}</div><div class="small">道瓊工業平均指數</div></div>`,
-    `<div class="card" style="--acc:#38bdf8"><h3>費城半導體 ${chip(us.date+"・"+us.state)}</h3><div class="num">${fmt(us.sox.close)} ${pctPill(us.sox.change_pct)}</div><div class="small">SOX 半導體指數</div></div>`,
-    `<div class="card" style="--acc:#a78bfa"><h3>美股 VIX ${chip(us.date)}</h3><div class="num">${fmt(us.vix_us)}</div><div class="small">芝加哥期權交易所波動率指數</div></div>`,
-    `<div class="card" style="--acc:#fb7185"><h3>台股 VIX ${chip(d.taiwan_vix.date)}</h3><div class="num">${fmt(d.taiwan_vix.close)}</div><div class="small">${d.taiwan_vix.source}</div></div>`,
-    `<div class="card" style="--acc:#2dd4bf"><h3>外資買賣超 ${chip(d.foreign.date)}</h3><div class="num"><span class="${d.foreign.net_buy_sell_100m_twd>=0?"up":"down"}">${d.foreign.net_buy_sell_100m_twd>=0?"買超":"賣超"} ${fmt(Math.abs(d.foreign.net_buy_sell_100m_twd))} 億</span></div><div class="small">${d.foreign.source}（外資及陸資，不含外資自營商）</div></div>`,
-    `<div class="card" style="--acc:#f59e0b"><h3>CNN 恐懼與貪婪 ${chip(fg.as_of||"—")}</h3><div class="num">${fg.score==null?"—":fmt(fg.score,0)} <span class="zone">${fgZone(fg.score)}</span></div>` +
-      (fg.score!=null ? `<div class="gauge"><span class="mk" style="left:${Math.max(0,Math.min(100,fg.score))}%"></span></div><div class="gscale"><span>0 極度恐懼</span><span>50 中立</span><span>100 極度貪婪</span></div>` : "") +
-      `<div class="small">${fgStale?`<span class="warn">未即時更新：${fg.status}</span>`:"本次已更新至資料日期"}</div></div>`
-  ];
-  document.getElementById("cards").innerHTML = cards.join("");
+  const s0 = hist.series;
+  const lastPt = k => { const a=s0[k]||[]; return a[a.length-1]; };
+  const prevPt = k => { const a=s0[k]||[]; return a[a.length-2]; };
+  const chgOf = k => {
+    const a=lastPt(k), b=prevPt(k);
+    if(!a||!b||a.value==null||b.value==null) return {pts:null,pct:null};
+    const pts=a.value-b.value;
+    return { pts, pct: b.value? pts/Math.abs(b.value)*100 : null };
+  };
+
+  /* 市場情緒（左）：CNN 恐懼與貪婪半圓量表 */
+  const fgLast=lastPt("fear_greed"), fgPrev=prevPt("fear_greed");
+  const fgScore = fg.score!=null ? Math.round(fg.score) : (fgLast? Math.round(fgLast.value) : null);
+  const fgDayPct = (fgLast&&fgPrev&&fgPrev.value)? (fgLast.value-fgPrev.value)/Math.abs(fgPrev.value)*100 : null;
+  const BANDS=[[0,25,"#f6465d"],[25,45,"#f5863d"],[45,55,"#f5b83d"],[55,75,"#7bc47f"],[75,100,"#2ebd85"]];
+  const gp=(sv,r)=>{ const t=Math.PI*(1-sv/100); return [110+r*Math.cos(t), 108-r*Math.sin(t)]; };
+  const arcSeg=(a,b,r)=>{ const [x0,y0]=gp(a,r),[x1,y1]=gp(b,r);
+    return `M ${x0.toFixed(1)} ${y0.toFixed(1)} A ${r} ${r} 0 0 1 ${x1.toFixed(1)} ${y1.toFixed(1)}`; };
+  const mk = fgScore!=null? gp(Math.max(0,Math.min(100,fgScore)),100) : null;
+  document.getElementById("fgCard").innerHTML =
+    `<h3>CNN 恐懼與貪婪指數 ${chip(fg.as_of||"—")}</h3>` +
+    `<svg class="fgauge" viewBox="0 0 220 122">` +
+      BANDS.map(([a,b,c])=>`<path d="${arcSeg(a,b,100)}" stroke="${c}" stroke-width="15" fill="none"/>`).join("") +
+      (mk?`<circle cx="${mk[0].toFixed(1)}" cy="${mk[1].toFixed(1)}" r="6.5" fill="#fff" stroke="#0b1220" stroke-width="2.5"/>`:"") +
+      `<text x="110" y="86" text-anchor="middle" font-size="36" font-weight="760" fill="#e8eef7">${fgScore==null?"—":fgScore}</text>` +
+      `<text x="110" y="107" text-anchor="middle" font-size="13.5" font-weight="650" fill="#cbd5e1">${fgZone(fgScore)}</text>` +
+    `</svg>` +
+    `<div class="glabels"><span>極度恐懼</span><span>中性</span><span>極度貪婪</span></div>` +
+    `<div class="small" style="text-align:center">${fg.as_of||"—"} 收盤${fgDayPct!=null?`・單日 <span class="${fgDayPct>=0?"up":"down"}">${fgDayPct>0?"+":""}${fgDayPct.toFixed(2)}%</span>`:""}</div>` +
+    `<div class="small" style="text-align:center">${fgStale?`<span class="warn">未即時更新：${fg.status}</span>`:"本次已更新至資料日期"}</div>`;
+
+  /* 市場情緒（右上）：雙 VIX 卡 */
+  const vixCard=(key,title,acc,desc)=>{
+    const a=lastPt(key), c=chgOf(key);
+    return `<div class="card" style="--acc:${acc}"><h3>${title} ${chip(a?a.date:"—")}</h3>` +
+      `<div class="num">${a?fmt(a.value):"—"} ${c.pct!=null?pctPill(c.pct):""}</div>` +
+      `<div class="small">${desc}</div></div>`;
+  };
+  document.getElementById("vixPair").innerHTML =
+    vixCard("vix_us","美股 VIX","#a78bfa","芝加哥期權交易所波動率指數") +
+    vixCard("vix_tw","台指 VIX","#fb7185","臺灣期貨交易所台指選擇權波動率指數");
+
+  /* 市場情緒（右下）：外資買賣超卡（含近 5 日／近 20 日累計） */
+  const farr = s0.foreign_net||[];
+  const sumN = n => farr.slice(-n).reduce((t,p)=>t+(p.value||0),0);
+  const f5=sumN(5), f20=sumN(20), fnet=d.foreign.net_buy_sell_100m_twd;
+  document.getElementById("foreignCard").innerHTML =
+    `<h3>外資買賣超 ${chip(d.foreign.date)}</h3>` +
+    `<div class="num"><span class="${fnet>=0?"up":"down"}">${fnet>=0?"買超":"賣超"} ${fmt(Math.abs(fnet),1)} 億元</span></div>` +
+    `<div class="small">近 5 日累計 <span class="${f5>=0?"up":"down"}">${fmt(f5,1)} 億</span>／近 20 日累計 <span class="${f20>=0?"up":"down"}">${fmt(f20,1)} 億</span><br>${d.foreign.source}（外資及陸資，不含外資自營商）</div>`;
+
+  /* 指數總覽：只放五個價格指數，固定順序 */
+  const FULL = { twii:"台股加權指數", spx:"S&amp;P 500", ixic:"Nasdaq 綜合", dji:"道瓊工業", sox:"費城半導體" };
+  document.getElementById("idxCards").innerHTML = ["twii","spx","ixic","dji","sox"].map(k=>{
+    const a=lastPt(k), c=chgOf(k);
+    if(!a) return "";
+    const state = k==="twii"? tw.state : us.state;
+    return `<div class="card" style="--acc:#38bdf8"><h3>${FULL[k]} ${chip(a.date)}</h3>` +
+      `<div class="num">${fmt(a.value)}</div>` +
+      `<div class="chg ${c.pts>=0?"up":"down"}">${c.pts>0?"+":""}${fmt(c.pts)}（${c.pct>0?"+":""}${c.pct.toFixed(2)}%）</div>` +
+      `<div class="hl">當日盤中 高 ${fmt(a.high)}・低 ${fmt(a.low)}</div>` +
+      `<div class="small">${state}</div></div>`;
+  }).join("");
 
   const s = hist.series;
   const twFirst = s.twii[0].date, twLast = s.twii[s.twii.length-1].date;
@@ -531,7 +610,7 @@ Promise.all([
     "恐懼與貪婪指數由 CNN 伺服器抓取，GitHub 機房 IP 常被擋，抓不到時沿用最近可得值並在卡片上標示日期，不會假裝是當日新值。<br>" +
     "本頁由 GitHub Actions 自動更新（台北時間平日台股收盤後與美股收盤後各一次，亦可手動觸發），內容僅供參考，不構成投資建議。";
 }).catch(e=>{
-  document.getElementById("cards").innerHTML = `<p class="err">資料載入失敗：${e}</p>`;
+  document.getElementById("idxCards").innerHTML = `<p class="err">資料載入失敗：${e}</p>`;
 });
 </script>
 </body>
