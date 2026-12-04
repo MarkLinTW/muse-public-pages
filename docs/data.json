@@ -1,17 +1,17 @@
 {
-  "generated_at_taipei": "2026-12-04 10:59",
+  "generated_at_taipei": "2026-12-04 13:34",
   "taiwan": {
     "date": "2026-12-04",
-    "state": "盤中",
-    "close": 41666.82,
+    "state": "收盤",
+    "close": 41094.32,
     "prev_close": 42043.09,
-    "change_pct": -0.89,
+    "change_pct": -2.26,
     "high": 42466.63,
-    "low": 41665.26
+    "low": 41055.94
   },
   "us": {
     "date": "2026-12-03",
-    "state": "收盤",
+    "state": "盤中",
     "sp500": {
       "close": 7405.98,
       "change_pct": 0.06
