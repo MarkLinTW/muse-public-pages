@@ -151,16 +151,19 @@ def fetch_twse_foreign():
         raise RuntimeError("TWSE BFI82U stat=%s" % data.get("stat"))
     date = data["date"]  # YYYYMMDD
     foreign = None
+    foreign_exact = None
     proprietary = None
     for row in data["data"]:
         if row[0] == "外資及陸資(不含外資自營商)":
-            foreign = parse_twse_number(row[3]) / 1e8
+            foreign_exact = parse_twse_number(row[3])
+            foreign = foreign_exact / 1e8
         elif row[0] == "外資自營商":
             proprietary = parse_twse_number(row[3]) / 1e8
     if foreign is None:
         raise RuntimeError("TWSE BFI82U 找不到外資列")
     return {
         "date": "%s-%s-%s" % (date[0:4], date[4:6], date[6:8]),
+        "net_exact_twd": foreign_exact,
         "net_buy_sell_100m_twd": round(foreign, 2),
         "foreign_proprietary_100m_twd": round(proprietary, 2) if proprietary is not None else None,
         "source": TWSE_SOURCE,
@@ -353,6 +356,7 @@ def main():
         "date": foreign["date"],
         "value": foreign["net_buy_sell_100m_twd"],
         "high": None, "low": None,
+        "exact": foreign["net_exact_twd"],
     }])
 
     # 4) CNN 恐懼與貪婪：抓得到就併入歷史；抓不到沿用上一次並標示
