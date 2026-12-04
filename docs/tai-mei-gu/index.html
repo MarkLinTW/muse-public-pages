@@ -101,6 +101,12 @@
   .chg{ font-size:14.5px; font-weight:650; margin-top:2px; font-variant-numeric:tabular-nums; }
   .hl{ font-size:12px; color:var(--mut); margin-top:5px; font-variant-numeric:tabular-nums; }
 
+  /* ---------- 外資統計表 ---------- */
+  .statgrid{ display:grid; grid-template-columns:1fr 1.35fr; gap:12px; align-items:start; }
+  @media (max-width:820px){ .statgrid{ grid-template-columns:1fr; } }
+  .stattab td.amt, .stattab th.amt{ text-align:right; font-variant-numeric:tabular-nums; }
+  .stattab tr.tot td{ border-top:1px solid var(--line2); font-weight:700; color:var(--txt); }
+
   /* ---------- 圖表面板 ---------- */
   .panel{
     background:linear-gradient(165deg, #111e38, var(--panel) 60%, var(--panel2));
@@ -267,6 +273,13 @@
     </div>
   </div>
   <div class="chartbox" id="chartForeign"></div>
+</div>
+
+<h2 class="sec">外資買賣超統計</h2>
+<p class="secsub">口徑：證交所 BFI82U「外資及陸資（不含外資自營商）」。年度表為各年加總（億元）；月表為當年度逐月加總（元），進行中的月份隨每日資料累加。買超紅字、賣超綠字。</p>
+<div class="statgrid">
+  <div class="ext"><h3>歷年外資買賣超</h3><div id="yearlyTab"><p class="small">載入中…</p></div></div>
+  <div class="ext"><h3 id="monthlyTitle">逐月外資買賣超</h3><div id="monthlyTab"><p class="small">載入中…</p></div></div>
 </div>
 
 <h2 class="sec">歷年極值</h2>
@@ -588,6 +601,49 @@ Promise.all([
   buildChart(document.getElementById("chartForeign"), [
     { data: s.twii, color:"#38bdf8", axis:"l", name:"台股加權" }
   ], { bars: { map: foreignMap, axis:"r", pos:"#f87171", neg:"#4ade80" }, id:"frn", area:true, areaColor:"#38bdf8" });
+
+  /* 外資買賣超統計表：種子（reference.json）＋種子日之後的每日精確金額累加 */
+  const seedM = ref.foreign_monthly_seed||{}, seedThru = ref.foreign_seed_through||{};
+  const fpts = s.foreign_net||[];
+  const curYear = fpts.length? fpts[fpts.length-1].date.slice(0,4) : "2026";
+  const monthTotal = ym => {
+    let total = seedM[ym]||0, has = (ym in seedM);
+    // 有種子但沒註明 thru 的月份＝完整月種子，不再疊加每日值（避免重複計算）
+    const thru = seedThru[ym] || (has ? "9999-12-31" : "");
+    fpts.forEach(p=>{
+      if(p.date.startsWith(ym) && p.date>thru){
+        total += (p.exact!=null? p.exact : Math.round(p.value*1e8)); has = true;
+      }
+    });
+    return has? total : null;
+  };
+  const MN = ["一月","二月","三月","四月","五月","六月","七月","八月","九月","十月","十一月","十二月"];
+  const yuan = v => (v<0?"-":"") + Math.abs(v).toLocaleString("en-US");
+  const amtCls = v => v>=0? "up":"down";
+  let mRows = "", ytd = 0;
+  for(let mo=1; mo<=12; mo++){
+    const ym = `${curYear}-${String(mo).padStart(2,"0")}`;
+    const t = monthTotal(ym);
+    if(t==null) continue;
+    ytd += t;
+    mRows += `<tr><td>${MN[mo-1]}</td><td class="amt ${amtCls(t)}">${yuan(t)}</td></tr>`;
+  }
+  document.getElementById("monthlyTitle").textContent = `${curYear} 年逐月外資買賣超`;
+  document.getElementById("monthlyTab").innerHTML =
+    `<table class="stattab"><thead><tr><th>月份</th><th class="amt">外資買賣超金額（元）</th></tr></thead><tbody>${mRows}` +
+    `<tr class="tot"><td>${curYear} 累計</td><td class="amt ${amtCls(ytd)}">${yuan(ytd)}</td></tr></tbody></table>`;
+  const fmtYi = v => {
+    const a = Math.abs(v), sign = v<0?"-":"";
+    if(a>=10000){ const z = Math.floor(a/10000), rest = Math.round(a - z*10000);
+      return `${sign}${z}兆${rest? rest+"億":""}`; }
+    return `${sign}${Math.round(a)}億`;
+  };
+  const yRows = (ref.foreign_yearly||[]).map(r =>
+    `<tr><td>${r.year}</td><td class="amt ${amtCls(r.net_100m)}">${fmtYi(r.net_100m)}</td></tr>`).join("");
+  const curYi = ytd/1e8;
+  document.getElementById("yearlyTab").innerHTML =
+    `<table class="stattab"><thead><tr><th>年份</th><th class="amt">外資買賣超金額</th></tr></thead><tbody>${yRows}` +
+    `<tr class="tot"><td>${curYear}（累計）</td><td class="amt ${amtCls(curYi)}">${fmtYi(curYi)}</td></tr></tbody></table>`;
 
   /* 極值 */
   const cov = {}; (ref.coverage||[]).forEach(c=> cov[c.indexKey]=c);
