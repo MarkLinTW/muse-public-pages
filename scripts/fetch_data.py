@@ -233,7 +233,7 @@ def fetch_cnn_fear_greed():
     fg = data["fear_and_greed"]
     ts = fg.get("timestamp", "")
     latest_date = ts[:10] if ts else (points[-1]["date"] if points else None)
-    score = round(float(fg["score"]), 1)
+    score = int(round(float(fg["score"])))
     if latest_date:
         points.append({"date": latest_date, "value": round(float(fg["score"]), 2),
                        "high": None, "low": None})
@@ -354,11 +354,10 @@ def main():
         prev_fg = previous_data.get("fear_greed") or {}
         score = last_fg.get("value", prev_fg.get("score"))
         fg = {
-            "score": round(score, 1) if score is not None else None,
+            "score": int(round(score)) if score is not None else None,
             "rating": fg_rating(score) if score is not None else prev_fg.get("rating"),
             "as_of": last_fg.get("date", prev_fg.get("as_of")),
-            "status": "unavailable (%s)；沿用上次 %s 的分數" % (
-                type(e).__name__, last_fg.get("date") or prev_fg.get("as_of") or "無紀錄"),
+            "status": "CNN 來源目前無法取得，顯示最近一次分數",
         }
 
     # 5) 極值：最新交易日挑戰 gain/loss 前 5
