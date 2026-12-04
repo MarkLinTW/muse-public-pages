@@ -102,10 +102,27 @@
   .hl{ font-size:12px; color:var(--mut); margin-top:5px; font-variant-numeric:tabular-nums; }
 
   /* ---------- 外資統計表 ---------- */
-  .statgrid{ display:grid; grid-template-columns:1fr 1.35fr; gap:12px; align-items:start; }
+  .statgrid{ display:grid; grid-template-columns:1.15fr 1fr; gap:12px; align-items:start; }
   @media (max-width:820px){ .statgrid{ grid-template-columns:1fr; } }
+  .stat{
+    position:relative; overflow:hidden;
+    background:linear-gradient(160deg, #132241, var(--panel) 55%, var(--panel2));
+    border:1px solid var(--line); border-radius:14px; padding:15px 17px 13px;
+    box-shadow:var(--shadow);
+  }
+  .stat::before{ content:""; position:absolute; top:0; left:0; right:0; height:3px;
+    background:var(--acc, var(--sky)); opacity:.85; }
+  .stat h3{ font-size:15px; margin:1px 0 10px; font-weight:680; }
+  .stattab th{ background:rgba(56,189,248,.08); color:#cbd5e1; font-size:12px; letter-spacing:.04em;
+    border-bottom:1px solid var(--line2); padding:6px; }
+  .stattab td{ padding:5.5px 6px; }
+  .stattab td:first-child{ color:var(--mut); }
   .stattab td.amt, .stattab th.amt{ text-align:right; font-variant-numeric:tabular-nums; }
-  .stattab tr.tot td{ border-top:1px solid var(--line2); font-weight:700; color:var(--txt); }
+  .stattab td.amt{ font-weight:620; }
+  .stattab tr.tot td{ background:rgba(56,189,248,.09); border-top:1px solid var(--line2);
+    font-weight:720; color:var(--txt); }
+  .ysplit{ display:grid; grid-template-columns:1fr 1fr; gap:4px 22px; }
+  @media (max-width:480px){ .ysplit{ grid-template-columns:1fr; } }
 
   /* ---------- 圖表面板 ---------- */
   .panel{
@@ -278,8 +295,8 @@
 <h2 class="sec">外資買賣超統計</h2>
 <p class="secsub">口徑：證交所 BFI82U「外資及陸資（不含外資自營商）」。年度表為各年加總（億元）；月表為當年度逐月加總（元），進行中的月份隨每日資料累加。買超紅字、賣超綠字。</p>
 <div class="statgrid">
-  <div class="ext"><h3>歷年外資買賣超</h3><div id="yearlyTab"><p class="small">載入中…</p></div></div>
-  <div class="ext"><h3 id="monthlyTitle">逐月外資買賣超</h3><div id="monthlyTab"><p class="small">載入中…</p></div></div>
+  <div class="stat" style="--acc:#38bdf8"><h3>歷年外資買賣超</h3><div id="yearlyTab"><p class="small">載入中…</p></div></div>
+  <div class="stat" style="--acc:#2dd4bf"><h3 id="monthlyTitle">逐月外資買賣超</h3><div id="monthlyTab"><p class="small">載入中…</p></div></div>
 </div>
 
 <h2 class="sec">歷年極值</h2>
@@ -638,12 +655,14 @@ Promise.all([
       return `${sign}${z}兆${rest? rest+"億":""}`; }
     return `${sign}${Math.round(a)}億`;
   };
-  const yRows = (ref.foreign_yearly||[]).map(r =>
-    `<tr><td>${r.year}</td><td class="amt ${amtCls(r.net_100m)}">${fmtYi(r.net_100m)}</td></tr>`).join("");
   const curYi = ytd/1e8;
+  const yAll = (ref.foreign_yearly||[]).map(r =>
+    `<tr><td>${r.year}</td><td class="amt ${amtCls(r.net_100m)}">${fmtYi(r.net_100m)}</td></tr>`);
+  yAll.push(`<tr class="tot"><td>${curYear}（累計）</td><td class="amt ${amtCls(curYi)}">${fmtYi(curYi)}</td></tr>`);
+  const yHalf = Math.ceil(yAll.length/2);
+  const yTab = rows => `<table class="stattab"><thead><tr><th>年份</th><th class="amt">金額</th></tr></thead><tbody>${rows.join("")}</tbody></table>`;
   document.getElementById("yearlyTab").innerHTML =
-    `<table class="stattab"><thead><tr><th>年份</th><th class="amt">外資買賣超金額</th></tr></thead><tbody>${yRows}` +
-    `<tr class="tot"><td>${curYear}（累計）</td><td class="amt ${amtCls(curYi)}">${fmtYi(curYi)}</td></tr></tbody></table>`;
+    `<div class="ysplit">${yTab(yAll.slice(0, yHalf))}${yTab(yAll.slice(yHalf))}</div>`;
 
   /* 極值 */
   const cov = {}; (ref.coverage||[]).forEach(c=> cov[c.indexKey]=c);
