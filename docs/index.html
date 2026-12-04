@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>台美股大盤快照</title>
+<style>
+  body { background:#0b1220; color:#e5e7eb; font-family:system-ui,"PingFang TC","Microsoft JhengHei",sans-serif; margin:0; padding:24px; }
+  h1 { font-size:20px; margin:0 0 4px; }
+  .sub { color:#9ca3af; font-size:13px; margin-bottom:20px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+  .card { background:#111c33; border:1px solid #1f2f52; border-radius:12px; padding:16px; }
+  .card h2 { font-size:14px; color:#9ca3af; margin:0 0 8px; font-weight:600; }
+  .num { font-size:26px; font-weight:700; }
+  .up { color:#4ade80; } .down { color:#f87171; }
+  .tag { display:inline-block; font-size:12px; border:1px solid #334155; border-radius:999px; padding:2px 8px; color:#cbd5e1; margin-left:6px; }
+  .note { font-size:12px; color:#9ca3af; margin-top:20px; line-height:1.7; }
+  .warn { color:#fbbf24; }
+</style>
+</head>
+<body>
+<h1>台美股大盤快照 <span class="tag" id="gen"></span></h1>
+<p class="sub">測試版：GitHub Actions 定時／手動抓取後自動更新，不需經過 Muse、不需核准。</p>
+<div class="grid" id="cards"><p>載入中…</p></div>
+<p class="note" id="notes"></p>
+<script>
+function fmt(n){ return n==null ? "—" : n.toLocaleString("en-US"); }
+function pct(p){ if(p==null) return ""; const s = (p>0?"+":"")+p.toFixed(2)+"%"; return `<span class="${p>=0?"up":"down"}">${s}</span>`; }
+function card(title, date, state, numHtml, extra){
+  return `<div class="card"><h2>${title}<span class="tag">${date}・${state}</span></h2><div class="num">${numHtml}</div><div>${extra||""}</div></div>`;
+}
+fetch("data.json").then(r=>r.json()).then(d=>{
+  document.getElementById("gen").textContent = "更新於台北 " + d.generated_at_taipei;
+  const tw = d.taiwan, us = d.us;
+  document.getElementById("cards").innerHTML =
+    card("台股加權", tw.date, tw.state, fmt(tw.close)+" "+pct(tw.change_pct),
+      `盤中高 ${fmt(tw.high)}／低 ${fmt(tw.low)}`) +
+    card("S&P 500", us.date, us.state, fmt(us.sp500.close)+" "+pct(us.sp500.change_pct)) +
+    card("Nasdaq", us.date, us.state, fmt(us.nasdaq.close)+" "+pct(us.nasdaq.change_pct)) +
+    card("道瓊", us.date, us.state, fmt(us.dow.close)+" "+pct(us.dow.change_pct)) +
+    card("費城半導體", us.date, us.state, fmt(us.sox.close)+" "+pct(us.sox.change_pct)) +
+    card("美股 VIX", us.date, us.state, fmt(us.vix_us)) +
+    card("台股 VIX", d.taiwan_vix.date, "收盤", fmt(d.taiwan_vix.close)) +
+    card("外資買賣超", d.foreign.date, "收盤",
+      (d.foreign.net_buy_sell_100m_twd>=0?"買超 ":"賣超 ")+fmt(Math.abs(d.foreign.net_buy_sell_100m_twd))+" 億",
+      `<span style="font-size:12px;color:#9ca3af">${d.foreign.source}</span>`) +
+    card("CNN 恐懼與貪婪", d.fear_greed.as_of||"—", d.fear_greed.status==="updated"?"已更新":"未更新",
+      d.fear_greed.score==null?"—":d.fear_greed.score+"（"+(d.fear_greed.rating||"")+"）",
+      d.fear_greed.status!=="updated"?`<span class="warn" style="font-size:12px">${d.fear_greed.status}</span>`:"");
+  document.getElementById("notes").innerHTML =
+    "資料來源：Yahoo Finance（指數與 VIX）、證交所 BFI82U（外資買賣超）、期交所（台股 VIX）、CNN（恐懼與貪婪）。<br>" +
+    d.notes.map(n=>n).join("<br>") +
+    "<br>注意：GitHub Pages 發布是自動的，push 後即公開，沒有核准步驟；這正是它比 Muse 公開頁方便、也更需要小心的地方。";
+}).catch(e=>{
+  document.getElementById("cards").innerHTML = "<p>讀取 data.json 失敗："+e+"</p>";
+});
+</script>
+</body>
+</html>
