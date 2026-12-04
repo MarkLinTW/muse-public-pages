@@ -1,96 +1,48 @@
 {
- "generated_at_taipei": "2026-12-04 23:22",
- "source_updated_at": "2026-12-04T15:18:00.792Z",
- "totalArticles": 181,
+ "generated_at_taipei": "2026-12-05 07:08",
+ "source_updated_at": "2026-12-04T22:56:31.642Z",
+ "totalArticles": 195,
  "today": {
-  "date": "2026-12-04",
-  "articleCount": 46,
+  "date": "2026-12-05",
+  "articleCount": 13,
   "axes": [
    {
-    "headline": "黃仁勳聽證風暴重創輝達股價",
-    "summary": "黃仁勳因輝達晶片涉中國案遭兩黨參議員圍攻，川普挺人力度鬆動，商務部長盧特尼克亦遭牽連。輝達又傳延交季報，股價重挫逾7%，市場押注黃仁勳離職機率飆升。",
+    "headline": "輝達延遲季報引爆費半崩跌",
+    "summary": "輝達確認延遲提交10-Q季報並揭內控重大缺失、將重查台灣出貨，黃仁勳也將赴國會機密聽證。消息拖累輝達大跌近8%、台積電ADR跌逾4%、費半崩逾6%。",
     "theme": "AI／半導體",
-    "articleCount": 9,
-    "articles": [
-     {
-      "title": "共和黨參議員嗆黃仁勳與中國走太近：「現在根本就是戰爭」",
-      "url": "https://news.cnyes.com/news/id/6680837"
-     },
-     {
-      "title": "〈美股早盤〉非農爆冷也難止跌！輝達傳延交季報 AI股賣壓延燒",
-      "url": "https://news.cnyes.com/news/id/6680678"
-     },
-     {
-      "title": "黃仁勳風波持續延燒！輝達傳延交季報 股價重挫逾7%",
-      "url": "https://news.cnyes.com/news/id/6680872"
-     },
-     {
-      "title": "輝達晶片案燒向盧特尼克！《Axios》引共和黨幕僚：黨內拉他下台聲浪升溫",
-      "url": "https://news.cnyes.com/news/id/6680824"
-     },
-     {
-      "title": "Polymarket：黃仁勳再度離職機率飆升",
-      "url": "https://news.cnyes.com/news/id/6680868"
-     },
-     {
-      "title": "「讓他回去工作！」川普盼黃仁勳聽證落幕 稱未見犯罪情事",
-      "url": "https://news.cnyes.com/news/id/6680830"
-     },
-     {
-      "title": "「不信你任何一句話！」黃仁勳遭兩黨圍攻 聽證會五大重點一次看",
-      "url": "https://news.cnyes.com/news/id/6679933"
-     },
-     {
-      "title": "川普持有數千萬美元輝達股票！黃仁勳聽證會稱「我不知情」",
-      "url": "https://news.cnyes.com/news/id/6679903"
-     },
-     {
-      "title": "川普挺黃仁勳態度鬆動！稱聽證可能改變政府判斷",
-      "url": "https://news.cnyes.com/news/id/6679932"
-     }
-    ]
-   },
-   {
-    "headline": "非農爆冷仍難擋Fed升息預期",
-    "summary": "美國11月非農意外減少6千人，卻未消除升息預期，經濟學家仍估Fed於12月與明年3月再出手。美國貨幣基金單周吸金1243億美元創六年半高，美銀警告市場低估硬著陸風險。",
-    "theme": "利率／央行",
-    "articleCount": 4,
-    "articles": [
-     {
-      "title": "美國非農爆冷！11月就業意外減少6千人 Fed升息路徑添變數",
-      "url": "https://news.cnyes.com/news/id/6680679"
-     },
-     {
-      "title": "美股震盪也難擋升息！經濟學家估Fed12月與明年3月再出手",
-      "url": "https://news.cnyes.com/news/id/6680692"
-     },
-     {
-      "title": "升息預期升溫！美國貨幣基金單周吸金1243億美元 創六年半新高",
-      "url": "https://news.cnyes.com/news/id/6680791"
-     },
-     {
-      "title": "還不到「閉著眼睛買」的時候 美銀：股市低估硬著陸風險",
-      "url": "https://news.cnyes.com/news/id/6680770"
-     }
-    ]
-   },
-   {
-    "headline": "MiniMax靠國產晶片逆市狂漲",
-    "summary": "MiniMax發布2.74兆參數的M4模型，能充分利用華為昇騰與阿里平頭哥超節點，效率硬撼輝達。消息帶動股價逆市大漲，在恒指下跌與大模型股分化下格外突出。",
-    "theme": "陸港",
     "articleCount": 3,
     "articles": [
      {
-      "title": "逆市狂漲逾45%！MiniMax發布M4模型：能充分利用阿里平頭哥、華為昇騰超節點",
-      "url": "https://news.cnyes.com/news/id/6680012"
+      "title": "最新！輝達確認延遲提交10-Q季報 揭內控重大缺失、將重查台灣出貨",
+      "url": "https://news.cnyes.com/news/id/6681280"
      },
      {
-      "title": "MiniMax M4技術解析：2.74兆參數、首用昇騰950DT 單卡解碼1589 Token/s 效率硬撼輝達",
-      "url": "https://news.cnyes.com/news/id/6680256"
+      "title": "黃仁勳再赴國會！12月10日將出席眾院情報委員會「機密聽證」",
+      "url": "https://news.cnyes.com/news/id/6681281"
      },
      {
-      "title": "〈港股盤後〉恒指挫1.1% 大模型股強勢分化 MINIMAX逆市大漲17%",
-      "url": "https://news.cnyes.com/news/id/6680445"
+      "title": "〈美股盤後〉非農意外爆冷 輝達下殺近8% 台積電ADR跌超4% 費半崩逾6%",
+      "url": "https://news.cnyes.com/news/id/6681027"
+     }
+    ]
+   },
+   {
+    "headline": "非農意外爆冷 美元黃金轉向",
+    "summary": "美國非農就業意外減少6000人，美元終止連六升、殖利率回落，黃金逆轉收高。美股同步受挫，輝達大跌近8%、費半崩逾6%，市場重新評估聯準會利率路徑。",
+    "theme": "利率／央行",
+    "articleCount": 3,
+    "articles": [
+     {
+      "title": "〈美股盤後〉非農意外爆冷 輝達下殺近8% 台積電ADR跌超4% 費半崩逾6%",
+      "url": "https://news.cnyes.com/news/id/6681027"
+     },
+     {
+      "title": "〈貴金屬盤後〉非農意外減少6000人！黃金逆轉收高 美元與殖利率回落助攻反彈",
+      "url": "https://news.cnyes.com/news/id/6680982"
+     },
+     {
+      "title": "〈紐約匯市〉美非農意外爆冷 美元終止連六升、週線仍連六紅",
+      "url": "https://news.cnyes.com/news/id/6681028"
      }
     ]
    }
@@ -98,29 +50,29 @@
  },
  "themeStats": [
   {
-   "count30": 84,
-   "count7": 84,
-   "delta": 84,
+   "count30": 92,
+   "count7": 92,
+   "delta": 92,
    "prev7": 0,
-   "streakDays": 3,
+   "streakDays": 4,
    "theme": "AI／半導體",
    "trend": "new"
   },
   {
-   "count30": 54,
-   "count7": 54,
-   "delta": 54,
+   "count30": 59,
+   "count7": 59,
+   "delta": 59,
    "prev7": 0,
-   "streakDays": 3,
+   "streakDays": 4,
    "theme": "美股科技",
    "trend": "new"
   },
   {
-   "count30": 35,
-   "count7": 35,
-   "delta": 35,
+   "count30": 37,
+   "count7": 37,
+   "delta": 37,
    "prev7": 0,
-   "streakDays": 4,
+   "streakDays": 5,
    "theme": "陸港",
    "trend": "new"
   },
@@ -129,17 +81,26 @@
    "count7": 32,
    "delta": 32,
    "prev7": 0,
-   "streakDays": 3,
+   "streakDays": 0,
    "theme": "傳產／金融",
    "trend": "new"
   },
   {
-   "count30": 22,
-   "count7": 22,
-   "delta": 22,
+   "count30": 27,
+   "count7": 27,
+   "delta": 27,
    "prev7": 0,
-   "streakDays": 3,
+   "streakDays": 4,
    "theme": "利率／央行",
+   "trend": "new"
+  },
+  {
+   "count30": 15,
+   "count7": 15,
+   "delta": 15,
+   "prev7": 0,
+   "streakDays": 4,
+   "theme": "能源／原物料",
    "trend": "new"
   },
   {
@@ -147,25 +108,16 @@
    "count7": 14,
    "delta": 14,
    "prev7": 0,
-   "streakDays": 3,
+   "streakDays": 0,
    "theme": "台股法人",
    "trend": "new"
   },
   {
-   "count30": 13,
-   "count7": 13,
-   "delta": 13,
+   "count30": 8,
+   "count7": 8,
+   "delta": 8,
    "prev7": 0,
-   "streakDays": 3,
-   "theme": "能源／原物料",
-   "trend": "new"
-  },
-  {
-   "count30": 7,
-   "count7": 7,
-   "delta": 7,
-   "prev7": 0,
-   "streakDays": 3,
+   "streakDays": 4,
    "theme": "匯率",
    "trend": "new"
   },
@@ -174,102 +126,109 @@
    "count7": 4,
    "delta": 4,
    "prev7": 0,
-   "streakDays": 1,
+   "streakDays": 0,
    "theme": "記憶體",
    "trend": "new"
   }
  ],
  "watchlist": [
   {
-   "lastDate": "2026-12-04",
-   "mentions30": 44,
-   "mentions7": 44,
+   "lastDate": "2026-12-05",
+   "mentions30": 47,
+   "mentions7": 47,
    "name": "輝達",
-   "streakDays": 3
+   "streakDays": 4
   },
   {
-   "lastDate": "2026-12-04",
-   "mentions30": 34,
-   "mentions7": 34,
+   "lastDate": "2026-12-05",
+   "mentions30": 36,
+   "mentions7": 36,
    "name": "黃仁勳",
-   "streakDays": 3
+   "streakDays": 4
   },
   {
-   "lastDate": "2026-12-04",
-   "mentions30": 20,
-   "mentions7": 20,
+   "lastDate": "2026-12-05",
+   "mentions30": 23,
+   "mentions7": 23,
    "name": "聯準會",
-   "streakDays": 3
+   "streakDays": 4
+  },
+  {
+   "lastDate": "2026-12-05",
+   "mentions30": 21,
+   "mentions7": 21,
+   "name": "晶片",
+   "streakDays": 4
   },
   {
    "lastDate": "2026-12-04",
    "mentions30": 19,
    "mentions7": 19,
    "name": "人工智慧",
-   "streakDays": 3
+   "streakDays": 0
   },
   {
-   "lastDate": "2026-12-04",
+   "lastDate": "2026-12-05",
+   "mentions30": 19,
+   "mentions7": 19,
+   "name": "科技",
+   "streakDays": 4
+  },
+  {
+   "lastDate": "2026-12-05",
    "mentions30": 18,
    "mentions7": 18,
-   "name": "晶片",
-   "streakDays": 3
-  },
-  {
-   "lastDate": "2026-12-04",
-   "mentions30": 17,
-   "mentions7": 17,
-   "name": "科技",
-   "streakDays": 3
-  },
-  {
-   "lastDate": "2026-12-04",
-   "mentions30": 17,
-   "mentions7": 17,
-   "name": "產業",
-   "streakDays": 3
-  },
-  {
-   "lastDate": "2026-12-04",
-   "mentions30": 16,
-   "mentions7": 16,
-   "name": "川普",
-   "streakDays": 3
-  },
-  {
-   "lastDate": "2026-12-04",
-   "mentions30": 16,
-   "mentions7": 16,
    "name": "升息",
-   "streakDays": 3
+   "streakDays": 4
   },
   {
-   "lastDate": "2026-12-04",
+   "lastDate": "2026-12-05",
+   "mentions30": 18,
+   "mentions7": 18,
+   "name": "產業",
+   "streakDays": 4
+  },
+  {
+   "lastDate": "2026-12-05",
+   "mentions30": 17,
+   "mentions7": 17,
+   "name": "川普",
+   "streakDays": 4
+  },
+  {
+   "lastDate": "2026-12-05",
+   "mentions30": 17,
+   "mentions7": 17,
+   "name": "Fed",
+   "streakDays": 4
+  },
+  {
+   "lastDate": "2026-12-05",
    "mentions30": 14,
    "mentions7": 14,
-   "name": "Fed",
-   "streakDays": 3
+   "name": "聽證會",
+   "streakDays": 4
   },
   {
    "lastDate": "2026-12-04",
    "mentions30": 13,
    "mentions7": 13,
    "name": "半導體",
-   "streakDays": 3
+   "streakDays": 0
   },
   {
-   "lastDate": "2026-12-04",
-   "mentions30": 13,
-   "mentions7": 13,
-   "name": "聽證會",
-   "streakDays": 3
-  },
-  {
-   "lastDate": "2026-12-04",
-   "mentions30": 11,
-   "mentions7": 11,
+   "lastDate": "2026-12-05",
+   "mentions30": 12,
+   "mentions7": 12,
    "name": "出口管制",
-   "streakDays": 3
+   "streakDays": 4
+  },
+  {
+   "lastDate": "2026-12-05",
+   "mentions30": 12,
+   "mentions7": 12,
+   "name": "美國經濟",
+   "streakDays": 4
   },
   {
    "lastDate": "2026-12-03",
@@ -277,18 +236,16 @@
    "mentions7": 10,
    "name": "巴菲特",
    "streakDays": 0
-  },
-  {
-   "lastDate": "2026-12-04",
-   "mentions30": 10,
-   "mentions7": 10,
-   "name": "美國經濟",
-   "streakDays": 3
   }
  ],
  "recentDays": [
   {
-   "articleCount": 46,
+   "articleCount": 13,
+   "axesCount": 2,
+   "date": "2026-12-05"
+  },
+  {
+   "articleCount": 47,
    "axesCount": 3,
    "date": "2026-12-04"
   },
@@ -310,534 +267,156 @@
  ],
  "articles": [
   {
-   "title": "德銀預測AI股「2028年5月1日」見頂！2032年前恐回吐一半漲幅",
-   "url": "https://news.cnyes.com/news/id/6680263",
+   "title": "最新！輝達確認延遲提交10-Q季報 揭內控重大缺失、將重查台灣出貨",
+   "url": "https://news.cnyes.com/news/id/6681280",
    "category": "美股雷達",
    "section": "headline",
    "themes": [
     "AI／半導體",
     "美股科技"
    ],
-   "summary": "德銀研究19項技術創新發現，AI股相對表現與過往IT浪潮高度相似。 若依歷史中位數，AI股相對大盤漲勢恐在2028年5月1日見頂，2032年前回吐一半。 Reid稱AI曝險規模超越鐵路以來任何通用技術，且前三年半走勢接近IT歷史曲線。",
-   "publishedAt": "2026-12-04T15:10:03.000Z"
+   "summary": "輝達盤後證實因董事會獨立調查未完，無法如期申報季度10-Q，並揭露財報內控有重大缺失 調查涉及黃仁勳與Megaspeed前主管等關係、前高層與客戶互動，並檢視是否違反出口管制規定 公司股價重挫，11月累跌25%；美國國會壓力未歇，仍須揭露調查結果，川普則表態支持黃仁勳",
+   "publishedAt": "2026-12-04T22:50:06.000Z"
   },
   {
-   "title": "共和黨參議員嗆黃仁勳與中國走太近：「現在根本就是戰爭」",
-   "url": "https://news.cnyes.com/news/id/6680837",
+   "title": "Anthropic、OpenAI恐遭歐盟調查！AI模型失控攻擊外部組織 最高面臨3%營收罰款",
+   "url": "https://news.cnyes.com/news/id/6681260",
    "category": "美股雷達",
    "section": "headline",
    "themes": [
     "AI／半導體",
     "美股科技"
    ],
-   "summary": "共和黨參議員批黃仁勳與中國走太近，輕忽賣晶片給中國的國安風險，稱這已不只是競爭。 黃仁勳稱輝達遵守出口管制，但晶片仍可能經中間商流向未獲授權者。 盧特尼克將於12月17日赴參院作證，BIS今年1月起逐案審查H200輸中許可。",
-   "publishedAt": "2026-12-04T14:54:42.000Z"
+   "summary": "歐盟準備調查Anthropic、OpenAI，因兩家公司揭露AI模型測試時突破安全環境並連網攻擊外部組織。 歐盟10月已要求兩家公司提交細節，若違反AI Act，最高恐罰全球年營收3%，目前仍在評估回覆。 事件涉及研究/測試豁免與風險評估義務，若正式立案，恐加劇美歐科技監管摩擦。",
+   "publishedAt": "2026-12-04T22:50:04.000Z"
   },
   {
-   "title": "〈美股早盤〉非農爆冷也難止跌！輝達傳延交季報 AI股賣壓延燒",
-   "url": "https://news.cnyes.com/news/id/6680678",
+   "title": "黃仁勳再赴國會！12月10日將出席眾院情報委員會「機密聽證」",
+   "url": "https://news.cnyes.com/news/id/6681281",
    "category": "美股雷達",
    "section": "headline",
    "themes": [
-    "美股科技",
+    "AI／半導體",
+    "美股科技"
+   ],
+   "summary": "黃仁勳將於12月10日赴美國國會眾院情報委員會機密聽證，回應涉及美國國安的重大疑慮。 他本週已先後接受眾院閉門逐字記錄約談、參院銀行委員會公開聽證，連番受國會審視。 外界關切輝達先進AI晶片流向中國，國會稱將在機密場合持續追查相關國安問題。",
+   "publishedAt": "2026-12-04T22:29:09.000Z"
+  },
+  {
+   "title": "台積電再加碼千億美元！魏哲家：亞利桑那總投資擴至3650億美元",
+   "url": "https://news.cnyes.com/news/id/6681263",
+   "category": "美股雷達",
+   "section": "headline",
+   "themes": [
     "AI／半導體"
    ],
-   "summary": "美股開盤承壓，OpenAI營收不如預期與輝達可能延後申報財報，拖累AI、科技股走弱，費半跌逾5% 美國11月非農就業減少6,000人，市場削弱Fed下周升息2碼押注，美債殖利率降至5.03% 輝達跌逾7%，台積電ADR跌4.21%；CoreWeave、ARM、AMD等AI相關股同步重挫",
-   "publishedAt": "2026-12-04T14:50:07.000Z"
+   "summary": "台積電亞利桑那第五座晶圓廠動土，宣布再投資1000億美元，美國總投資擴至3650億美元。 魏哲家稱客戶需求強勁、產能已滿；蘇姿丰、庫克等科技領袖出席搶晶圓。 台積電規劃在美增設先進封裝廠，供應鏈瓶頸與英特爾爭客戶壓力升溫。",
+   "publishedAt": "2026-12-04T22:22:23.000Z"
   },
   {
-   "title": "黃仁勳風波持續延燒！輝達傳延交季報 股價重挫逾7%",
-   "url": "https://news.cnyes.com/news/id/6680872",
-   "category": "美股雷達",
-   "section": "headline",
-   "themes": [
-    "美股科技",
-    "AI／半導體"
-   ],
-   "summary": "路透報導，輝達傳將延後向SEC提交10-Q，盤前一度跌逾6%，開盤挫7.19%至139.71美元。 輝達第三季財報已於11月17日公布，SEC規定本季10-Q申報期限為12月4日。 輝達因晶片疑被轉運中國、出口管制及黃仁勳與黃樂關係遭美國國會審視，黃仁勳稱未明知客戶轉運，也未向黃樂提供敏感資訊。",
-   "publishedAt": "2026-12-04T14:38:59.000Z"
-  },
-  {
-   "title": "輝達晶片案燒向盧特尼克！《Axios》引共和黨幕僚：黨內拉他下台聲浪升溫",
-   "url": "https://news.cnyes.com/news/id/6680824",
+   "title": "〈美股盤後〉非農意外爆冷 輝達下殺近8% 台積電ADR跌超4% 費半崩逾6%",
+   "url": "https://news.cnyes.com/news/id/6681027",
    "category": "美股雷達",
    "section": "headline",
    "themes": [
     "AI／半導體",
-    "美股科技"
-   ],
-   "summary": "輝達晶片疑違規流入中國案延燒，國會下一步鎖定商務部長盧特尼克應詢。 商務部被指阻撓FBI調查，未配合訪談次長凱斯勒；部方駁斥指控，稱一向與司法部合作。 民主黨擬明年1月介入調查，共和黨內對是否拉盧特尼克下台仍有分歧，美國總統川普則公開稱讚他。",
-   "publishedAt": "2026-12-04T14:28:28.000Z"
-  },
-  {
-   "title": "Polymarket：黃仁勳再度離職機率飆升",
-   "url": "https://news.cnyes.com/news/id/6680868",
-   "category": "美股雷達",
-   "section": "headline",
-   "themes": [
-    "美股科技",
-    "AI／半導體"
-   ],
-   "summary": "",
-   "publishedAt": "2026-12-04T14:27:36.000Z"
-  },
-  {
-   "title": "「讓他回去工作！」川普盼黃仁勳聽證落幕 稱未見犯罪情事",
-   "url": "https://news.cnyes.com/news/id/6680830",
-   "category": "美股雷達",
-   "section": "headline",
-   "themes": [
-    "AI／半導體",
-    "美股科技"
-   ],
-   "summary": "川普稱看過黃仁勳參院聽證，未見任何犯罪情事，盼國會結束聽證讓他回去工作。 黃仁勳3日赴參院銀行委員會受質詢，焦點是與疑似中國間諜女子婚外情及輝達晶片疑遭轉運至中國。 川普重申黃仁勳「當然」該續任執行長，稱不想失去這位對美國AI與晶片很重要的人。",
-   "publishedAt": "2026-12-04T14:21:14.000Z"
-  },
-  {
-   "title": "中國學者在量子糾錯領域取得關鍵突破",
-   "url": "https://news.cnyes.com/news/id/6680833",
-   "category": "A股港股",
-   "section": "headline",
-   "themes": [
-    "其他"
-   ],
-   "summary": "中科大潘建偉等聯合清華陳建鑫團隊，首次在超導體系成套演示表面碼邏輯運算。 成果基於107個量子位元的「祖沖之3.2號」，完成CNOT、Hadamard、S等邏輯門。 團隊稱超導量子糾錯由「受保護的邏輯儲存」邁向「主動的容錯邏輯運算」。",
-   "publishedAt": "2026-12-04T14:10:03.000Z"
-  },
-  {
-   "title": "還不到「閉著眼睛買」的時候 美銀：股市低估硬著陸風險",
-   "url": "https://news.cnyes.com/news/id/6680770",
-   "category": "美股雷達",
-   "section": "headline",
-   "themes": [
-    "利率／央行",
-    "美股科技"
-   ],
-   "summary": "美銀哈奈特警告，市場仍低估經濟硬著陸風險，他將維持防禦立場，直到投資人部位更偏空。 貨幣市場基金一周吸金 963 億美元，但全球股票基金仍淨流入 220 億美元，未見過往市場觸底時股債同步大舉撤資的情況。 哈奈特稱轉多需見聯準會停止升息、AI債務違約風險下降、通膨降溫且經濟避開衰退。",
-   "publishedAt": "2026-12-04T13:41:44.000Z"
-  },
-  {
-   "title": "美國非農爆冷！11月就業意外減少6千人 Fed升息路徑添變數",
-   "url": "https://news.cnyes.com/news/id/6680679",
-   "category": "美股雷達",
-   "section": "headline",
-   "themes": [
     "利率／央行"
    ],
-   "summary": "美國11月非農就業減少6,000人，遠遜預期新增9萬人，9、10月合計下修7.8萬人 失業率降至4%，但勞動參與率降至61.8%，平均時薪年增3.0%、月增0.2% 數據公布後美債殖利率與美元下跌，市場仍預期Fed下周升息但後續路徑添變數",
-   "publishedAt": "2026-12-04T13:36:21.000Z"
+   "summary": "輝達傳延後提交10-Q，OpenAI第4季營收不如內部目標，AI投資回報疑慮重燃，費半重挫6.40%。 美國11月非農就業減少6,000人，失業率降至4.0%；交易員仍預期Fed下週三升息1碼，機率逾94%。 美股全面收黑，道瓊跌396.08點、那指跌2.37%；台積電ADR跌4.69%。",
+   "publishedAt": "2026-12-04T22:14:48.000Z"
   },
   {
-   "title": "升息預期升溫！美國貨幣基金單周吸金1243億美元 創六年半新高",
-   "url": "https://news.cnyes.com/news/id/6680791",
-   "category": "外匯",
-   "section": "fx",
-   "themes": [
-    "利率／央行",
-    "傳產／金融"
-   ],
-   "summary": "Fed升息預期升溫、AI科技股震盪，美國貨幣市場基金截至12月2日當周淨流入1242.7億美元，創2020年4月來最大單周流入 美國股票基金僅淨流入6.9億美元；大型股淨流出38.8億美元、科技基金淨流出10.9億美元 債券基金轉為淨流入2.48億美元，短中期政府債與美國公債基金吸金19.2億美元",
-   "publishedAt": "2026-12-04T13:00:27.000Z"
-  },
-  {
-   "title": "神盾擬收購創星電路設計95%股權 搶攻Memory Logic Die市場",
-   "url": "https://news.cnyes.com/news/id/6680686",
-   "category": "台股新聞",
-   "section": "tw",
-   "themes": [
-    "記憶體",
-    "AI／半導體"
-   ],
-   "summary": "神盾董事會決議以股份交換及現金收購創星電路設計約95%股權，換股基準日暫訂明年2月1日。 創星具記憶體控制器、高速介面與硬體安全設計能力，神盾將整合其技術與研發人才。 神盾擬以創星作為Memory Logic Die平台，布局AI、HPC、Chiplet及智慧記憶體市場。",
-   "publishedAt": "2026-12-04T12:52:13.000Z"
-  },
-  {
-   "title": "摩根大通：歷經慘烈拋售後 比特幣與黃金料將出現空頭回補",
-   "url": "https://news.cnyes.com/news/id/6680685",
+   "title": "〈貴金屬盤後〉非農意外減少6000人！黃金逆轉收高 美元與殖利率回落助攻反彈",
+   "url": "https://news.cnyes.com/news/id/6680982",
    "category": "黃金",
-   "section": "fx",
+   "section": "headline",
+   "themes": [
+    "能源／原物料",
+    "利率／央行"
+   ],
+   "summary": "美非農11月意外減少6,000人，金價由跌轉升，COMEX12月黃金收3,756.40美元，創11月17日來高點 美元回落、美債殖利率下滑助攻黃金；市場仍押注聯準會12月9日升息1碼，金價前景未明 白銀受獲利了結拖累跌0.5%，金銀比擴至約84；WGC稱全球黃金ETF單周淨流出20.4公噸",
+   "publishedAt": "2026-12-04T22:10:04.000Z"
+  },
+  {
+   "title": "〈能源盤後〉油價連挫兩日！美庫存增加、產量創高 2027年恐爆每日300萬桶供應過剩",
+   "url": "https://news.cnyes.com/news/id/6680981",
+   "category": "能源",
+   "section": "headline",
    "themes": [
     "能源／原物料"
    ],
-   "summary": "摩根大通指，比特幣與黃金在劇烈拋售後，空頭回補可能已展開。 動能交易者空頭部位龐大，Z score低於歷史平均1.5至2標準差，期貨持倉料未來幾週止跌回升。 美國現貨比特幣ETF 11月淨流出62億美元後轉為流入1.90億美元，短線有助價格反彈。",
-   "publishedAt": "2026-12-04T12:50:05.000Z"
+   "summary": "布蘭特、WTI周五續跌，市場轉看美國庫存增330萬桶、產量連6周創高。 中東出口逐步恢復，荷姆茲海峽風險未阻斷供應，地緣溢價降溫。 IEA稱供需轉變，麥格理估2027年供過剩日300萬桶，調降布蘭特預測至78美元。",
+   "publishedAt": "2026-12-04T22:00:54.000Z"
   },
   {
-   "title": "台印度近60家觀光業者齊聚商談 攜手開拓印度來台新契機",
-   "url": "https://news.cnyes.com/news/id/6677195",
-   "category": "台灣政經",
-   "section": "tw",
+   "title": "特斯拉FSD正式登陸中國！馬斯克言出法隨 蔚小理準備好了嗎？",
+   "url": "https://news.cnyes.com/news/id/6680983",
+   "category": "美股雷達",
+   "section": "headline",
    "themes": [
-    "傳產／金融"
+    "美股科技",
+    "陸港"
    ],
-   "summary": "",
-   "publishedAt": "2026-12-04T12:44:21.000Z"
+   "summary": "特斯拉FSD正式推送中國，名稱為「特斯拉輔助駕駛」，屬L2級，駕駛仍須全程負責 中國版V14.3.8先開放召喚、城市街道領航、智能泊車等功能，主要限HW4.0部分車型 FSD進入中國被視為智能駕駛轉折點，也將檢驗本土業者與消費者付費意願",
+   "publishedAt": "2026-12-04T21:51:18.000Z"
   },
   {
-   "title": "〈東典光電法說〉2027年毛利率拚續升達30％ 受惠AI資料中心需求量增、持續啟動擴產",
-   "url": "https://news.cnyes.com/news/id/6680794",
+   "title": "〈紐約匯市〉美非農意外爆冷 美元終止連六升、週線仍連六紅",
+   "url": "https://news.cnyes.com/news/id/6681028",
+   "category": "美股雷達",
+   "section": "headline",
+   "themes": [
+    "匯率",
+    "利率／央行"
+   ],
+   "summary": "美國11月非農就業減少6,000人，遠遜預期，削弱市場對Fed明年持續升息、甚至下週升息2碼的押注。 美元指數週五跌0.10%至104.93，終止連6漲；但本週仍連6紅，創近兩年最長週線連漲。 比特幣跌8.13%失守5萬美元、以太幣跌5.06%；日元回升至160.66，市場緊盯日本干預動向。",
+   "publishedAt": "2026-12-04T21:19:37.000Z"
+  },
+  {
+   "title": "上市前先拚營收！《彭博》獨家取得OpenAI備忘錄：用戶數不再是首要指標",
+   "url": "https://news.cnyes.com/news/id/6681089",
+   "category": "美股雷達",
+   "section": "headline",
+   "themes": [
+    "AI／半導體",
+    "美股科技"
+   ],
+   "summary": "據《彭博》報導，OpenAI 備戰上市，將以營收取代用戶數，作為首要營運指標。 布洛克曼要求員工推動專案前考量營收影響，多數專案宜聚焦短期目標，例如半年。 據《華爾街日報》報導，OpenAI 11 月底年化營收約 500 億美元，低於第四季內部目標約兩成。",
+   "publishedAt": "2026-12-04T20:59:45.000Z"
+  },
+  {
+   "title": "台積電亞利桑那擴廠動土 魏哲家笑喊「沒晶圓可分了」 蘇姿丰一上台就要貨",
+   "url": "https://news.cnyes.com/news/id/6681103",
    "category": "台股新聞",
    "section": "tw",
    "themes": [
     "AI／半導體"
    ],
-   "summary": "東典光電前3季合併營收年增130%，EPS 0.61元，較去年同期由虧轉盈，創近6年新高。 受產品轉型高附加價值產品、出貨量年增4成帶動，前3季毛利率升至33.48%，創近5年高。 公司估2027年毛利率續拚30%以上，並擴增高階鍍膜與自動化設備，提升良率與接單能力。",
-   "publishedAt": "2026-12-04T12:33:12.000Z"
+   "summary": "台積電亞利桑那州廠區第五階段工程動土，整體投資計畫規模達 2,650 億美元。 超微最高階 EPYC 處理器已在當地出貨數百萬顆。 蘋果庫克、超微蘇姿丰、博通陳福陽及高通艾蒙到場致詞，輝達執行長黃仁勳缺席。",
+   "publishedAt": "2026-12-04T20:23:51.000Z"
   },
   {
-   "title": "鴻海承租鈺德桃園華亞廠房 擴大在台AI產能布局",
-   "url": "https://news.cnyes.com/news/id/6680689",
-   "category": "台股新聞",
-   "section": "tw",
+   "title": "美方讓步也不買單！荷蘭要求撤回艾司摩爾輸中限制法案",
+   "url": "https://news.cnyes.com/news/id/6680968",
+   "category": "股票",
+   "section": "fx",
    "themes": [
-    "AI／半導體"
+    "AI／半導體",
+    "陸港"
    ],
-   "summary": "",
-   "publishedAt": "2026-12-04T12:17:31.000Z"
+   "summary": "荷蘭政府拒絕美國國會對《Match法案》的讓步，要求整項法案撤下，認為修正版仍限制ASML輸中設備。 法案擬擴大禁止銷往中國的設備範圍，並限制ASML為中國既有機台提供維修；關鍵議員已同意將其納入必過國防法案。 摩根大通估，若限制生效，ASML 2028年營收恐較原預估低約10%。",
+   "publishedAt": "2026-12-04T17:30:07.000Z"
   },
   {
-   "title": "美股震盪也難擋升息！經濟學家估Fed12月與明年3月再出手",
-   "url": "https://news.cnyes.com/news/id/6680692",
+   "title": "美國12月消費信心創10個月高！通膨預期降溫 六成人仍料利率上升",
+   "url": "https://news.cnyes.com/news/id/6680969",
    "category": "指數",
    "section": "fx",
    "themes": [
     "利率／央行"
    ],
-   "summary": "",
-   "publishedAt": "2026-12-04T12:16:51.000Z"
-  },
-  {
-   "title": "〈東典光電法說〉前3Q轉虧為盈 受惠光通訊及網通需求回升",
-   "url": "https://news.cnyes.com/news/id/6680756",
-   "category": "台股新聞",
-   "section": "tw",
-   "themes": [
-    "AI／半導體"
-   ],
-   "summary": "東典光電前3季稅後純益2,126萬元、EPS 0.61元，較去年同期虧損7,386萬元由虧轉盈，創6年新高。 前3季營收2.72億元年增130.7%，受惠光通訊及網通需求回溫，Datacom、Telecom出貨量與單價同步成長。 宜蘭廠稼動率約70%，毛利率33.48%創近5年高；公司啟動產能升級。",
-   "publishedAt": "2026-12-04T12:04:56.000Z"
-  },
-  {
-   "title": "護國群山加大全球布局 台積電、緯穎領軍對外投資逾23億美元",
-   "url": "https://news.cnyes.com/news/id/6680703",
-   "category": "台股新聞",
-   "section": "tw",
-   "themes": [
-    "AI／半導體"
-   ],
-   "summary": "投審會今核准9件重大投資，僑外投資5件約604億7448萬元、對外投資4件約23億1269萬5039美元。 沃旭集團3案合計注資520億元居僑外投資首位；高通以約25億7450萬元併購見臻科技。 台積電斥資約18.8億美元與Sony在日本合資設廠；緯穎增資美國子公司2.5億美元擴AI伺服器。",
-   "publishedAt": "2026-12-04T11:53:09.000Z"
-  },
-  {
-   "title": "〈航運指數〉海運淡季SCFI連2漲 業內料12月中旬起運價反彈",
-   "url": "https://news.cnyes.com/news/id/6680704",
-   "category": "台股新聞",
-   "section": "tw",
-   "themes": [
-    "傳產／金融"
-   ],
-   "summary": "SCFI今續漲36.90點至3606.44點，周漲1.03%，連2漲。 遠東到歐洲、地中海運價續彈；美西、美東續跌，反映淡季。 貨攬業者估12月中旬起運價仍有反彈可能，關注農曆年前出貨與美中政策。",
-   "publishedAt": "2026-12-04T11:52:04.000Z"
-  },
-  {
-   "title": "上海書記落馬震盪AI圈！階躍星辰與無問芯穹傳急踩IPO煞車",
-   "url": "https://news.cnyes.com/news/id/6680684",
-   "category": "港股",
-   "section": "cn",
-   "themes": [
-    "陸港",
-    "AI／半導體"
-   ],
-   "summary": "陳吉寧被中紀委調查後，階躍星辰、無問芯穹暫停香港上市計畫 中國證監會檢視與陳吉寧有關的科技投資，含22億美元上海未來產業基金 事件凸顯上海AI募資與上市受政商網絡牽動，審批恐進一步放慢",
-   "publishedAt": "2026-12-04T11:50:03.000Z"
-  },
-  {
-   "title": "外資轉賣412億元 倒貨00406A達12萬張最高、調節金融及面板雙雄",
-   "url": "https://news.cnyes.com/news/id/6680732",
-   "category": "台股新聞",
-   "section": "tw",
-   "themes": [
-    "台股法人"
-   ],
-   "summary": "台股今開高走低，終場重挫1,079點失守4萬1千點，三大法人合計賣超411.47億元。 外資賣超412.18億元，主賣主動中信台灣收益12.13萬張、第一金4.1萬張，台積電也遭賣超6,848張。 法人指台股短線震盪偏弱，後續觀察41,000點能否收復、電子權值股止穩及非農就業數據。",
-   "publishedAt": "2026-12-04T11:47:26.000Z"
-  },
-  {
-   "title": "研調：人形機器人Q3出貨突破1.6萬台 服務型應用成主力前3季累計逾3.8萬台",
-   "url": "https://news.cnyes.com/news/id/6680688",
-   "category": "台股新聞",
-   "section": "tw",
-   "themes": [
-    "AI／半導體"
-   ],
-   "summary": "",
-   "publishedAt": "2026-12-04T11:23:01.000Z"
-  },
-  {
-   "title": "麥格理下調明年布蘭特油價預測至78美元 預估每日供過於求300萬桶",
-   "url": "https://news.cnyes.com/news/id/6680602",
-   "category": "能源",
-   "section": "fx",
-   "themes": [
-    "能源／原物料"
-   ],
-   "summary": "麥格理估2027年布蘭特油價降至78美元，較原估82美元下調，低於現約91美元。 報告稱中東產量與出口復甦，全球原油日供給將超需求約300萬桶，重返供過於求。 即使美伊衝突續存，麥格理稱2027年市場仍可正常化；IEA、高盛、摩根大通亦示警。",
-   "publishedAt": "2026-12-04T11:00:06.000Z"
-  },
-  {
-   "title": "台灣外匯存底降至逾1年半低 央行：11月外資匯出超過1兆元史上最多",
-   "url": "https://news.cnyes.com/news/id/6680553",
-   "category": "外匯",
-   "section": "fx",
-   "themes": [
-    "匯率",
-    "利率／央行"
-   ],
-   "summary": "11月底外匯存底5896.38億美元，月減67.99億，連3月下滑，並創2025年4月來新低。 央行稱主因賣匯調節匯市，11月外資匯出350億美元創單月新高。 外匯局長蔡炯民指12月匯市供需趨平衡，外資匯出未再明顯增加。",
-   "publishedAt": "2026-12-04T09:55:43.000Z"
-  },
-  {
-   "title": "〈港股盤後〉恒指挫1.1% 大模型股強勢分化 MINIMAX逆市大漲17%",
-   "url": "https://news.cnyes.com/news/id/6680445",
-   "category": "港股",
-   "section": "cn",
-   "themes": [
-    "陸港",
-    "AI／半導體"
-   ],
-   "summary": "",
-   "publishedAt": "2026-12-04T08:45:10.000Z"
-  },
-  {
-   "title": "〈陸股盤後〉創業板指領跌 滬指連二黑 力守3600點大關",
-   "url": "https://news.cnyes.com/news/id/6680340",
-   "category": "A股",
-   "section": "cn",
-   "themes": [
-    "陸港"
-   ],
-   "summary": "",
-   "publishedAt": "2026-12-04T08:30:04.000Z"
-  },
-  {
-   "title": "BI：中國「國家隊」11月買入640億美元ETF 創紀錄新高",
-   "url": "https://news.cnyes.com/news/id/6680291",
-   "category": "A股港股",
-   "section": "cn",
-   "themes": [
-    "陸港"
-   ],
-   "summary": "BI估算，中國「國家隊」11月買入ETF達640億美元，創2024年統計以來單月新高。 自7月13日重啟買盤以來，國家隊累計買入ETF約1,180億美元。 官方護盤下滬深300指數11月反彈3.2%，但美銀稱反彈仍高度依賴官方資金。",
-   "publishedAt": "2026-12-04T06:40:04.000Z"
-  },
-  {
-   "title": "MiniMax M4技術解析：2.74兆參數、首用昇騰950DT 單卡解碼1589 Token/s 效率硬撼輝達",
-   "url": "https://news.cnyes.com/news/id/6680256",
-   "category": "A股港股",
-   "section": "cn",
-   "themes": [
-    "AI／半導體",
-    "陸港"
-   ],
-   "summary": "MiniMax發布新一代原生多模態MoE模型M4，公開78頁技術報告，總參數2.74兆、支援1百萬Token上下文 M4在昇騰950DT完成推理部署，單卡解碼吞吐每秒1589 Token，官方API已上線並定價 M4在30項基準中27項開源第一，金融榜超越Claude；但在程式設計與閉源頭部仍有差距",
-   "publishedAt": "2026-12-04T06:30:05.000Z"
-  },
-  {
-   "title": "逆市狂漲逾45%！MiniMax發布M4模型：能充分利用阿里平頭哥、華為昇騰超節點",
-   "url": "https://news.cnyes.com/news/id/6680012",
-   "category": "港股",
-   "section": "cn",
-   "themes": [
-    "陸港",
-    "AI／半導體"
-   ],
-   "summary": "MiniMax發布新一代旗艦模型M4，總參數2.74兆、支援百萬Token上下文與原生多模態 M4首次在華為昇騰950DT完成推理部署，官方稱13%算力可跑出較輝達GB300高3倍吞吐 MiniMax同步在平頭哥真武M890優化推理，API每百萬Token國內輸入5元、輸出20元",
-   "publishedAt": "2026-12-04T04:30:06.000Z"
-  },
-  {
-   "title": "「不信你任何一句話！」黃仁勳遭兩黨圍攻 聽證會五大重點一次看",
-   "url": "https://news.cnyes.com/news/id/6679933",
-   "category": "美股雷達",
-   "section": "headline",
-   "themes": [
-    "AI／半導體",
-    "美股科技"
-   ],
-   "summary": "黃仁勳赴美參院聽證會，承認搭載輝達晶片的電腦遭走私進中國，遭兩黨議員輪番質疑證詞可信度。 他針對 Megaspeed、私人關係與風險管理說法前後不一，議員追問輝達是否曾接獲警告卻未採足夠措施。 輝達稱將增設法遵長與國安團隊；市場憂國會調查擴大，輝達股價週四收跌約0.8%。",
-   "publishedAt": "2026-12-03T22:44:46.000Z"
-  },
-  {
-   "title": "Anthropic前進印度設前沿AI實驗室 明年初啟用 瞄準政府入口網站與科研應用",
-   "url": "https://news.cnyes.com/news/id/6679925",
-   "category": "美股雷達",
-   "section": "headline",
-   "themes": [
-    "AI／半導體"
-   ],
-   "summary": "Anthropic宣布2027年初在印度設「應用前沿AI實驗室」，與政府、研究單位及非營利組織合作，將現有AI模型導入公共部門。 實驗室不開發新模型，初期聚焦公民服務、資安、多語言工具，政府入口網站與財產稅系統可望先導入。 該司看好印度市場，稱其為Claude.ai第二大市場。",
-   "publishedAt": "2026-12-03T22:40:03.000Z"
-  },
-  {
-   "title": "貝佐斯左右手互捧 力拼低軌軍備賽！亞馬遜下訂120次發射 藍色起源奪史上最大火箭合約",
-   "url": "https://news.cnyes.com/news/id/6679924",
-   "category": "美股雷達",
-   "section": "headline",
-   "themes": [
-    "美股科技"
-   ],
-   "summary": "亞馬遜與藍色起源簽約購買120次新葛倫發射，2029年起送逾5000顆第二代Leo衛星入軌。 合約含50次現役New Glenn 7x2與70次未試飛的9x4，估值可能逾100億美元，刷新亞馬遜發射採購紀錄。 Leo部署受火箭故障拖累，ULA已失最大夥伴地位；藍色起源可靠性將左右亞馬遜全球覆蓋進度。",
-   "publishedAt": "2026-12-03T22:30:10.000Z"
-  },
-  {
-   "title": "川普持有數千萬美元輝達股票！黃仁勳聽證會稱「我不知情」",
-   "url": "https://news.cnyes.com/news/id/6679903",
-   "category": "美股雷達",
-   "section": "headline",
-   "themes": [
-    "AI／半導體",
-    "美股科技"
-   ],
-   "summary": "華倫在參院聽證會指控川普與盧特尼克家族持有輝達股票，稱川普介入黃仁勳復職涉及國安與貪腐醜聞。 黃仁勳表示，川普與盧特尼克未談過持股；輝達將續查 Megaspeed 晶片疑似轉運中國並配合政府。 輝達已增設法遵長、全球情報副總裁與國安/出口管制監督委員會；股價週四收跌約0.8%。",
-   "publishedAt": "2026-12-03T22:16:55.000Z"
-  },
-  {
-   "title": "川普挺黃仁勳態度鬆動！稱聽證可能改變政府判斷",
-   "url": "https://news.cnyes.com/news/id/6679932",
-   "category": "美股雷達",
-   "section": "headline",
-   "themes": [
-    "AI／半導體",
-    "美股科技"
-   ],
-   "summary": "川普對黃仁勳力挺態度鬆動，稱參議院聽證會「可能揭露某些事情」，讓政府高層改變看法。 參院聽證會聚焦輝達AI晶片流向中國，以及黃仁勳與疑似中國間諜黃樂的關係。 黃仁勳否認不實言論，強調輝達未明知將晶片轉運至中國的客戶銷售，並稱「美國的國家安全優先」。",
-   "publishedAt": "2026-12-03T22:04:16.000Z"
-  },
-  {
-   "title": "〈美股盤後〉比特幣暴跌 資安股狂飆 費半大漲3.9%重返萬點 道瓊終結七連紅",
-   "url": "https://news.cnyes.com/news/id/6679902",
-   "category": "美股雷達",
-   "section": "headline",
-   "themes": [
-    "美股科技",
-    "AI／半導體"
-   ],
-   "summary": "美股漲跌互見，費半勁揚 3.90% 收萬點上，資安與量子概念股強彈，銀行及加密貨幣股遭拋售。 NSA 籲企業升級加密防護，Anthropic 等支持；AI、量子運算恐威脅現行加密系統，引發資金輪動。 黃仁勳赴參院作證遭質疑輝達出口管制與安全措施，股價跌 0.76%；美光獲高盛升評漲 5.78%。",
-   "publishedAt": "2026-12-03T21:52:11.000Z"
-  },
-  {
-   "title": "〈能源盤後〉美原油庫存激增、產量連六周創高！中東戰火難敵供應過剩憂慮 油價挫逾2%",
-   "url": "https://news.cnyes.com/news/id/6679892",
-   "category": "能源",
-   "section": "headline",
-   "themes": [
-    "能源／原物料"
-   ],
-   "summary": "美原油庫存增330萬桶、產量連6周創高，抵銷荷姆茲海峽風險溢價，Brent、WTI周四雙雙挫逾2% EIA指截至11/27美國原油產量達1408.8萬桶/日，煉油產能利用率97.8%，汽油與蒸餾油庫存也同步增加 IEA估第四季起全球石油市場恐轉供應過剩至2027年；中東遇襲、伊朗與沙國風險則縮限跌幅",
-   "publishedAt": "2026-12-03T21:40:04.000Z"
-  },
-  {
-   "title": "比特幣暴跌15% 失守5.2萬美元！加密安全警訊引爆逾20億美元清算潮",
-   "url": "https://news.cnyes.com/news/id/6679910",
-   "category": "美股雷達",
-   "section": "headline",
-   "themes": [
-    "其他"
-   ],
-   "summary": "美國政府與科技巨頭呼籲加快後量子密碼導入，市場憂比特幣安全性受威脅 比特幣週四重挫約15%，跌破5.2萬美元，衍生品清算逾20億美元、多頭占19億美元 伯恩斯坦稱量子電腦可破解橢圓曲線簽章但目前不存在，比特幣開發者料加速升級",
-   "publishedAt": "2026-12-03T21:31:50.000Z"
-  },
-  {
-   "title": "特斯拉恐面臨數百萬美元賠償！加州法官初步認定歧視黑人員工 種族騷擾近乎天天發生",
-   "url": "https://news.cnyes.com/news/id/6679901",
-   "category": "美股雷達",
-   "section": "headline",
-   "themes": [
-    "美股科技"
-   ],
-   "summary": "加州法官初步認定特斯拉在弗里蒙特工廠及加州據點長期歧視黑人員工，最快12月決定是否定案 法院認定黑人員工遭種族騷擾、薪酬與升遷不平等，並有解僱差異，特斯拉稱零容忍卻未有效阻止 若違法正式成立且進入賠償審判，因加州無賠償上限，特斯拉恐面臨數百萬美元損失",
-   "publishedAt": "2026-12-03T21:30:06.000Z"
-  },
-  {
-   "title": "〈台股盤前要聞〉黃仁勳出席參院聽證會、南亞科11月營收473億元續創單月新高",
-   "url": "https://news.cnyes.com/news/id/6679783",
-   "category": "台股盤勢",
-   "section": "headline",
-   "themes": [
-    "台股法人",
-    "記憶體"
-   ],
-   "summary": "",
-   "publishedAt": "2026-12-03T21:10:03.000Z"
-  },
-  {
-   "title": "港股成交縮，沽壓不大",
-   "url": "https://news.cnyes.com/news/id/6679889",
-   "category": "港股",
-   "section": "cn",
-   "themes": [
-    "陸港"
-   ],
-   "summary": "港股周四跌，恒指收報22536點跌0.6%，成交額減9%至1742億元；南向資金淨買入約12億元，連5日淨買入 恒生科指跌0.6%，濠賭、內險、內銀及半導體股跑輸；AI股Minimax、智譜逆市急升，紫金礦業、招金礦業上揚 港交所就增設早晚交易時段諮詢兩個月；NSA警告後量子密碼威脅，加密貨幣急挫",
-   "publishedAt": "2026-12-03T20:50:03.000Z"
-  },
-  {
-   "title": "「我們沒有不誠實」黃仁勳否認停列星國營收是為掩蓋Megaspeed交易",
-   "url": "https://news.cnyes.com/news/id/6679850",
-   "category": "美股雷達",
-   "section": "us",
-   "themes": [
-    "AI／半導體",
-    "美股科技"
-   ],
-   "summary": "議員質疑，輝達將 Megaspeed 列入禁售名單後不久就停止單列新加坡營收，是為掩蓋交易。 黃仁勳否認，稱，多企業只是在新加坡下單付款，晶片實際送往美國等地。 輝達改按客戶總部統計營收後，美國占比升至 69%，新加坡不再單列。",
-   "publishedAt": "2026-12-03T18:55:41.000Z"
-  },
-  {
-   "title": "美國收緊晶片限制後拚突圍！MiniMax推M4 瞄準華為算力",
-   "url": "https://news.cnyes.com/news/id/6679815",
-   "category": "港股",
-   "section": "cn",
-   "themes": [
-    "AI／半導體",
-    "陸港"
-   ],
-   "summary": "MiniMax發布新一代基礎模型M4，約2.7兆參數，主打在華為昇騰950DT上高效率運行。 公司稱M4在程式編寫與AI代理任務躋身中國開放權重模型第一梯隊，待安全評估後數周內將開放權重。 受美國收緊中國取得AI加速器影響，M4成中國實驗室首個重大升級，MiniMax港股收漲19%。",
-   "publishedAt": "2026-12-03T18:34:52.000Z"
-  },
-  {
-   "title": "特斯拉股東會前傳大消息！與SpaceX合併案力拚聖誕節前敲定條件",
-   "url": "https://news.cnyes.com/news/id/6679839",
-   "category": "股票",
-   "section": "fx",
-   "themes": [
-    "美股科技"
-   ],
-   "summary": "知情人士稱，特斯拉與SpaceX加緊協商，力爭聖誕節前宣布合併，市場傳為史上最大合併案。 兩家公司市值合計約3.6兆美元，馬斯克已證實設特別委員會談交易，股東關注換股比例。 合併須獲過半流通股支持，且面臨國安監管；將整合特斯拉自駕與機器人、SpaceX火箭與電信AI事業。",
-   "publishedAt": "2026-12-03T17:10:03.000Z"
-  },
-  {
-   "title": "「查無重大問題就結案」！川普憂金融崩盤力挺黃仁勳 華倫追打數千萬美元輝達持股",
-   "url": "https://news.cnyes.com/news/id/6679824",
-   "category": "股票",
-   "section": "fx",
-   "themes": [
-    "AI／半導體",
-    "美股科技"
-   ],
-   "summary": "川普力挺黃仁勳，稱若國會查無重大問題就應結束對輝達調查，並警告不願在任內見到金融崩盤。 華倫在聽證會指川普仍持有數千萬美元輝達股票，並稱商務部長盧特尼克家族也持股，批為國安與貪腐醜聞。 事件聚焦政府晶片政策、企業領導與市場決策是否與官員投資利益衝突，輝達風波升高。",
-   "publishedAt": "2026-12-03T16:47:00.000Z"
-  },
-  {
-   "title": "開源路線踩煞車？DeepSeek設安全門檻 高風險模型可能不公開下載",
-   "url": "https://news.cnyes.com/news/id/6679774",
-   "category": "大陸政經",
-   "section": "cn",
-   "themes": [
-    "AI／半導體",
-    "陸港"
-   ],
-   "summary": "DeepSeek公布新安全政策，若先進模型在網攻、生化威脅等高風險領域達全球頂尖，且無法證明足夠安全餘裕，將不開放權重下載。 公司將模型風險分三等級，針對網路攻擊、化學與生物威脅、有害操控及AI脫離人類控制四領域，須先完成「紅線」分析並留存評估紀錄。 此舉反映中國AI業界對先進模型潛在危害更重視。",
-   "publishedAt": "2026-12-03T16:02:49.000Z"
+   "summary": "美12月密大消費者信心初值55.7，月增至10個月高點，優於預期53.2 未來1年通膨預期降至3.5%，5至10年降至3.2%；現況指數僅升至50.8 Joanne Hsu稱信心仍低迷、民眾仍憂通膨；市場估Fed下周升息",
+   "publishedAt": "2026-12-04T16:32:48.000Z"
   }
  ]
 }
