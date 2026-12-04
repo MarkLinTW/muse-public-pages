@@ -1,7 +1,7 @@
 # 台美股大盤公開快照 — 自動更新
 # 手動按鈕：GitHub repo → Actions → 選這條工作流 → Run workflow
 # 定時：台股收盤後（週一至五 09:55 UTC＝17:55 台北）、
-#       晚間一次（週一至五 13:00 UTC＝21:00 台北）、
+#       晚間一次（每天 13:00 UTC＝21:00 台北）、
 #       美股收盤後（週一至五 21:20 UTC＝美東 16:20／台北次日 05:20）
 # GitHub 排程可能延遲數分鐘到數十分鐘，是平台特性，不是故障。
 name: 更新公開快照
@@ -10,7 +10,7 @@ on:
   workflow_dispatch:
   schedule:
     - cron: "55 9 * * 1-5"
-    - cron: "0 13 * * 1-5"
+    - cron: "0 13 * * *"
     - cron: "20 21 * * 1-5"
 
 permissions:
@@ -33,4 +33,5 @@ jobs:
           git add docs/tai-mei-gu/
           git diff --cached --quiet || git commit -m "更新快照與歷史數據 $(date -u +%Y-%m-%dT%H:%M:%SZ)"
           git push
+
 
