@@ -179,7 +179,11 @@
   td.rk{ color:var(--mut2); font-weight:650; }
 
   /* ---------- 崩盤史 ---------- */
-  .crashgrid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(430px,1fr)); gap:12px; }
+  .crashgrid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(430px,1fr)); gap:12px; margin-bottom:6px; }
+  .crashgroup{ font-size:15.5px; font-weight:700; margin:20px 0 10px; display:flex; align-items:center; gap:9px; }
+  .crashgroup:first-child{ margin-top:2px; }
+  .crashgroup::before{ content:""; width:4px; height:17px; border-radius:2px;
+    background:linear-gradient(180deg, var(--amber), #b45309); }
   @media (max-width:520px){ .crashgrid{ grid-template-columns:1fr; } }
   .crash{
     background:linear-gradient(165deg, #131f3a, var(--panel) 60%, var(--panel2));
@@ -305,7 +309,7 @@
 
 <h2 class="sec">崩盤史</h2>
 <p class="secsub">美股自 1929、台股自 1990 的主要崩盤事件，跌幅以收盤高低點計算，點位與主因附來源連結。</p>
-<div class="crashgrid" id="crashes"><p>載入中…</p></div>
+<div id="crashes"><p>載入中…</p></div>
 
 <footer id="foot"></footer>
 </div>
@@ -682,18 +686,25 @@ Promise.all([
   document.getElementById("extSub").innerHTML =
     `單日漲跌幅為全歷史統計，最新交易日的漲跌幅會自動挑戰漲／跌前 5 名（極值更新至 ${ref.extremes_as_of||"—"}）；最大回撤為人工整理，不自動更新。`;
 
-  /* 崩盤史 */
-  document.getElementById("crashes").innerHTML = ref.crashes.map(c=>`
+  /* 崩盤史：比照私人空間事件簿分組（美股在前、台股在後），卡片欄位順序亦同 */
+  const crashCard = c => `
     <div class="crash">
       <div class="chead">
         <h3><span class="mkt ${c.market}">${c.market==="tw"?"台股":"美股"}</span>${c.name}</h3>
         <div class="drop down">${c.declinePct}%<small>峰 → 谷跌幅</small></div>
       </div>
-      <div class="meta">${c.indexName}：${c.peakDate} 高點 ${fmt(c.peakValue)} <span class="arr">→</span> ${c.troughDate} 低點 ${fmt(c.troughValue)}<br><span class="rec">復原：${c.recoveryText}</span></div>
+      <div class="meta">${c.indexName}：${c.peakDate} 高點 ${fmt(c.peakValue)} <span class="arr">→</span> ${c.troughDate} 低點 ${fmt(c.troughValue)}</div>
       <div class="cause">${c.cause}</div>
+      <div class="meta"><span class="rec">收復：${c.recoveryText}</span></div>
       ${c.note?`<div class="note">註：${c.note}</div>`:""}
-      ${c.sourceUrl?`<div class="note">來源：<a href="${c.sourceUrl}" target="_blank" rel="noopener">${c.sourceUrl}</a></div>`:""}
-    </div>`).join("");
+      ${c.sourceUrl?`<div class="note">資料來源：<a href="${c.sourceUrl}" target="_blank" rel="noopener">${c.sourceUrl}</a></div>`:""}
+    </div>`;
+  document.getElementById("crashes").innerHTML =
+    [["us","美股（1929 年起）"],["tw","台股（1990 年起）"]].map(([mk,label])=>{
+      const list = ref.crashes.filter(c=>c.market===mk);
+      if(!list.length) return "";
+      return `<h3 class="crashgroup">${label}</h3><div class="crashgrid">${list.map(crashCard).join("")}</div>`;
+    }).join("");
 
   document.getElementById("foot").innerHTML =
     "資料來源：Yahoo Finance（指數與美股 VIX 日線）、期交所台指選擇權波動率指數月檔（台股 VIX）、證交所 BFI82U 三大法人買賣金額統計表（外資買賣超）、CNN Fear &amp; Greed（恐懼與貪婪）。<br>" +
