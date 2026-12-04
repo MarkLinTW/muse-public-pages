@@ -56,5 +56,15 @@ CNN 是唯一未驗證的來源。腳本的處理方式：抓不到不報錯，�
 
 - `scripts/fetch_data.py` — 抓取腳本，只用 Python 標準函式庫。口徑規則寫在檔案開頭。
 - `.github/workflows/update.yml` — 手動觸發＋兩次定時排程（台股收盤後、美股收盤後）。
-- `docs/index.html` — 靜態頁面（深色、中文），讀 `docs/data.json` 渲染。
-- `docs/data.json` — 腳本實測跑出的當下數據（執行時會被覆寫）。
+- `docs/index.html` — 站台總覽頁，列出底下所有公開頁面。
+- `docs/tai-mei-gu/index.html` — 台美股快照頁（深色、中文），讀同資料夾的 `data.json` 渲染。
+- `docs/tai-mei-gu/data.json` — 腳本抓到的當下數據（工作流執行時會被覆寫）。
+
+## 共用站台結構（2026-12-04 起）
+
+這個 repo 是所有公開頁面共用的家，repo 名稱 `public-pages`，
+站台網址 `https://marklintw.github.io/public-pages/`，每頁一個子資料夾：
+
+- `tai-mei-gu/` — 台美股大盤監控公開快照（GitHub Actions 自動更新）
+- 之後新增的公開頁（例：文章分享頁）比照辦理，一頁一資料夾，並在
+  `docs/index.html` 總覽頁加一張卡片。
