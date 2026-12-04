@@ -213,7 +213,7 @@ Promise.all([
     `<div class="card"><h3>美股 VIX（${us.date}）</h3><div class="num">${fmt(us.vix_us)}</div><div class="small">芝加哥期權交易所波動率指數</div></div>`,
     `<div class="card"><h3>台股 VIX（${d.taiwan_vix.date}）</h3><div class="num">${fmt(d.taiwan_vix.close)}</div><div class="small">${d.taiwan_vix.source}</div></div>`,
     `<div class="card"><h3>外資買賣超（${d.foreign.date}）</h3><div class="num"><span class="${d.foreign.net_buy_sell_100m_twd>=0?"up":"down"}">${d.foreign.net_buy_sell_100m_twd>=0?"買超":"賣超"} ${fmt(Math.abs(d.foreign.net_buy_sell_100m_twd))} 億</span></div><div class="small">${d.foreign.source}（外資及陸資，不含外資自營商）</div></div>`,
-    `<div class="card"><h3>CNN 恐懼與貪婪（${fg.as_of||"—"}）</h3><div class="num">${fg.score==null?"—":fmt(fg.score,1)} <span style="font-size:16px">${fgZone(fg.score)}</span></div><div class="small">${fgStale?`<span class="warn">未即時更新：${fg.status}</span>`:"本次已更新至資料日期"}</div></div>`
+    `<div class="card"><h3>CNN 恐懼與貪婪（${fg.as_of||"—"}）</h3><div class="num">${fg.score==null?"—":fmt(fg.score,0)} <span style="font-size:16px">${fgZone(fg.score)}</span></div><div class="small">${fgStale?`<span class="warn">未即時更新：${fg.status}</span>`:"本次已更新至資料日期"}</div></div>`
   ];
   document.getElementById("cards").innerHTML = cards.join("");
 
