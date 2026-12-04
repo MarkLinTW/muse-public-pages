@@ -1,5 +1,5 @@
 {
- "generated_at_taipei": "2026-12-04 15:34",
+ "generated_at_taipei": "2026-12-04 15:56",
  "taiwan": {
   "date": "2026-12-04",
   "state": "收盤",
@@ -37,6 +37,7 @@
  },
  "foreign": {
   "date": "2026-12-04",
+  "net_exact_twd": -41218359239,
   "net_buy_sell_100m_twd": -412.18,
   "foreign_proprietary_100m_twd": 0.0,
   "source": "證交所 BFI82U 三大法人買賣金額統計表"
