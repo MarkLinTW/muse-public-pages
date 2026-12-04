@@ -230,7 +230,7 @@
   <div class="phead">
     <div>
       <h3>恐懼與貪婪 vs S&amp;P 500</h3>
-      <p class="desc">左軸：CNN 恐懼與貪婪指數（0–100）；右軸：S&amp;P 500 收盤。恐懼與貪婪從機房 IP 抓不到時會停在最近可得值，見上方市場情緒區標示。</p>
+      <p class="desc">左軸：CNN 恐懼與貪婪指數（0–100）；右軸：S&amp;P 500 收盤。恐懼與貪婪若來源異常會停在最近可得值，見上方市場情緒區標示。</p>
     </div>
     <div class="legend">
       <span class="li"><span class="sw" style="background:#f59e0b"></span>恐懼與貪婪</span>
@@ -607,7 +607,7 @@ Promise.all([
   document.getElementById("foot").innerHTML =
     "資料來源：Yahoo Finance（指數與美股 VIX 日線）、期交所台指選擇權波動率指數月檔（台股 VIX）、證交所 BFI82U 三大法人買賣金額統計表（外資買賣超）、CNN Fear &amp; Greed（恐懼與貪婪）。<br>" +
     "口徑說明：盤中／收盤依市場當地時間與資料日期判斷，兩者不混用；歷年極值一律以收盤價計算。外資買賣超採 BFI82U「外資及陸資（不含外資自營商）」列，與證交所盤後新聞稿口徑不同（例：2026-12-03 BFI82U 為買超 343.77 億、新聞稿為 363.21 億），引用時請註明來源。<br>" +
-    "恐懼與貪婪指數由 CNN 伺服器抓取，GitHub 機房 IP 常被擋，抓不到時沿用最近可得值並在卡片上標示日期，不會假裝是當日新值。<br>" +
+    "恐懼與貪婪指數由 CNN 伺服器抓取（CNN 會擋不像瀏覽器的請求，腳本以瀏覽器標頭抓取）；來源異常時沿用最近可得值並在卡片上標示日期，不會假裝是當日新值。<br>" +
     "本頁由 GitHub Actions 自動更新（台北時間平日台股收盤後與美股收盤後各一次，亦可手動觸發），內容僅供參考，不構成投資建議。";
 }).catch(e=>{
   document.getElementById("idxCards").innerHTML = `<p class="err">資料載入失敗：${e}</p>`;
