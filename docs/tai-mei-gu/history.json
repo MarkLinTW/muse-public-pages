@@ -12605,7 +12605,8 @@
     "date": "2026-12-04",
     "value": -412.18,
     "high": null,
-    "low": null
+    "low": null,
+    "exact": -41218359239
    }
   ]
  },
