@@ -136,6 +136,7 @@ repo `MarkLinTW/muse-public-pages`（公開），Pages 來源為 main 分支
 每頁一個子資料夾：
 
 - `tai-mei-gu/` — 本頁，台美股大盤監控公開版
+- `ju-heng/` — 鉅亨趨勢追蹤公開鏡像（見「鉅亨趨勢追蹤頁」一節）
 - 之後新增的公開頁（例：文章分享頁）比照辦理，一頁一資料夾，並在
   `docs/index.html` 總覽頁加一張卡片。
 
@@ -145,13 +146,27 @@ repo `MarkLinTW/muse-public-pages`（公開），Pages 來源為 main 分支
 
 ## 與 Muse 私人空間的關係
 
-- Muse 私人空間「台美股大盤監控」仍是**主資料庫**：它有每日兩次的
-  排程更新與完整的策展內容，本頁的種子資料（history、reference）
-  就是 2026-12-04 從它匯出的。
-- 本頁自給自足：種子之後的資料由 GitHub 工作流自己抓、自己長，
-  不再依賴空間，也不會回寫空間。兩邊數字同源同口徑，但更新時間
-  可能略有先後。
-- Muse 的舊公開快照連結（muse.ai）仍並存，未切換、未更動。
+- Muse 私人空間「台美股大盤監控」與其 muse.ai 公開快照頁已於
+  2026-12-04 依用戶決定刪除，兩條更新排程一併移除。本頁的種子資料
+  （history、reference）即是刪除前從空間匯出的完整內容，無資料遺失。
+- 本頁自此是台美股監控的**唯一公開版**，由 GitHub 工作流自給自足
+  更新，不再依賴任何 Muse 空間。
+
+## 鉅亨趨勢追蹤頁（ju-heng/）
+
+- 網址：https://marklintw.github.io/muse-public-pages/ju-heng/
+- 資料來源是 Muse 私人空間「鉅亨趨勢追蹤」（鉅亨網頭條、台股、美股、
+  陸港、期匯；空間排程每天 06:50 台北時間更新）。空間是唯一資料來源，
+  本頁只是公開鏡像。
+- 同步方式與台美股頁不同：主軸歸納與熱度統計是空間的編輯成果，無法
+  由純抓取腳本複製，因此由 Muse 排程 `ju-heng-github-sync` 每天約
+  07:05（台北）執行：呼叫空間 getoverview 與 listarticles（當日）→
+  寫入 `scripts/ju_heng_overview.json`、`scripts/ju_heng_articles.json`
+  → `scripts/build_ju_heng.py` 產生 `docs/ju-heng/data.json` → 推送
+  repo。成功靜默、失敗才回報主聊天。
+- 頁面內容：今日主軸（附組成新聞的精確連結）、主題熱度榜（近 7／30
+  天、連續天數）、續追清單、今日新聞存檔、近日存檔。頁面本體
+  `docs/ju-heng/index.html` 為靜態檔，只在改版時推送。
 
 ## 檔案
 
