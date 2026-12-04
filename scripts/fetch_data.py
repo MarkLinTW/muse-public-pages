@@ -35,7 +35,7 @@ import urllib.request
 from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
 
-UA = {"User-Agent": "Mozilla/5.0 (public-pages)"}
+UA = {"User-Agent": "Mozilla/5.0 (muse-public-pages)"}
 TAIPEI = ZoneInfo("Asia/Taipei")
 NEW_YORK = ZoneInfo("America/New_York")
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
