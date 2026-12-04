@@ -45,6 +45,14 @@ from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
 UA = {"User-Agent": "Mozilla/5.0 (muse-public-pages)"}
+# CNN 的端點會擋「不像瀏覽器」的請求（裸請求回 HTTP 418）；帶完整瀏覽器標頭可通過（2026-12-04 實測）。
+CNN_HEADERS = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+                  "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "Referer": "https://www.cnn.com/markets/fear-and-greed",
+    "Accept": "application/json, text/plain, */*",
+    "Accept-Language": "en-US,en;q=0.9",
+}
 TAIPEI = ZoneInfo("Asia/Taipei")
 NEW_YORK = ZoneInfo("America/New_York")
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -220,7 +228,9 @@ def fg_rating(score):
 def fetch_cnn_fear_greed():
     """成功時回傳 (歷史點 list, 最新資訊 dict)；失敗直接 raise，由呼叫端降級。"""
     url = "https://production.dataviz.cnn.io/index/fearandgreed/graphdata"
-    data = get_json(url)
+    req = urllib.request.Request(url, headers=CNN_HEADERS)
+    with urllib.request.urlopen(req, timeout=30) as r:
+        data = json.loads(r.read().decode("utf-8"))
     points = []
     for pt in data.get("fear_and_greed_historical", {}).get("data", []):
         dt_utc = datetime.fromtimestamp(pt["x"] / 1000, tz=timezone.utc)
