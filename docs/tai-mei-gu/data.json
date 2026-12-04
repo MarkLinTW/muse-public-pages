@@ -1,5 +1,5 @@
 {
- "generated_at_taipei": "2026-12-04 14:55",
+ "generated_at_taipei": "2026-12-04 15:34",
  "taiwan": {
   "date": "2026-12-04",
   "state": "收盤",
@@ -36,16 +36,16 @@
   "source": "期交所台指選擇權波動率指數月檔"
  },
  "foreign": {
-  "date": "2026-12-03",
-  "net_buy_sell_100m_twd": 343.77,
+  "date": "2026-12-04",
+  "net_buy_sell_100m_twd": -412.18,
   "foreign_proprietary_100m_twd": 0.0,
   "source": "證交所 BFI82U 三大法人買賣金額統計表"
  },
  "fear_greed": {
   "score": 47,
-  "rating": "Neutral",
+  "rating": "neutral",
   "as_of": "2026-12-04",
-  "status": "CNN 來源目前無法取得，顯示最近一次分數"
+  "status": "updated"
  },
  "notes": [
   "台股／美股「盤中／收盤」以市場當地時間判斷，盤中價只是現價。",

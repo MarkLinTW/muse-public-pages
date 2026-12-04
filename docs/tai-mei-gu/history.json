@@ -10345,13 +10345,13 @@
    },
    {
     "date": "2025-12-03",
-    "value": 24.77,
+    "value": 36.03,
     "high": null,
     "low": null
    },
    {
     "date": "2025-12-04",
-    "value": 36.03,
+    "value": 38.14,
     "high": null,
     "low": null
    },
@@ -10362,26 +10362,32 @@
     "low": null
    },
    {
-    "date": "2025-12-08",
+    "date": "2025-12-07",
     "value": 40.77,
     "high": null,
     "low": null
    },
    {
-    "date": "2025-12-09",
+    "date": "2025-12-08",
     "value": 40.94,
     "high": null,
     "low": null
    },
    {
-    "date": "2025-12-10",
+    "date": "2025-12-09",
     "value": 36.37,
     "high": null,
     "low": null
    },
    {
-    "date": "2025-12-11",
+    "date": "2025-12-10",
     "value": 43.74,
+    "high": null,
+    "low": null
+   },
+   {
+    "date": "2025-12-11",
+    "value": 39.29,
     "high": null,
     "low": null
    },
@@ -10392,26 +10398,32 @@
     "low": null
    },
    {
-    "date": "2025-12-15",
+    "date": "2025-12-14",
     "value": 49.31,
     "high": null,
     "low": null
    },
    {
-    "date": "2025-12-16",
+    "date": "2025-12-15",
     "value": 46.4,
     "high": null,
     "low": null
    },
    {
-    "date": "2025-12-17",
+    "date": "2025-12-16",
     "value": 37.69,
     "high": null,
     "low": null
    },
    {
-    "date": "2025-12-18",
+    "date": "2025-12-17",
     "value": 42.37,
+    "high": null,
+    "low": null
+   },
+   {
+    "date": "2025-12-18",
+    "value": 44.2,
     "high": null,
     "low": null
    },
@@ -10422,14 +10434,20 @@
     "low": null
    },
    {
-    "date": "2025-12-22",
+    "date": "2025-12-21",
     "value": 54.89,
     "high": null,
     "low": null
    },
    {
-    "date": "2025-12-23",
+    "date": "2025-12-22",
     "value": 58.57,
+    "high": null,
+    "low": null
+   },
+   {
+    "date": "2025-12-23",
+    "value": 58.0,
     "high": null,
     "low": null
    },
@@ -10440,20 +10458,32 @@
     "low": null
    },
    {
+    "date": "2025-12-25",
+    "value": 54.86,
+    "high": null,
+    "low": null
+   },
+   {
     "date": "2025-12-26",
     "value": 54.86,
     "high": null,
     "low": null
    },
    {
-    "date": "2025-12-29",
+    "date": "2025-12-28",
     "value": 47.89,
     "high": null,
     "low": null
    },
    {
-    "date": "2025-12-30",
+    "date": "2025-12-29",
     "value": 46.11,
+    "high": null,
+    "low": null
+   },
+   {
+    "date": "2025-12-30",
+    "value": 43.26,
     "high": null,
     "low": null
    },
@@ -10464,32 +10494,44 @@
     "low": null
    },
    {
+    "date": "2026-01-01",
+    "value": 45.23,
+    "high": null,
+    "low": null
+   },
+   {
     "date": "2026-01-02",
     "value": 45.23,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-01-05",
+    "date": "2026-01-04",
     "value": 47.6,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-01-06",
+    "date": "2026-01-05",
     "value": 52.86,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-01-07",
+    "date": "2026-01-06",
     "value": 48.57,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-01-08",
+    "date": "2026-01-07",
     "value": 48.37,
+    "high": null,
+    "low": null
+   },
+   {
+    "date": "2026-01-08",
+    "value": 54.11,
     "high": null,
     "low": null
    },
@@ -10500,26 +10542,32 @@
     "low": null
    },
    {
-    "date": "2026-01-12",
-    "value": 58,
+    "date": "2026-01-11",
+    "value": 58.0,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-01-13",
+    "date": "2026-01-12",
     "value": 59.09,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-01-14",
+    "date": "2026-01-13",
     "value": 58.63,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-01-15",
+    "date": "2026-01-14",
     "value": 63.66,
+    "high": null,
+    "low": null
+   },
+   {
+    "date": "2026-01-15",
+    "value": 63.77,
     "high": null,
     "low": null
    },
@@ -10530,20 +10578,26 @@
     "low": null
    },
    {
-    "date": "2026-01-20",
+    "date": "2026-01-19",
     "value": 50.86,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-01-21",
+    "date": "2026-01-20",
     "value": 53.86,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-01-22",
+    "date": "2026-01-21",
     "value": 54.77,
+    "high": null,
+    "low": null
+   },
+   {
+    "date": "2026-01-22",
+    "value": 54.89,
     "high": null,
     "low": null
    },
@@ -10554,26 +10608,32 @@
     "low": null
    },
    {
-    "date": "2026-01-26",
+    "date": "2026-01-25",
     "value": 57.66,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-01-27",
+    "date": "2026-01-26",
     "value": 64.97,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-01-28",
+    "date": "2026-01-27",
     "value": 65.54,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-01-29",
+    "date": "2026-01-28",
     "value": 63.83,
+    "high": null,
+    "low": null
+   },
+   {
+    "date": "2026-01-29",
+    "value": 58.6,
     "high": null,
     "low": null
    },
@@ -10584,26 +10644,32 @@
     "low": null
    },
    {
-    "date": "2026-02-02",
+    "date": "2026-02-01",
     "value": 63.4,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-02-03",
+    "date": "2026-02-02",
     "value": 43.34,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-02-04",
+    "date": "2026-02-03",
     "value": 47.23,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-02-05",
+    "date": "2026-02-04",
     "value": 34.94,
+    "high": null,
+    "low": null
+   },
+   {
+    "date": "2026-02-05",
+    "value": 45.37,
     "high": null,
     "low": null
    },
@@ -10614,26 +10680,32 @@
     "low": null
    },
    {
-    "date": "2026-02-09",
+    "date": "2026-02-08",
     "value": 48.49,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-02-10",
+    "date": "2026-02-09",
     "value": 47.23,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-02-11",
+    "date": "2026-02-10",
     "value": 49.91,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-02-12",
+    "date": "2026-02-11",
     "value": 36.36,
+    "high": null,
+    "low": null
+   },
+   {
+    "date": "2026-02-12",
+    "value": 33.84,
     "high": null,
     "low": null
    },
@@ -10644,20 +10716,26 @@
     "low": null
    },
    {
-    "date": "2026-02-17",
+    "date": "2026-02-16",
     "value": 33.31,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-02-18",
+    "date": "2026-02-17",
     "value": 34.16,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-02-19",
+    "date": "2026-02-18",
     "value": 34.4,
+    "high": null,
+    "low": null
+   },
+   {
+    "date": "2026-02-19",
+    "value": 42.34,
     "high": null,
     "low": null
    },
@@ -10668,26 +10746,32 @@
     "low": null
    },
    {
-    "date": "2026-02-23",
+    "date": "2026-02-22",
     "value": 32.54,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-02-24",
+    "date": "2026-02-23",
     "value": 40.26,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-02-25",
+    "date": "2026-02-24",
     "value": 43.14,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-02-26",
+    "date": "2026-02-25",
     "value": 42.91,
+    "high": null,
+    "low": null
+   },
+   {
+    "date": "2026-02-26",
+    "value": 41.17,
     "high": null,
     "low": null
    },
@@ -10698,26 +10782,32 @@
     "low": null
    },
    {
-    "date": "2026-03-02",
+    "date": "2026-03-01",
     "value": 34.29,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-03-03",
+    "date": "2026-03-02",
     "value": 31.63,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-03-04",
+    "date": "2026-03-03",
     "value": 33.07,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-03-05",
+    "date": "2026-03-04",
     "value": 31.63,
+    "high": null,
+    "low": null
+   },
+   {
+    "date": "2026-03-05",
+    "value": 25.26,
     "high": null,
     "low": null
    },
@@ -10728,14 +10818,20 @@
     "low": null
    },
    {
-    "date": "2026-03-09",
+    "date": "2026-03-08",
     "value": 22.23,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-03-10",
+    "date": "2026-03-09",
     "value": 20.27,
+    "high": null,
+    "low": null
+   },
+   {
+    "date": "2026-03-10",
+    "value": 18.31,
     "high": null,
     "low": null
    },
@@ -10746,32 +10842,44 @@
     "low": null
    },
    {
+    "date": "2026-03-12",
+    "value": 16.67,
+    "high": null,
+    "low": null
+   },
+   {
     "date": "2026-03-13",
     "value": 16.67,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-03-16",
+    "date": "2026-03-15",
     "value": 23.91,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-03-17",
+    "date": "2026-03-16",
     "value": 22.89,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-03-18",
+    "date": "2026-03-17",
     "value": 13.61,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-03-19",
+    "date": "2026-03-18",
     "value": 18.31,
+    "high": null,
+    "low": null
+   },
+   {
+    "date": "2026-03-19",
+    "value": 8.4,
     "high": null,
     "low": null
    },
@@ -10782,26 +10890,32 @@
     "low": null
    },
    {
-    "date": "2026-03-23",
+    "date": "2026-03-22",
     "value": 11.63,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-03-24",
+    "date": "2026-03-23",
     "value": 10.36,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-03-25",
+    "date": "2026-03-24",
     "value": 16.54,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-03-26",
+    "date": "2026-03-25",
     "value": 10.26,
+    "high": null,
+    "low": null
+   },
+   {
+    "date": "2026-03-26",
+    "value": 8.17,
     "high": null,
     "low": null
    },
@@ -10812,20 +10926,26 @@
     "low": null
    },
    {
-    "date": "2026-03-30",
+    "date": "2026-03-29",
     "value": 5.77,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-03-31",
+    "date": "2026-03-30",
     "value": 14.89,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-04-01",
+    "date": "2026-03-31",
     "value": 15.86,
+    "high": null,
+    "low": null
+   },
+   {
+    "date": "2026-04-01",
+    "value": 18.29,
     "high": null,
     "low": null
    },
@@ -10836,26 +10956,32 @@
     "low": null
    },
    {
-    "date": "2026-04-06",
+    "date": "2026-04-05",
     "value": 21.86,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-04-07",
+    "date": "2026-04-06",
     "value": 21.57,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-04-08",
+    "date": "2026-04-07",
     "value": 29.17,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-04-09",
+    "date": "2026-04-08",
     "value": 33.8,
+    "high": null,
+    "low": null
+   },
+   {
+    "date": "2026-04-09",
+    "value": 38.06,
     "high": null,
     "low": null
    },
@@ -10866,26 +10992,32 @@
     "low": null
    },
    {
-    "date": "2026-04-13",
+    "date": "2026-04-12",
     "value": 40.97,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-04-14",
+    "date": "2026-04-13",
     "value": 47.26,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-04-15",
+    "date": "2026-04-14",
     "value": 56.2,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-04-16",
+    "date": "2026-04-15",
     "value": 61.49,
+    "high": null,
+    "low": null
+   },
+   {
+    "date": "2026-04-16",
+    "value": 68.57,
     "high": null,
     "low": null
    },
@@ -10896,26 +11028,32 @@
     "low": null
    },
    {
-    "date": "2026-04-20",
+    "date": "2026-04-19",
     "value": 69.97,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-04-21",
+    "date": "2026-04-20",
     "value": 67.57,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-04-22",
+    "date": "2026-04-21",
     "value": 68.46,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-04-23",
+    "date": "2026-04-22",
     "value": 66.17,
+    "high": null,
+    "low": null
+   },
+   {
+    "date": "2026-04-23",
+    "value": 65.4,
     "high": null,
     "low": null
    },
@@ -10926,26 +11064,32 @@
     "low": null
    },
    {
-    "date": "2026-04-27",
+    "date": "2026-04-26",
     "value": 66.29,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-04-28",
+    "date": "2026-04-27",
     "value": 67.43,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-04-29",
+    "date": "2026-04-28",
     "value": 66.23,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-04-30",
+    "date": "2026-04-29",
     "value": 69.51,
+    "high": null,
+    "low": null
+   },
+   {
+    "date": "2026-04-30",
+    "value": 71.17,
     "high": null,
     "low": null
    },
@@ -10956,20 +11100,26 @@
     "low": null
    },
    {
-    "date": "2026-05-04",
+    "date": "2026-05-03",
     "value": 66.89,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-05-05",
+    "date": "2026-05-04",
     "value": 67.26,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-05-06",
+    "date": "2026-05-05",
     "value": 68.74,
+    "high": null,
+    "low": null
+   },
+   {
+    "date": "2026-05-06",
+    "value": 67.29,
     "high": null,
     "low": null
    },
@@ -10986,26 +11136,32 @@
     "low": null
    },
    {
-    "date": "2026-05-11",
+    "date": "2026-05-10",
     "value": 66.63,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-05-12",
+    "date": "2026-05-11",
     "value": 65.69,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-05-13",
+    "date": "2026-05-12",
     "value": 64.97,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-05-14",
+    "date": "2026-05-13",
     "value": 65.91,
+    "high": null,
+    "low": null
+   },
+   {
+    "date": "2026-05-14",
+    "value": 63.23,
     "high": null,
     "low": null
    },
@@ -11016,26 +11172,32 @@
     "low": null
    },
    {
-    "date": "2026-05-18",
+    "date": "2026-05-17",
     "value": 62.09,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-05-19",
+    "date": "2026-05-18",
     "value": 59.26,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-05-20",
+    "date": "2026-05-19",
     "value": 60.51,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-05-21",
+    "date": "2026-05-20",
     "value": 57.51,
+    "high": null,
+    "low": null
+   },
+   {
+    "date": "2026-05-21",
+    "value": 58.23,
     "high": null,
     "low": null
    },
@@ -11046,20 +11208,26 @@
     "low": null
    },
    {
-    "date": "2026-05-26",
+    "date": "2026-05-25",
     "value": 59.83,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-05-27",
+    "date": "2026-05-26",
     "value": 60.63,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-05-28",
+    "date": "2026-05-27",
     "value": 60.71,
+    "high": null,
+    "low": null
+   },
+   {
+    "date": "2026-05-28",
+    "value": 60.46,
     "high": null,
     "low": null
    },
@@ -11070,26 +11238,32 @@
     "low": null
    },
    {
-    "date": "2026-06-01",
+    "date": "2026-05-31",
     "value": 59.46,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-06-02",
+    "date": "2026-06-01",
     "value": 56.97,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-06-03",
+    "date": "2026-06-02",
     "value": 54.63,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-06-04",
+    "date": "2026-06-03",
     "value": 54.57,
+    "high": null,
+    "low": null
+   },
+   {
+    "date": "2026-06-04",
+    "value": 41.86,
     "high": null,
     "low": null
    },
@@ -11100,26 +11274,32 @@
     "low": null
    },
    {
-    "date": "2026-06-08",
+    "date": "2026-06-07",
     "value": 39.37,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-06-09",
+    "date": "2026-06-08",
     "value": 33.77,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-06-10",
+    "date": "2026-06-09",
     "value": 27.29,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-06-11",
+    "date": "2026-06-10",
     "value": 29.69,
+    "high": null,
+    "low": null
+   },
+   {
+    "date": "2026-06-11",
+    "value": 33.51,
     "high": null,
     "low": null
    },
@@ -11130,20 +11310,26 @@
     "low": null
    },
    {
-    "date": "2026-06-15",
+    "date": "2026-06-14",
     "value": 40.14,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-06-16",
+    "date": "2026-06-15",
     "value": 39.51,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-06-17",
+    "date": "2026-06-16",
     "value": 32.94,
+    "high": null,
+    "low": null
+   },
+   {
+    "date": "2026-06-17",
+    "value": 37.34,
     "high": null,
     "low": null
    },
@@ -11154,26 +11340,32 @@
     "low": null
    },
    {
-    "date": "2026-06-22",
+    "date": "2026-06-21",
     "value": 33.94,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-06-23",
+    "date": "2026-06-22",
     "value": 28.46,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-06-24",
+    "date": "2026-06-23",
     "value": 26.46,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-06-25",
+    "date": "2026-06-24",
     "value": 25.43,
+    "high": null,
+    "low": null
+   },
+   {
+    "date": "2026-06-25",
+    "value": 24.66,
     "high": null,
     "low": null
    },
@@ -11184,20 +11376,26 @@
     "low": null
    },
    {
-    "date": "2026-06-29",
+    "date": "2026-06-28",
     "value": 26.86,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-06-30",
+    "date": "2026-06-29",
     "value": 29.97,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-07-01",
+    "date": "2026-06-30",
     "value": 31.63,
+    "high": null,
+    "low": null
+   },
+   {
+    "date": "2026-07-01",
+    "value": 32.54,
     "high": null,
     "low": null
    },
@@ -11208,26 +11406,32 @@
     "low": null
    },
    {
-    "date": "2026-07-06",
+    "date": "2026-07-05",
     "value": 41.66,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-07-07",
+    "date": "2026-07-06",
     "value": 39.77,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-07-08",
+    "date": "2026-07-07",
     "value": 38.63,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-07-09",
+    "date": "2026-07-08",
     "value": 44.71,
+    "high": null,
+    "low": null
+   },
+   {
+    "date": "2026-07-09",
+    "value": 46.83,
     "high": null,
     "low": null
    },
@@ -11238,26 +11442,32 @@
     "low": null
    },
    {
-    "date": "2026-07-13",
+    "date": "2026-07-12",
     "value": 40.86,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-07-14",
+    "date": "2026-07-13",
     "value": 41.06,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-07-15",
+    "date": "2026-07-14",
     "value": 44.43,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-07-16",
+    "date": "2026-07-15",
     "value": 41.86,
+    "high": null,
+    "low": null
+   },
+   {
+    "date": "2026-07-16",
+    "value": 37.0,
     "high": null,
     "low": null
    },
@@ -11268,26 +11478,32 @@
     "low": null
    },
    {
-    "date": "2026-07-20",
+    "date": "2026-07-19",
     "value": 36.0,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-07-21",
+    "date": "2026-07-20",
     "value": 42.77,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-07-22",
+    "date": "2026-07-21",
     "value": 44.43,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-07-23",
+    "date": "2026-07-22",
     "value": 40.86,
+    "high": null,
+    "low": null
+   },
+   {
+    "date": "2026-07-23",
+    "value": 40.77,
     "high": null,
     "low": null
    },
@@ -11298,26 +11514,32 @@
     "low": null
    },
    {
-    "date": "2026-07-27",
+    "date": "2026-07-26",
     "value": 38.23,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-07-28",
+    "date": "2026-07-27",
     "value": 37.14,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-07-29",
+    "date": "2026-07-28",
     "value": 25.56,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-07-30",
+    "date": "2026-07-29",
     "value": 38.11,
+    "high": null,
+    "low": null
+   },
+   {
+    "date": "2026-07-30",
+    "value": 39.57,
     "high": null,
     "low": null
    },
@@ -11328,26 +11550,32 @@
     "low": null
    },
    {
-    "date": "2026-08-03",
+    "date": "2026-08-02",
     "value": 46.14,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-08-04",
+    "date": "2026-08-03",
     "value": 58.97,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-08-05",
+    "date": "2026-08-04",
     "value": 60.23,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-08-06",
+    "date": "2026-08-05",
     "value": 59.69,
+    "high": null,
+    "low": null
+   },
+   {
+    "date": "2026-08-06",
+    "value": 65.14,
     "high": null,
     "low": null
    },
@@ -11358,26 +11586,32 @@
     "low": null
    },
    {
-    "date": "2026-08-10",
+    "date": "2026-08-09",
     "value": 64.37,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-08-11",
+    "date": "2026-08-10",
     "value": 60.09,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-08-12",
+    "date": "2026-08-11",
     "value": 61.69,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-08-13",
+    "date": "2026-08-12",
     "value": 66.11,
+    "high": null,
+    "low": null
+   },
+   {
+    "date": "2026-08-13",
+    "value": 64.31,
     "high": null,
     "low": null
    },
@@ -11388,26 +11622,32 @@
     "low": null
    },
    {
-    "date": "2026-08-17",
+    "date": "2026-08-16",
     "value": 59.14,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-08-18",
+    "date": "2026-08-17",
     "value": 54.63,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-08-19",
+    "date": "2026-08-18",
     "value": 56.63,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-08-20",
+    "date": "2026-08-19",
     "value": 51.37,
+    "high": null,
+    "low": null
+   },
+   {
+    "date": "2026-08-20",
+    "value": 54.66,
     "high": null,
     "low": null
    },
@@ -11418,26 +11658,32 @@
     "low": null
    },
    {
-    "date": "2026-08-24",
+    "date": "2026-08-23",
     "value": 54.97,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-08-25",
+    "date": "2026-08-24",
     "value": 59.6,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-08-26",
+    "date": "2026-08-25",
     "value": 53.94,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-08-27",
+    "date": "2026-08-26",
     "value": 57.31,
+    "high": null,
+    "low": null
+   },
+   {
+    "date": "2026-08-27",
+    "value": 53.74,
     "high": null,
     "low": null
    },
@@ -11448,26 +11694,32 @@
     "low": null
    },
    {
-    "date": "2026-08-31",
+    "date": "2026-08-30",
     "value": 49.2,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-09-01",
+    "date": "2026-08-31",
     "value": 44.86,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-09-02",
+    "date": "2026-09-01",
     "value": 46.06,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-09-03",
+    "date": "2026-09-02",
     "value": 47.51,
+    "high": null,
+    "low": null
+   },
+   {
+    "date": "2026-09-03",
+    "value": 45.23,
     "high": null,
     "low": null
    },
@@ -11478,20 +11730,26 @@
     "low": null
    },
    {
-    "date": "2026-09-08",
+    "date": "2026-09-07",
     "value": 39.14,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-09-09",
+    "date": "2026-09-08",
     "value": 38.2,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-09-10",
+    "date": "2026-09-09",
     "value": 31.91,
+    "high": null,
+    "low": null
+   },
+   {
+    "date": "2026-09-10",
+    "value": 33.11,
     "high": null,
     "low": null
    },
@@ -11502,26 +11760,32 @@
     "low": null
    },
    {
-    "date": "2026-09-14",
+    "date": "2026-09-13",
     "value": 32.09,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-09-15",
+    "date": "2026-09-14",
     "value": 29.26,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-09-16",
+    "date": "2026-09-15",
     "value": 27.03,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-09-17",
+    "date": "2026-09-16",
     "value": 29.46,
+    "high": null,
+    "low": null
+   },
+   {
+    "date": "2026-09-17",
+    "value": 28.49,
     "high": null,
     "low": null
    },
@@ -11532,26 +11796,32 @@
     "low": null
    },
    {
-    "date": "2026-09-21",
+    "date": "2026-09-20",
     "value": 33.94,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-09-22",
+    "date": "2026-09-21",
     "value": 35.23,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-09-23",
+    "date": "2026-09-22",
     "value": 33.66,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-09-24",
+    "date": "2026-09-23",
     "value": 34.51,
+    "high": null,
+    "low": null
+   },
+   {
+    "date": "2026-09-24",
+    "value": 36.91,
     "high": null,
     "low": null
    },
@@ -11562,26 +11832,32 @@
     "low": null
    },
    {
-    "date": "2026-09-28",
+    "date": "2026-09-27",
     "value": 32.4,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-09-29",
+    "date": "2026-09-28",
     "value": 31.06,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-09-30",
+    "date": "2026-09-29",
     "value": 30.31,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-10-01",
+    "date": "2026-09-30",
     "value": 29.23,
+    "high": null,
+    "low": null
+   },
+   {
+    "date": "2026-10-01",
+    "value": 38.2,
     "high": null,
     "low": null
    },
@@ -11592,26 +11868,32 @@
     "low": null
    },
    {
-    "date": "2026-10-05",
+    "date": "2026-10-04",
     "value": 43.09,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-10-06",
+    "date": "2026-10-05",
     "value": 47.03,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-10-07",
+    "date": "2026-10-06",
     "value": 44.71,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-10-08",
+    "date": "2026-10-07",
     "value": 39.17,
+    "high": null,
+    "low": null
+   },
+   {
+    "date": "2026-10-08",
+    "value": 43.51,
     "high": null,
     "low": null
    },
@@ -11622,26 +11904,32 @@
     "low": null
    },
    {
-    "date": "2026-10-12",
+    "date": "2026-10-11",
     "value": 45.23,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-10-13",
+    "date": "2026-10-12",
     "value": 45.6,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-10-14",
+    "date": "2026-10-13",
     "value": 28.79,
     "high": null,
     "low": null
    },
    {
+    "date": "2026-10-14",
+    "value": 32.0,
+    "high": null,
+    "low": null
+   },
+   {
     "date": "2026-10-15",
-    "value": 32,
+    "value": 18.21,
     "high": null,
     "low": null
    },
@@ -11652,26 +11940,32 @@
     "low": null
    },
    {
-    "date": "2026-10-19",
+    "date": "2026-10-18",
     "value": 19.51,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-10-20",
+    "date": "2026-10-19",
     "value": 28.74,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-10-21",
+    "date": "2026-10-20",
     "value": 30.26,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-10-22",
+    "date": "2026-10-21",
     "value": 19.99,
+    "high": null,
+    "low": null
+   },
+   {
+    "date": "2026-10-22",
+    "value": 16.69,
     "high": null,
     "low": null
    },
@@ -11682,26 +11976,32 @@
     "low": null
    },
    {
-    "date": "2026-10-26",
+    "date": "2026-10-25",
     "value": 29.83,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-10-27",
+    "date": "2026-10-26",
     "value": 32.89,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-10-28",
+    "date": "2026-10-27",
     "value": 34.4,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-10-29",
+    "date": "2026-10-28",
     "value": 30.77,
+    "high": null,
+    "low": null
+   },
+   {
+    "date": "2026-10-29",
+    "value": 26.32,
     "high": null,
     "low": null
    },
@@ -11712,26 +12012,32 @@
     "low": null
    },
    {
-    "date": "2026-11-02",
+    "date": "2026-11-01",
     "value": 19.39,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-11-03",
+    "date": "2026-11-02",
     "value": 23.54,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-11-04",
+    "date": "2026-11-03",
     "value": 34.17,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-11-05",
+    "date": "2026-11-04",
     "value": 19.99,
+    "high": null,
+    "low": null
+   },
+   {
+    "date": "2026-11-05",
+    "value": 24.35,
     "high": null,
     "low": null
    },
@@ -11742,26 +12048,32 @@
     "low": null
    },
    {
-    "date": "2026-11-09",
+    "date": "2026-11-08",
     "value": 31.51,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-11-10",
+    "date": "2026-11-09",
     "value": 37.37,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-11-11",
+    "date": "2026-11-10",
     "value": 35.94,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-11-12",
+    "date": "2026-11-11",
     "value": 40.34,
+    "high": null,
+    "low": null
+   },
+   {
+    "date": "2026-11-12",
+    "value": 37.37,
     "high": null,
     "low": null
    },
@@ -11772,26 +12084,32 @@
     "low": null
    },
    {
-    "date": "2026-11-16",
+    "date": "2026-11-15",
     "value": 31.07,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-11-17",
+    "date": "2026-11-16",
     "value": 25.95,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-11-18",
+    "date": "2026-11-17",
     "value": 29.89,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-11-19",
+    "date": "2026-11-18",
     "value": 15.87,
+    "high": null,
+    "low": null
+   },
+   {
+    "date": "2026-11-19",
+    "value": 18.59,
     "high": null,
     "low": null
    },
@@ -11802,26 +12120,32 @@
     "low": null
    },
    {
-    "date": "2026-11-23",
+    "date": "2026-11-22",
     "value": 14.88,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-11-24",
+    "date": "2026-11-23",
     "value": 10.96,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-11-25",
+    "date": "2026-11-24",
     "value": 20.91,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-11-26",
+    "date": "2026-11-25",
     "value": 21.34,
+    "high": null,
+    "low": null
+   },
+   {
+    "date": "2026-11-26",
+    "value": 29.46,
     "high": null,
     "low": null
    },
@@ -11832,20 +12156,26 @@
     "low": null
    },
    {
-    "date": "2026-11-30",
+    "date": "2026-11-29",
     "value": 30.03,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-12-01",
+    "date": "2026-11-30",
     "value": 32.46,
     "high": null,
     "low": null
    },
    {
-    "date": "2026-12-02",
+    "date": "2026-12-01",
     "value": 43.2,
+    "high": null,
+    "low": null
+   },
+   {
+    "date": "2026-12-02",
+    "value": 47.11,
     "high": null,
     "low": null
    },
@@ -12270,8 +12600,14 @@
     "value": 343.77,
     "high": null,
     "low": null
+   },
+   {
+    "date": "2026-12-04",
+    "value": -412.18,
+    "high": null,
+    "low": null
    }
   ]
  },
- "last_updated_taipei": "2026-12-04 14:55"
+ "last_updated_taipei": "2026-12-04 15:34"
 }
