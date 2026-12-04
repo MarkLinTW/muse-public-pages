@@ -319,6 +319,22 @@ function chartModel(series, opts={}){
     return m;
   });
   const dates = [...dateSet].sort();
+  // 兩地交易日曆不同（例：CNN 情緒序列含週末、美股沒有）時，聯集軸會讓另一條線
+  // 在缺值日斷成碎片。fillGaps 時在各序列自己的起訖範圍內以前值補齊缺日，
+  // 線不斷裂；範圍外不補，不假裝有資料。
+  if(opts.fillGaps){
+    maps.forEach(m=>{
+      const own = [...m.keys()].sort();
+      if(!own.length) return;
+      const first = own[0], lastD = own[own.length-1];
+      let last = null;
+      dates.forEach(dt=>{
+        if(dt < first || dt > lastD) return;
+        if(m.has(dt)) last = m.get(dt);
+        else if(last != null) m.set(dt, last);
+      });
+    });
+  }
   const innerW = W-PL-PR, innerH = H-PT-PB;
   const axes = {};
   ['l','r'].forEach(ax=>{
@@ -561,12 +577,12 @@ Promise.all([
   buildChart(document.getElementById("chartFg"), [
     { data: s.fear_greed, color:"#f59e0b", axis:"l", name:"恐懼與貪婪", dec:0 },
     { data: s.spx, color:"#38bdf8", axis:"r", name:"S&P 500" }
-  ], { fixed: { l:[0,100] }, id:"fg", area:true, areaIndex:0, areaColor:"#f59e0b" });
+  ], { fixed: { l:[0,100] }, id:"fg", area:true, areaIndex:0, areaColor:"#f59e0b", fillGaps:true });
 
   buildChart(document.getElementById("chartVix"), [
     { data: s.vix_us, color:"#a78bfa", axis:"l", name:"美股 VIX" },
     { data: s.vix_tw, color:"#fb7185", axis:"l", name:"台股 VIX" }
-  ], { id:"vix" });
+  ], { id:"vix", fillGaps:true });
 
   const foreignMap = new Map(s.foreign_net.map(p=>[p.date, p.value]));
   buildChart(document.getElementById("chartForeign"), [
