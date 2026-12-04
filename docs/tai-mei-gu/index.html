@@ -303,10 +303,6 @@
   <div class="stat" style="--acc:#2dd4bf"><h3 id="monthlyTitle">逐月外資買賣超</h3><div id="monthlyTab"><p class="small">載入中…</p></div></div>
 </div>
 
-<h2 class="sec">歷年極值</h2>
-<p class="secsub" id="extSub">單日漲跌幅為全歷史統計（涵蓋範圍見各指數說明），最大回撤為人工整理；最新交易日的漲跌幅會自動挑戰漲／跌前 5 名。</p>
-<div class="extgrid" id="extremes"><p>載入中…</p></div>
-
 <h2 class="sec">崩盤史</h2>
 <p class="secsub">美股自 1929、台股自 1990 的主要崩盤事件，跌幅以收盤高低點計算，點位與主因附來源連結。</p>
 <div id="crashes"><p>載入中…</p></div>
@@ -668,24 +664,6 @@ Promise.all([
   document.getElementById("yearlyTab").innerHTML =
     `<div class="ysplit">${yTab(yAll.slice(0, yHalf))}${yTab(yAll.slice(yHalf))}</div>`;
 
-  /* 極值 */
-  const cov = {}; (ref.coverage||[]).forEach(c=> cov[c.indexKey]=c);
-  const ext = document.getElementById("extremes");
-  ext.innerHTML = Object.keys(NAMES).map(k=>{
-    const g = ref.extremes.filter(e=>e.indexKey===k && e.kind==="gain");
-    const l = ref.extremes.filter(e=>e.indexKey===k && e.kind==="loss");
-    const dd = ref.extremes.filter(e=>e.indexKey===k && e.kind==="drawdown");
-    const row = e => `<tr><td class="rk">${e.rank}</td><td>${e.date}</td><td>${pctTxt(e.pct)}</td><td><span class="${e.points>=0?"up":"down"}">${e.points>0?"+":""}${fmt0(e.points)}</span></td></tr>`;
-    const rowDd = e => `<tr><td class="rk">${e.rank}</td><td>${e.date} → ${e.endDate||"—"}</td><td>${fmt0(e.peakValue)} → ${fmt0(e.troughValue)}</td><td>${pctTxt(e.pct)}</td></tr>`;
-    const covTxt = cov[k] ? `統計涵蓋 ${cov[k].from} ～ ${cov[k].to}` : "";
-    return `<div class="ext"><h3>${NAMES[k]}</h3><div class="small">${covTxt}</div>` +
-      `<h4>單日最大漲幅 Top 5</h4><table><thead><tr><th>#</th><th>日期</th><th>漲幅</th><th>點數</th></tr></thead><tbody>${g.map(row).join("")}</tbody></table>` +
-      `<h4>單日最大跌幅 Top 5</h4><table><thead><tr><th>#</th><th>日期</th><th>跌幅</th><th>點數</th></tr></thead><tbody>${l.map(row).join("")}</tbody></table>` +
-      `<h4>最大回撤 Top 3（峰 → 谷）</h4><table><thead><tr><th>#</th><th>期間</th><th>點位</th><th>跌幅</th></tr></thead><tbody>${dd.map(rowDd).join("")}</tbody></table></div>`;
-  }).join("");
-  document.getElementById("extSub").innerHTML =
-    `單日漲跌幅為全歷史統計，最新交易日的漲跌幅會自動挑戰漲／跌前 5 名（極值更新至 ${ref.extremes_as_of||"—"}）；最大回撤為人工整理，不自動更新。`;
-
   /* 崩盤史：比照私人空間事件簿分組（美股在前、台股在後），卡片欄位順序亦同 */
   const crashCard = c => `
     <div class="crash">
@@ -708,7 +686,7 @@ Promise.all([
 
   document.getElementById("foot").innerHTML =
     "資料來源：Yahoo Finance（指數與美股 VIX 日線）、期交所台指選擇權波動率指數月檔（台股 VIX）、證交所 BFI82U 三大法人買賣金額統計表（外資買賣超）、CNN Fear &amp; Greed（恐懼與貪婪）。<br>" +
-    "口徑說明：盤中／收盤依市場當地時間與資料日期判斷，兩者不混用；歷年極值一律以收盤價計算。外資買賣超採 BFI82U「外資及陸資（不含外資自營商）」列，與證交所盤後新聞稿口徑不同（例：2026-12-03 BFI82U 為買超 343.77 億、新聞稿為 363.21 億），引用時請註明來源。<br>" +
+    "口徑說明：盤中／收盤依市場當地時間與資料日期判斷，兩者不混用；崩盤史跌幅一律以收盤價計算。外資買賣超採 BFI82U「外資及陸資（不含外資自營商）」列，與證交所盤後新聞稿口徑不同（例：2026-12-03 BFI82U 為買超 343.77 億、新聞稿為 363.21 億），引用時請註明來源。<br>" +
     "恐懼與貪婪指數由 CNN 伺服器抓取（CNN 會擋不像瀏覽器的請求，腳本以瀏覽器標頭抓取）；來源異常時沿用最近可得值並在卡片上標示日期，不會假裝是當日新值。<br>" +
     "本頁由 GitHub Actions 自動更新（台北時間平日台股收盤後與美股收盤後各一次，亦可手動觸發），內容僅供參考，不構成投資建議。";
 }).catch(e=>{
