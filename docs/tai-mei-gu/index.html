@@ -5,64 +5,179 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>台美股大盤監控 — 公開版</title>
 <style>
-  :root { color-scheme: dark; }
-  * { box-sizing: border-box; }
-  body { background:#0b1220; color:#e5e7eb; font-family:system-ui,"PingFang TC","Microsoft JhengHei",sans-serif; margin:0; padding:24px 20px 40px; }
-  .wrap { max-width:1180px; margin:0 auto; }
-  header.top { display:flex; flex-wrap:wrap; align-items:baseline; gap:10px 14px; margin-bottom:6px; }
-  h1 { font-size:22px; margin:0; }
-  h2.sec { font-size:17px; margin:30px 0 6px; }
-  p.secsub { color:#9ca3af; font-size:12.5px; margin:0 0 12px; line-height:1.6; }
-  .sub { color:#9ca3af; font-size:13px; }
-  .tag { display:inline-block; font-size:12px; border:1px solid #334155; border-radius:999px; padding:2px 9px; color:#cbd5e1; }
-  .tag b { color:#e5e7eb; }
-  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(215px,1fr)); gap:12px; }
-  .card { background:#111c33; border:1px solid #1f2f52; border-radius:12px; padding:15px 16px; }
-  .card h3 { font-size:13.5px; color:#9ca3af; margin:0 0 7px; font-weight:600; }
-  .num { font-size:25px; font-weight:700; line-height:1.25; }
-  .small { font-size:12.5px; color:#9ca3af; margin-top:4px; line-height:1.6; }
-  .up { color:#4ade80; } .down { color:#f87171; }
-  .warn { color:#fbbf24; }
-  .panel { background:#111c33; border:1px solid #1f2f52; border-radius:12px; padding:16px; margin-bottom:14px; }
-  .panel h3 { font-size:15px; margin:0 0 4px; }
-  .panel .desc { font-size:12.5px; color:#9ca3af; margin:0 0 8px; }
-  .legend { font-size:12.5px; color:#cbd5e1; margin:2px 0 4px; }
-  .legend .sw { display:inline-block; width:10px; height:10px; border-radius:2px; margin:0 5px 0 12px; vertical-align:middle; }
-  .legend .sw:first-child { margin-left:0; }
-  svg.chart { width:100%; height:auto; display:block; }
-  svg.chart text { fill:#8ea0b8; font-size:11px; }
-  svg.chart .grid { stroke:#1e2c47; stroke-width:1; }
-  .tabs { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 10px; }
-  .tabs button { background:#0d1730; color:#cbd5e1; border:1px solid #2b3f66; border-radius:999px; padding:5px 14px; font-size:13px; cursor:pointer; }
-  .tabs button.on { background:#2563eb; border-color:#2563eb; color:#fff; }
-  .extgrid { display:grid; grid-template-columns:repeat(auto-fit,minmax(330px,1fr)); gap:12px; }
-  .ext { background:#111c33; border:1px solid #1f2f52; border-radius:12px; padding:14px 16px; }
-  .ext h3 { font-size:14.5px; margin:0 0 8px; }
-  .ext h4 { font-size:12.5px; color:#9ca3af; margin:12px 0 4px; font-weight:600; }
-  table { width:100%; border-collapse:collapse; font-size:12.5px; }
-  th, td { text-align:right; padding:3px 4px; white-space:nowrap; }
-  th { color:#8ea0b8; font-weight:500; border-bottom:1px solid #22345a; }
-  td:first-child, th:first-child { text-align:left; }
-  .crash { background:#111c33; border:1px solid #1f2f52; border-left:4px solid #b45309; border-radius:10px; padding:14px 16px; margin-bottom:12px; }
-  .crash h3 { font-size:15.5px; margin:0 0 6px; }
-  .crash .meta { font-size:13px; color:#cbd5e1; line-height:1.7; }
-  .crash .cause { font-size:13px; color:#dbe4f0; line-height:1.75; margin-top:6px; }
-  .crash .note { font-size:12px; color:#9ca3af; margin-top:5px; line-height:1.6; }
-  .mkt { display:inline-block; font-size:11.5px; border-radius:4px; padding:1px 7px; margin-right:7px; vertical-align:middle; }
-  .mkt.tw { background:#7f1d1d; color:#fecaca; } .mkt.us { background:#1e3a8a; color:#bfdbfe; }
-  footer { margin-top:34px; border-top:1px solid #1f2f52; padding-top:14px; font-size:12.5px; color:#9ca3af; line-height:1.8; }
-  a { color:#7dd3fc; }
-  .err { color:#f87171; }
+  :root{
+    color-scheme: dark;
+    --bg0:#060b16; --bg1:#0a1322;
+    --panel:#101c33; --panel2:#0d1730; --line:#1f2f52; --line2:#2b3f66;
+    --txt:#e8eef7; --mut:#9ca3af; --mut2:#8ea0b8;
+    --up:#f87171; --up-bg:rgba(248,113,113,.13);
+    --down:#4ade80; --down-bg:rgba(74,222,128,.12);
+    --sky:#38bdf8; --amber:#f59e0b; --violet:#a78bfa; --rose:#fb7185; --teal:#2dd4bf;
+    --shadow:0 6px 22px rgba(2,6,17,.45);
+  }
+  *{ box-sizing:border-box; }
+  html{ -webkit-text-size-adjust:100%; }
+  body{
+    margin:0; color:var(--txt);
+    font-family:system-ui,"Segoe UI","PingFang TC","Microsoft JhengHei",sans-serif;
+    background:
+      radial-gradient(1100px 480px at 85% -120px, rgba(56,189,248,.10), transparent 60%),
+      radial-gradient(900px 420px at -10% 0%, rgba(167,139,250,.07), transparent 55%),
+      linear-gradient(180deg, var(--bg1), var(--bg0) 340px);
+    background-color:var(--bg0);
+    padding:26px 20px 48px;
+  }
+  .wrap{ max-width:1180px; margin:0 auto; }
+  .num, .num *{ font-variant-numeric:tabular-nums; }
+
+  /* ---------- 頁首 ---------- */
+  header.top{ display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:12px 18px; }
+  .overline{ font-size:11px; letter-spacing:.22em; color:var(--sky); font-weight:600; margin-bottom:5px; }
+  h1{ font-size:27px; margin:0; font-weight:750; letter-spacing:.01em; }
+  .inforow{ display:flex; flex-wrap:wrap; gap:8px; }
+  .tag{
+    display:inline-flex; align-items:center; gap:6px; font-size:12.5px; color:#cbd5e1;
+    background:rgba(16,28,51,.85); border:1px solid var(--line); border-radius:999px; padding:5px 12px;
+  }
+  .tag b{ color:#fff; font-weight:650; }
+  .tag .dot{ width:7px; height:7px; border-radius:50%; background:var(--teal); box-shadow:0 0 7px rgba(45,212,191,.9); }
+  .rule{ height:2px; margin:16px 0 6px; border-radius:2px;
+    background:linear-gradient(90deg, var(--sky), rgba(56,189,248,.25) 45%, transparent 85%); }
+  .sub{ color:var(--mut); font-size:13px; margin:4px 0 18px; }
+
+  /* ---------- 區段標題 ---------- */
+  h2.sec{ font-size:18px; margin:34px 0 6px; font-weight:700; display:flex; align-items:center; gap:10px; }
+  h2.sec::before{ content:""; width:4px; height:19px; border-radius:2px;
+    background:linear-gradient(180deg, var(--sky), #2563eb); }
+  p.secsub{ color:var(--mut); font-size:12.5px; margin:0 0 13px; line-height:1.65; }
+
+  /* ---------- 報價卡 ---------- */
+  .grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(218px,1fr)); gap:12px; }
+  .card{
+    position:relative; overflow:hidden;
+    background:linear-gradient(160deg, #132241, var(--panel) 55%, var(--panel2));
+    border:1px solid var(--line); border-radius:14px; padding:15px 16px 14px;
+    box-shadow:var(--shadow); transition:transform .15s ease, border-color .15s ease;
+  }
+  .card:hover{ transform:translateY(-2px); border-color:var(--line2); }
+  .card::before{ content:""; position:absolute; top:0; left:0; right:0; height:3px;
+    background:var(--acc, var(--sky)); opacity:.85; }
+  .card h3{ font-size:13px; color:var(--mut); margin:2px 0 9px; font-weight:600;
+    display:flex; justify-content:space-between; align-items:center; gap:8px; }
+  .chip{ font-size:11px; color:#cbd5e1; background:rgba(255,255,255,.06);
+    border:1px solid rgba(255,255,255,.09); border-radius:999px; padding:1.5px 8px; white-space:nowrap; font-weight:500; }
+  .num{ font-size:25px; font-weight:720; line-height:1.22; display:flex; align-items:center; flex-wrap:wrap; gap:9px; }
+  .pill{ font-size:13px; font-weight:650; border-radius:999px; padding:2.5px 9px; line-height:1.35; }
+  .pill.up{ color:var(--up); background:var(--up-bg); }
+  .pill.down{ color:var(--down); background:var(--down-bg); }
+  .zone{ font-size:16.5px; font-weight:650; }
+  .small{ font-size:12.5px; color:var(--mut); margin-top:6px; line-height:1.65; }
+  .up{ color:var(--up); } .down{ color:var(--down); }
+  .warn{ color:#fbbf24; }
+  /* 恐懼與貪婪量表 */
+  .gauge{ position:relative; height:8px; border-radius:99px; margin:13px 0 4px;
+    background:linear-gradient(90deg,#dc2626 0%,#f97316 25%,#facc15 50%,#a3e635 75%,#16a34a 100%); opacity:.92; }
+  .gauge .mk{ position:absolute; top:50%; width:15px; height:15px; border-radius:50%;
+    background:#fff; border:3px solid #0b1220; box-shadow:0 1px 6px rgba(0,0,0,.6);
+    transform:translate(-50%,-50%); }
+  .gscale{ display:flex; justify-content:space-between; font-size:10.5px; color:var(--mut2); }
+
+  /* ---------- 圖表面板 ---------- */
+  .panel{
+    background:linear-gradient(165deg, #111e38, var(--panel) 60%, var(--panel2));
+    border:1px solid var(--line); border-radius:14px; padding:17px 18px 13px;
+    margin-bottom:14px; box-shadow:var(--shadow);
+  }
+  .phead{ display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-start; gap:6px 14px; margin-bottom:6px; }
+  .panel h3{ font-size:15.5px; margin:0; font-weight:680; }
+  .panel .desc{ font-size:12.5px; color:var(--mut); margin:5px 0 9px; line-height:1.6; max-width:760px; }
+  .legend{ display:flex; flex-wrap:wrap; gap:6px 16px; font-size:12.5px; color:#cbd5e1; padding-top:2px; }
+  .legend .li{ display:inline-flex; align-items:center; gap:6px; }
+  .legend .sw{ width:16px; height:3.5px; border-radius:2px; display:inline-block; }
+  .legend .swb{ width:10px; height:10px; border-radius:2.5px; display:inline-block; }
+  .chartbox{ position:relative; }
+  svg.chart{ width:100%; height:auto; display:block; }
+  svg.chart text{ fill:var(--mut2); font-size:11px; }
+  svg.chart .grid{ stroke:#1c2a49; stroke-width:1; stroke-dasharray:3 4; }
+  svg.chart .zero{ stroke:#33497a; stroke-width:1.1; }
+  svg.chart .guide{ stroke:rgba(226,236,248,.35); stroke-width:1; }
+  .tip{
+    position:absolute; pointer-events:none; opacity:0; transition:opacity .12s ease;
+    background:rgba(8,15,30,.94); border:1px solid var(--line2); border-radius:9px;
+    padding:7px 10px; font-size:12px; line-height:1.65; color:#dbe4f0; white-space:nowrap;
+    box-shadow:0 8px 20px rgba(0,0,0,.5); z-index:3;
+  }
+  .tip .td{ color:var(--mut); font-size:11.5px; margin-bottom:1px; }
+  .tip .tr{ display:flex; align-items:center; gap:6px; }
+  .tip .sw{ width:8px; height:8px; border-radius:2px; display:inline-block; }
+  .tip b{ font-variant-numeric:tabular-nums; font-weight:650; }
+  .tabs{ display:flex; flex-wrap:wrap; gap:7px; margin:2px 0 10px; }
+  .tabs button{
+    background:#0c1730; color:#cbd5e1; border:1px solid var(--line2); border-radius:999px;
+    padding:5px 14px; font-size:13px; cursor:pointer; transition:all .13s ease; font-family:inherit;
+  }
+  .tabs button:hover{ border-color:var(--sky); color:#fff; }
+  .tabs button.on{ background:linear-gradient(180deg,#2f7fe0,#2563eb); border-color:#3b82f6; color:#fff;
+    box-shadow:0 3px 10px rgba(37,99,235,.4); }
+
+  /* ---------- 極值 ---------- */
+  .extgrid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(335px,1fr)); gap:12px; }
+  .ext{
+    background:linear-gradient(165deg, #111e38, var(--panel) 60%, var(--panel2));
+    border:1px solid var(--line); border-radius:14px; padding:15px 17px 12px; box-shadow:var(--shadow);
+  }
+  .ext h3{ font-size:15px; margin:0 0 3px; font-weight:680; }
+  .ext h4{ font-size:12.5px; color:#cbd5e1; margin:14px 0 5px; font-weight:650; letter-spacing:.02em; }
+  table{ width:100%; border-collapse:collapse; font-size:12.5px; font-variant-numeric:tabular-nums; }
+  th, td{ text-align:right; padding:4.5px 5px; white-space:nowrap; }
+  th{ color:var(--mut2); font-weight:550; border-bottom:1px solid #263a63; font-size:11.5px; }
+  td:first-child, th:first-child{ text-align:left; }
+  tbody tr:nth-child(even) td{ background:rgba(255,255,255,.022); }
+  tbody tr:hover td{ background:rgba(56,189,248,.055); }
+  td.rk{ color:var(--mut2); font-weight:650; }
+
+  /* ---------- 崩盤史 ---------- */
+  .crashgrid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(430px,1fr)); gap:12px; }
+  @media (max-width:520px){ .crashgrid{ grid-template-columns:1fr; } }
+  .crash{
+    background:linear-gradient(165deg, #131f3a, var(--panel) 60%, var(--panel2));
+    border:1px solid var(--line); border-left:4px solid #d97706; border-radius:12px;
+    padding:15px 17px; box-shadow:var(--shadow);
+  }
+  .crash .chead{ display:flex; justify-content:space-between; align-items:flex-start; gap:12px; }
+  .crash h3{ font-size:15.5px; margin:0; font-weight:680; line-height:1.45; }
+  .crash .drop{ font-size:21px; font-weight:750; white-space:nowrap; line-height:1.2; text-align:right; }
+  .crash .drop small{ display:block; font-size:10.5px; color:var(--mut2); font-weight:500; letter-spacing:.06em; }
+  .crash .meta{ font-size:13px; color:#cbd5e1; line-height:1.75; margin-top:7px; }
+  .crash .meta .arr{ color:var(--mut2); }
+  .crash .rec{ color:var(--mut); }
+  .crash .cause{ font-size:13px; color:#dbe4f0; line-height:1.8; margin-top:7px; }
+  .crash .note{ font-size:12px; color:var(--mut); margin-top:6px; line-height:1.6; word-break:break-all; }
+  .mkt{ display:inline-block; font-size:11px; font-weight:650; border-radius:5px; padding:1.5px 7px; margin-right:7px; vertical-align:2px; }
+  .mkt.tw{ background:rgba(248,113,113,.16); color:#fca5a5; border:1px solid rgba(248,113,113,.35); }
+  .mkt.us{ background:rgba(59,130,246,.16); color:#93c5fd; border:1px solid rgba(59,130,246,.38); }
+
+  footer{ margin-top:36px; border-top:1px solid var(--line); padding-top:15px;
+    font-size:12.5px; color:var(--mut); line-height:1.85; }
+  a{ color:#7dd3fc; text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .err{ color:var(--up); }
 </style>
 </head>
 <body>
 <div class="wrap">
 <header class="top">
-  <h1>台美股大盤監控</h1>
-  <span class="tag">資料更新（台北）<b id="gen">—</b></span>
-  <span class="tag">台股 <b id="twState">—</b></span>
-  <span class="tag">美股 <b id="usState">—</b></span>
+  <div>
+    <div class="overline">MARKET DASHBOARD</div>
+    <h1>台美股大盤監控</h1>
+  </div>
+  <div class="inforow">
+    <span class="tag"><span class="dot"></span>資料更新（台北）<b id="gen">—</b></span>
+    <span class="tag">台股 <b id="twState">—</b></span>
+    <span class="tag">美股 <b id="usState">—</b></span>
+  </div>
 </header>
+<div class="rule"></div>
 <p class="sub">公開版：由 GitHub Actions 自動抓取更新。盤中／收盤一律分開標示，盤中價只是現價、不是收盤價。</p>
 
 <div class="grid" id="cards"><p>載入中…</p></div>
@@ -71,31 +186,57 @@
 <p class="secsub" id="histRange">歷史日資料載入中…</p>
 
 <div class="panel">
-  <h3>指數走勢</h3>
-  <p class="desc">收盤價走勢，點上方按鈕切換指數。</p>
+  <div class="phead">
+    <div>
+      <h3>指數走勢</h3>
+      <p class="desc">收盤價走勢，點上方按鈕切換指數。滑鼠移到圖上可看每日數值。</p>
+    </div>
+  </div>
   <div class="tabs" id="idxTabs"></div>
-  <div id="chartIndex"></div>
+  <div class="chartbox" id="chartIndex"></div>
 </div>
 
 <div class="panel">
-  <h3>恐懼與貪婪 vs S&amp;P 500</h3>
-  <p class="desc">左軸：CNN 恐懼與貪婪指數（0–100）；右軸：S&amp;P 500 收盤。恐懼與貪婪從機房 IP 抓不到時會停在最近可得值，見報價卡標示。</p>
-  <div class="legend"><span class="sw" style="background:#f59e0b"></span>恐懼與貪婪<span class="sw" style="background:#38bdf8"></span>S&amp;P 500</div>
-  <div id="chartFg"></div>
+  <div class="phead">
+    <div>
+      <h3>恐懼與貪婪 vs S&amp;P 500</h3>
+      <p class="desc">左軸：CNN 恐懼與貪婪指數（0–100）；右軸：S&amp;P 500 收盤。恐懼與貪婪從機房 IP 抓不到時會停在最近可得值，見報價卡標示。</p>
+    </div>
+    <div class="legend">
+      <span class="li"><span class="sw" style="background:#f59e0b"></span>恐懼與貪婪</span>
+      <span class="li"><span class="sw" style="background:#38bdf8"></span>S&amp;P 500</span>
+    </div>
+  </div>
+  <div class="chartbox" id="chartFg"></div>
 </div>
 
 <div class="panel">
-  <h3>美股 VIX vs 台股 VIX</h3>
-  <p class="desc">兩地波動率指數同軸對比，數值越高代表市場越恐慌。</p>
-  <div class="legend"><span class="sw" style="background:#a78bfa"></span>美股 VIX<span class="sw" style="background:#fb7185"></span>台股 VIX</div>
-  <div id="chartVix"></div>
+  <div class="phead">
+    <div>
+      <h3>美股 VIX vs 台股 VIX</h3>
+      <p class="desc">兩地波動率指數同軸對比，數值越高代表市場越恐慌。</p>
+    </div>
+    <div class="legend">
+      <span class="li"><span class="sw" style="background:#a78bfa"></span>美股 VIX</span>
+      <span class="li"><span class="sw" style="background:#fb7185"></span>台股 VIX</span>
+    </div>
+  </div>
+  <div class="chartbox" id="chartVix"></div>
 </div>
 
 <div class="panel">
-  <h3>台股加權 vs 外資買賣超</h3>
-  <p class="desc">線：台股加權收盤（左軸）；棒：外資買賣超金額（右軸，億元，正＝買超、負＝賣超）。外資序列涵蓋期間較短，以有資料的日期為準。</p>
-  <div class="legend"><span class="sw" style="background:#38bdf8"></span>台股加權<span class="sw" style="background:#4ade80"></span>外資買超<span class="sw" style="background:#f87171"></span>外資賣超</div>
-  <div id="chartForeign"></div>
+  <div class="phead">
+    <div>
+      <h3>台股加權 vs 外資買賣超</h3>
+      <p class="desc">線：台股加權收盤（左軸）；棒：外資買賣超金額（右軸，億元，買超紅、賣超綠）。外資序列涵蓋期間較短，以有資料的日期為準。</p>
+    </div>
+    <div class="legend">
+      <span class="li"><span class="sw" style="background:#38bdf8"></span>台股加權</span>
+      <span class="li"><span class="swb" style="background:#f87171"></span>外資買超</span>
+      <span class="li"><span class="swb" style="background:#4ade80"></span>外資賣超</span>
+    </div>
+  </div>
+  <div class="chartbox" id="chartForeign"></div>
 </div>
 
 <h2 class="sec">歷年極值</h2>
@@ -104,7 +245,7 @@
 
 <h2 class="sec">崩盤史</h2>
 <p class="secsub">美股自 1929、台股自 1990 的主要崩盤事件，跌幅以收盤高低點計算，點位與主因附來源連結。</p>
-<div id="crashes"><p>載入中…</p></div>
+<div class="crashgrid" id="crashes"><p>載入中…</p></div>
 
 <footer id="foot"></footer>
 </div>
@@ -113,32 +254,42 @@
 const NAMES = { twii:"台股加權", spx:"S&P 500", ixic:"Nasdaq", dji:"道瓊", sox:"費城半導體" };
 const fmt = (n, dec=2) => n==null ? "—" : n.toLocaleString("en-US",{minimumFractionDigits:dec, maximumFractionDigits:dec});
 const fmt0 = n => n==null ? "—" : Math.round(n).toLocaleString("en-US");
-function pctHtml(p){ if(p==null) return ""; const s=(p>0?"+":"")+p.toFixed(2)+"%"; return `<span class="${p>=0?"up":"down"}">${s}</span>`; }
+function pctPill(p){
+  if(p==null) return "";
+  const s=(p>0?"+":"")+p.toFixed(2)+"%";
+  return `<span class="pill ${p>=0?"up":"down"}">${p>=0?"▲":"▼"} ${s}</span>`;
+}
+function pctTxt(p){
+  if(p==null) return "—";
+  return `<span class="${p>=0?"up":"down"}">${p>0?"+":""}${p.toFixed(2)}%</span>`;
+}
 function fgZone(score){
   if(score==null) return "—";
   if(score<=24) return "極度恐懼"; if(score<=44) return "恐懼";
   if(score<=55) return "中立"; if(score<=74) return "貪婪"; return "極度貪婪";
 }
 
-/* ---------- SVG 圖表 ---------- */
-const W=860, H=250, PL=54, PR=54, PT=12, PB=24;
+/* ---------- SVG 圖表引擎 ---------- */
+const W=880, H=262, PL=56, PR=58, PT=14, PB=26;
 function scaleFn(min, max, top, height){ const span=(max-min)||1; return v => top + (max-v)/span*height; }
 function niceRange(vals, padRatio=0.06){
   let min=Math.min(...vals), max=Math.max(...vals);
   const pad=(max-min)*padRatio || 1; return [min-pad, max+pad];
 }
-function buildChart(el, series, opts={}){
-  // series: [{data:Map(date->value)|[{date,value}], color, axis:'l'|'r', width}]
+function tickDec(v, axisMax){
+  if(Number.isInteger(v)) return 0;
+  if(axisMax!=null && axisMax<=100) return 0;
+  return Math.abs(v)<200 ? 1 : 0;
+}
+function chartModel(series, opts={}){
   const dateSet = new Set();
   const maps = series.map(s=>{
     const m = new Map();
-    (Array.isArray(s.data)? s.data : []).forEach(p=>{ if(p.value!=null){ m.set(p.date, p.value); dateSet.add(p.date);} });
+    (Array.isArray(s.data)? s.data : []).forEach(p=>{ if(p.value!=null){ m.set(p.date, p.value); dateSet.add(p.date); } });
     return m;
   });
   const dates = [...dateSet].sort();
-  if(!dates.length){ el.innerHTML = '<p class="small">無資料</p>'; return; }
   const innerW = W-PL-PR, innerH = H-PT-PB;
-  const x = i => PL + innerW * (dates.length===1 ? 0.5 : i/(dates.length-1));
   const axes = {};
   ['l','r'].forEach(ax=>{
     let vals = [];
@@ -148,50 +299,148 @@ function buildChart(el, series, opts={}){
     let [min,max] = opts.fixed && opts.fixed[ax] ? opts.fixed[ax] : niceRange(vals);
     axes[ax] = { min, max, y: scaleFn(min, max, PT, innerH) };
   });
+  return { series, maps, dates, axes, innerW, innerH,
+           x: i => PL + innerW * (dates.length===1 ? 0.5 : i/(dates.length-1)) };
+}
+function segPaths(model, mi){
+  // 回傳 {line, area}：依連續段落組路徑，area 收到圖底
+  const { dates, maps, axes, series, x } = model;
+  const ax = axes[series[mi].axis], m = maps[mi];
+  const yBase = PT + model.innerH;
+  let line="", area="", seg=[];
+  const flush=()=>{
+    if(seg.length){
+      line += "M" + seg.map(p=>p[0].toFixed(1)+" "+p[1].toFixed(1)).join(" L");
+      area += "M" + seg[0][0].toFixed(1) + " " + yBase +
+              seg.map(p=>" L"+p[0].toFixed(1)+" "+p[1].toFixed(1)).join("") +
+              " L" + seg[seg.length-1][0].toFixed(1) + " " + yBase + " Z";
+      seg=[];
+    }
+  };
+  dates.forEach((dt,j)=>{
+    const v = m.get(dt);
+    if(v==null){ flush(); return; }
+    seg.push([x(j), ax.y(v)]);
+  });
+  flush();
+  return { line, area };
+}
+function chartSVG(model, opts={}){
+  const { dates, axes, x } = model;
+  if(!dates.length) return '<p class="small">無資料</p>';
+  const gid = "ag" + (opts.id||"x");
   let out = `<svg class="chart" viewBox="0 0 ${W} ${H}" role="img">`;
-  // gridlines + y labels
+  out += `<defs><linearGradient id="${gid}" x1="0" y1="0" x2="0" y2="1">` +
+         `<stop offset="0%" stop-color="${opts.areaColor||"#38bdf8"}" stop-opacity="0.26"/>` +
+         `<stop offset="100%" stop-color="${opts.areaColor||"#38bdf8"}" stop-opacity="0.01"/></linearGradient></defs>`;
   const refAx = axes.l || axes.r;
   for(let g=0; g<=4; g++){
     const v = refAx.min + (refAx.max-refAx.min)*g/4, y = refAx.y(v);
-    out += `<line class="grid" x1="${PL}" y1="${y}" x2="${W-PR}" y2="${y}"/>`;
-    if(axes.l) out += `<text x="${PL-6}" y="${y+3.5}" text-anchor="end">${fmt(v, v<200?1:0)}</text>`;
-    if(axes.r){ const rv = axes.r.min + (axes.r.max-axes.r.min)*g/4; out += `<text x="${W-PR+6}" y="${y+3.5}">${fmt(rv, rv<200?1:0)}</text>`; }
+    out += `<line class="grid" x1="${PL}" y1="${y.toFixed(1)}" x2="${W-PR}" y2="${y.toFixed(1)}"/>`;
+    if(axes.l) out += `<text x="${PL-7}" y="${(y+3.5).toFixed(1)}" text-anchor="end">${fmt(v, tickDec(v, axes.l.max))}</text>`;
+    if(axes.r){ const rv = axes.r.min + (axes.r.max-axes.r.min)*g/4;
+      out += `<text x="${W-PR+7}" y="${(y+3.5).toFixed(1)}">${fmt(rv, tickDec(rv, axes.r.max))}</text>`; }
   }
-  // bars (opts.bars: {map, axis, posColor, negColor, zeroFrom})
+  // 棒圖（外資）
   if(opts.bars){
-    const bm = opts.bars.map, bax = axes[opts.bars.axis], bw = Math.max(1, innerW/dates.length*0.7);
+    const bm = opts.bars.map, bax = axes[opts.bars.axis];
+    const bw = Math.max(1, model.innerW/dates.length*0.68);
     const y0 = bax.y(Math.max(bax.min, Math.min(bax.max, 0)));
+    out += `<line class="zero" x1="${PL}" y1="${y0.toFixed(1)}" x2="${W-PR}" y2="${y0.toFixed(1)}"/>`;
     dates.forEach((d,i)=>{ const v = bm.get(d); if(v==null) return;
       const yv = bax.y(v), top = Math.min(y0, yv), h = Math.max(1, Math.abs(yv-y0));
-      out += `<rect x="${x(i)-bw/2}" y="${top}" width="${bw}" height="${h}" fill="${v>=0?opts.bars.pos:opts.bars.neg}" opacity="0.75"/>`;
+      out += `<rect x="${(x(i)-bw/2).toFixed(1)}" y="${top.toFixed(1)}" width="${bw.toFixed(1)}" height="${h.toFixed(1)}" rx="0.8" fill="${v>=0?opts.bars.pos:opts.bars.neg}" opacity="0.78"/>`;
     });
   }
-  // lines
-  series.forEach((s,i)=>{
-    const ax = axes[s.axis], m = maps[i];
-    let dAttr = "", pen = false;
-    dates.forEach((dt,j)=>{
-      const v = m.get(dt);
-      if(v==null){ pen=false; return; }
-      const px = x(j).toFixed(1), py = ax.y(v).toFixed(1);
-      dAttr += (pen? " L":"M") + px + " " + py; pen = true;
-    });
-    if(dAttr) out += `<path d="${dAttr}" fill="none" stroke="${s.color}" stroke-width="${s.width||1.6}"/>`;
+  // 面積 + 線
+  model.series.forEach((s,i)=>{
+    const { line, area } = segPaths(model, i);
+    if(opts.area && i===(opts.areaIndex||0) && area)
+      out += `<path d="${area}" fill="url(#${gid})" stroke="none"/>`;
+    if(line) out += `<path d="${line}" fill="none" stroke="${s.color}" stroke-width="${s.width||1.7}" stroke-linejoin="round" stroke-linecap="round"/>`;
   });
-  // x labels: first / mid / last
-  [0, Math.floor((dates.length-1)/2), dates.length-1].forEach(i=>{
-    out += `<text x="${x(i)}" y="${H-6}" text-anchor="middle">${dates[i].slice(0,7)}</text>`;
+  // 末點標記
+  model.series.forEach((s,i)=>{
+    const ax = axes[s.axis], m = model.maps[i];
+    for(let j=dates.length-1; j>=0; j--){
+      const v = m.get(dates[j]);
+      if(v!=null){
+        out += `<circle cx="${x(j).toFixed(1)}" cy="${ax.y(v).toFixed(1)}" r="3.2" fill="${s.color}" stroke="#0b1220" stroke-width="1.4"/>`;
+        break;
+      }
+    }
   });
+  // hover 導引線與點（由 JS 控制）
+  out += `<line class="guide" data-role="guide" x1="0" y1="${PT}" x2="0" y2="${H-PB}" style="display:none"/>`;
+  model.series.forEach((s,i)=>{
+    out += `<circle data-role="dot${i}" r="3.6" fill="${s.color}" stroke="#0b1220" stroke-width="1.4" style="display:none"/>`;
+  });
+  // x 軸標籤（5 個）
+  const tickIdx = [];
+  for(let g=0; g<=4; g++){ const i = Math.round(g*(dates.length-1)/4); if(!tickIdx.includes(i)) tickIdx.push(i); }
+  tickIdx.forEach(i=>{
+    const anchor = i===0 ? "start" : (i===dates.length-1 ? "end" : "middle");
+    out += `<text x="${x(i).toFixed(1)}" y="${H-7}" text-anchor="${anchor}">${dates[i].slice(0,7)}</text>`;
+  });
+  out += `<rect data-role="hit" x="${PL}" y="${PT}" width="${model.innerW}" height="${model.innerH}" fill="transparent"/>`;
   out += "</svg>";
-  el.innerHTML = out;
+  return out;
+}
+function buildChart(el, series, opts={}){
+  const model = chartModel(series, opts);
+  el.innerHTML = chartSVG(model, opts) + '<div class="tip"></div>';
+  if(!model.dates.length || !el.querySelector || !el.addEventListener) return;
+  const svg = el.querySelector("svg");
+  const tip = el.querySelector(".tip");
+  const guide = svg.querySelector('[data-role="guide"]');
+  const hit = svg.querySelector('[data-role="hit"]');
+  const dots = series.map((s,i)=> svg.querySelector(`[data-role="dot${i}"]`));
+  const n = model.dates.length;
+  function fmtTipVal(s, v){
+    if(s.dec!=null) return fmt(v, s.dec);
+    return fmt(v, Math.abs(v)<200?2:2);
+  }
+  hit.addEventListener("mousemove", ev=>{
+    const rect = svg.getBoundingClientRect();
+    const px = (ev.clientX - rect.left) * (W / rect.width);
+    let idx = Math.round((px - PL) / model.innerW * (n - 1));
+    idx = Math.max(0, Math.min(n - 1, idx));
+    const dt = model.dates[idx], cx = model.x(idx);
+    guide.setAttribute("x1", cx); guide.setAttribute("x2", cx);
+    guide.style.display = "";
+    let rows = "";
+    series.forEach((s,i)=>{
+      const v = model.maps[i].get(dt), dot = dots[i];
+      if(v==null){ dot.style.display = "none"; return; }
+      dot.setAttribute("cx", cx); dot.setAttribute("cy", model.axes[s.axis].y(v));
+      dot.style.display = "";
+      rows += `<div class="tr"><span class="sw" style="background:${s.color}"></span>${s.name||""} <b>${fmtTipVal(s, v)}</b></div>`;
+    });
+    if(opts.bars){
+      const bv = opts.bars.map.get(dt);
+      if(bv!=null) rows += `<div class="tr"><span class="sw" style="background:${bv>=0?opts.bars.pos:opts.bars.neg}"></span>外資買賣超 <b>${bv>0?"+":""}${fmt(bv)} 億</b></div>`;
+    }
+    tip.innerHTML = `<div class="td">${dt}</div>` + rows;
+    tip.style.opacity = "1";
+    const boxW = el.clientWidth || rect.width;
+    let left = cx / W * boxW + 14;
+    if(left > boxW - 185) left = cx / W * boxW - 185;
+    tip.style.left = Math.max(0, left) + "px";
+    tip.style.top = "8px";
+  });
+  hit.addEventListener("mouseleave", ()=>{
+    tip.style.opacity = "0"; guide.style.display = "none";
+    dots.forEach(d=> d.style.display = "none");
+  });
 }
 
-/* ---------- 載入 ---------- */
+/* ---------- 載入與渲染 ---------- */
 let HIST = null;
 function renderIndexChart(key){
   document.querySelectorAll("#idxTabs button").forEach(b=> b.classList.toggle("on", b.dataset.k===key));
   buildChart(document.getElementById("chartIndex"),
-    [{ data: HIST.series[key], color:"#38bdf8", axis:"l" }], {});
+    [{ data: HIST.series[key], color:"#38bdf8", axis:"l", name:NAMES[key] }],
+    { id:"idx", area:true, areaColor:"#38bdf8" });
 }
 Promise.all([
   fetch("data.json").then(r=>r.json()),
@@ -204,16 +453,19 @@ Promise.all([
   document.getElementById("usState").textContent = `${d.us.date} ${d.us.state}`;
   const tw=d.taiwan, us=d.us, fg=d.fear_greed;
   const fgStale = fg.status!=="updated";
+  const chip = t => `<span class="chip">${t}</span>`;
   const cards = [
-    `<div class="card"><h3>台股加權（${tw.date}・${tw.state}）</h3><div class="num">${fmt(tw.close)} ${pctHtml(tw.change_pct)}</div><div class="small">前收 ${fmt(tw.prev_close)}<br>當日高 ${fmt(tw.high)}／低 ${fmt(tw.low)}${tw.state==="盤中"?"（盤中高低）":""}</div></div>`,
-    `<div class="card"><h3>S&amp;P 500（${us.date}・${us.state}）</h3><div class="num">${fmt(us.sp500.close)} ${pctHtml(us.sp500.change_pct)}</div></div>`,
-    `<div class="card"><h3>Nasdaq（${us.date}・${us.state}）</h3><div class="num">${fmt(us.nasdaq.close)} ${pctHtml(us.nasdaq.change_pct)}</div></div>`,
-    `<div class="card"><h3>道瓊（${us.date}・${us.state}）</h3><div class="num">${fmt(us.dow.close)} ${pctHtml(us.dow.change_pct)}</div></div>`,
-    `<div class="card"><h3>費城半導體（${us.date}・${us.state}）</h3><div class="num">${fmt(us.sox.close)} ${pctHtml(us.sox.change_pct)}</div></div>`,
-    `<div class="card"><h3>美股 VIX（${us.date}）</h3><div class="num">${fmt(us.vix_us)}</div><div class="small">芝加哥期權交易所波動率指數</div></div>`,
-    `<div class="card"><h3>台股 VIX（${d.taiwan_vix.date}）</h3><div class="num">${fmt(d.taiwan_vix.close)}</div><div class="small">${d.taiwan_vix.source}</div></div>`,
-    `<div class="card"><h3>外資買賣超（${d.foreign.date}）</h3><div class="num"><span class="${d.foreign.net_buy_sell_100m_twd>=0?"up":"down"}">${d.foreign.net_buy_sell_100m_twd>=0?"買超":"賣超"} ${fmt(Math.abs(d.foreign.net_buy_sell_100m_twd))} 億</span></div><div class="small">${d.foreign.source}（外資及陸資，不含外資自營商）</div></div>`,
-    `<div class="card"><h3>CNN 恐懼與貪婪（${fg.as_of||"—"}）</h3><div class="num">${fg.score==null?"—":fmt(fg.score,0)} <span style="font-size:16px">${fgZone(fg.score)}</span></div><div class="small">${fgStale?`<span class="warn">未即時更新：${fg.status}</span>`:"本次已更新至資料日期"}</div></div>`
+    `<div class="card" style="--acc:#38bdf8"><h3>台股加權 ${chip(tw.date+"・"+tw.state)}</h3><div class="num">${fmt(tw.close)} ${pctPill(tw.change_pct)}</div><div class="small">前收 ${fmt(tw.prev_close)}<br>當日高 ${fmt(tw.high)}／低 ${fmt(tw.low)}${tw.state==="盤中"?"（盤中高低）":""}</div></div>`,
+    `<div class="card" style="--acc:#38bdf8"><h3>S&amp;P 500 ${chip(us.date+"・"+us.state)}</h3><div class="num">${fmt(us.sp500.close)} ${pctPill(us.sp500.change_pct)}</div><div class="small">美國大型股基準指數</div></div>`,
+    `<div class="card" style="--acc:#38bdf8"><h3>Nasdaq ${chip(us.date+"・"+us.state)}</h3><div class="num">${fmt(us.nasdaq.close)} ${pctPill(us.nasdaq.change_pct)}</div><div class="small">那斯達克綜合指數</div></div>`,
+    `<div class="card" style="--acc:#38bdf8"><h3>道瓊 ${chip(us.date+"・"+us.state)}</h3><div class="num">${fmt(us.dow.close)} ${pctPill(us.dow.change_pct)}</div><div class="small">道瓊工業平均指數</div></div>`,
+    `<div class="card" style="--acc:#38bdf8"><h3>費城半導體 ${chip(us.date+"・"+us.state)}</h3><div class="num">${fmt(us.sox.close)} ${pctPill(us.sox.change_pct)}</div><div class="small">SOX 半導體指數</div></div>`,
+    `<div class="card" style="--acc:#a78bfa"><h3>美股 VIX ${chip(us.date)}</h3><div class="num">${fmt(us.vix_us)}</div><div class="small">芝加哥期權交易所波動率指數</div></div>`,
+    `<div class="card" style="--acc:#fb7185"><h3>台股 VIX ${chip(d.taiwan_vix.date)}</h3><div class="num">${fmt(d.taiwan_vix.close)}</div><div class="small">${d.taiwan_vix.source}</div></div>`,
+    `<div class="card" style="--acc:#2dd4bf"><h3>外資買賣超 ${chip(d.foreign.date)}</h3><div class="num"><span class="${d.foreign.net_buy_sell_100m_twd>=0?"up":"down"}">${d.foreign.net_buy_sell_100m_twd>=0?"買超":"賣超"} ${fmt(Math.abs(d.foreign.net_buy_sell_100m_twd))} 億</span></div><div class="small">${d.foreign.source}（外資及陸資，不含外資自營商）</div></div>`,
+    `<div class="card" style="--acc:#f59e0b"><h3>CNN 恐懼與貪婪 ${chip(fg.as_of||"—")}</h3><div class="num">${fg.score==null?"—":fmt(fg.score,0)} <span class="zone">${fgZone(fg.score)}</span></div>` +
+      (fg.score!=null ? `<div class="gauge"><span class="mk" style="left:${Math.max(0,Math.min(100,fg.score))}%"></span></div><div class="gscale"><span>0 極度恐懼</span><span>50 中立</span><span>100 極度貪婪</span></div>` : "") +
+      `<div class="small">${fgStale?`<span class="warn">未即時更新：${fg.status}</span>`:"本次已更新至資料日期"}</div></div>`
   ];
   document.getElementById("cards").innerHTML = cards.join("");
 
@@ -228,19 +480,19 @@ Promise.all([
   renderIndexChart("twii");
 
   buildChart(document.getElementById("chartFg"), [
-    { data: s.fear_greed, color:"#f59e0b", axis:"l" },
-    { data: s.spx, color:"#38bdf8", axis:"r" }
-  ], { fixed: { l:[0,100] } });
+    { data: s.fear_greed, color:"#f59e0b", axis:"l", name:"恐懼與貪婪", dec:0 },
+    { data: s.spx, color:"#38bdf8", axis:"r", name:"S&P 500" }
+  ], { fixed: { l:[0,100] }, id:"fg", area:true, areaIndex:0, areaColor:"#f59e0b" });
 
   buildChart(document.getElementById("chartVix"), [
-    { data: s.vix_us, color:"#a78bfa", axis:"l" },
-    { data: s.vix_tw, color:"#fb7185", axis:"l" }
-  ], {});
+    { data: s.vix_us, color:"#a78bfa", axis:"l", name:"美股 VIX" },
+    { data: s.vix_tw, color:"#fb7185", axis:"l", name:"台股 VIX" }
+  ], { id:"vix" });
 
   const foreignMap = new Map(s.foreign_net.map(p=>[p.date, p.value]));
   buildChart(document.getElementById("chartForeign"), [
-    { data: s.twii, color:"#38bdf8", axis:"l" }
-  ], { bars: { map: foreignMap, axis:"r", pos:"#4ade80", neg:"#f87171" } });
+    { data: s.twii, color:"#38bdf8", axis:"l", name:"台股加權" }
+  ], { bars: { map: foreignMap, axis:"r", pos:"#f87171", neg:"#4ade80" }, id:"frn", area:true, areaColor:"#38bdf8" });
 
   /* 極值 */
   const cov = {}; (ref.coverage||[]).forEach(c=> cov[c.indexKey]=c);
@@ -249,13 +501,13 @@ Promise.all([
     const g = ref.extremes.filter(e=>e.indexKey===k && e.kind==="gain");
     const l = ref.extremes.filter(e=>e.indexKey===k && e.kind==="loss");
     const dd = ref.extremes.filter(e=>e.indexKey===k && e.kind==="drawdown");
-    const row = e => `<tr><td>${e.rank}</td><td>${e.date}</td><td class="${e.pct>=0?"up":"down"}">${e.pct>0?"+":""}${e.pct.toFixed(2)}%</td><td class="${e.points>=0?"up":"down"}">${e.points>0?"+":""}${fmt0(e.points)}</td></tr>`;
-    const rowDd = e => `<tr><td>${e.rank}</td><td>${e.date} → ${e.endDate||"—"}</td><td>${fmt0(e.peakValue)} → ${fmt0(e.troughValue)}</td><td class="down">${e.pct.toFixed(2)}%</td></tr>`;
+    const row = e => `<tr><td class="rk">${e.rank}</td><td>${e.date}</td><td>${pctTxt(e.pct)}</td><td><span class="${e.points>=0?"up":"down"}">${e.points>0?"+":""}${fmt0(e.points)}</span></td></tr>`;
+    const rowDd = e => `<tr><td class="rk">${e.rank}</td><td>${e.date} → ${e.endDate||"—"}</td><td>${fmt0(e.peakValue)} → ${fmt0(e.troughValue)}</td><td>${pctTxt(e.pct)}</td></tr>`;
     const covTxt = cov[k] ? `統計涵蓋 ${cov[k].from} ～ ${cov[k].to}` : "";
     return `<div class="ext"><h3>${NAMES[k]}</h3><div class="small">${covTxt}</div>` +
-      `<h4>單日最大漲幅 Top 5</h4><table><tr><th>#</th><th>日期</th><th>漲幅</th><th>點數</th></tr>${g.map(row).join("")}</table>` +
-      `<h4>單日最大跌幅 Top 5</h4><table><tr><th>#</th><th>日期</th><th>跌幅</th><th>點數</th></tr>${l.map(row).join("")}</table>` +
-      `<h4>最大回撤 Top 3（峰 → 谷）</h4><table><tr><th>#</th><th>期間</th><th>點位</th><th>跌幅</th></tr>${dd.map(rowDd).join("")}</table></div>`;
+      `<h4>單日最大漲幅 Top 5</h4><table><thead><tr><th>#</th><th>日期</th><th>漲幅</th><th>點數</th></tr></thead><tbody>${g.map(row).join("")}</tbody></table>` +
+      `<h4>單日最大跌幅 Top 5</h4><table><thead><tr><th>#</th><th>日期</th><th>跌幅</th><th>點數</th></tr></thead><tbody>${l.map(row).join("")}</tbody></table>` +
+      `<h4>最大回撤 Top 3（峰 → 谷）</h4><table><thead><tr><th>#</th><th>期間</th><th>點位</th><th>跌幅</th></tr></thead><tbody>${dd.map(rowDd).join("")}</tbody></table></div>`;
   }).join("");
   document.getElementById("extSub").innerHTML =
     `單日漲跌幅為全歷史統計，最新交易日的漲跌幅會自動挑戰漲／跌前 5 名（極值更新至 ${ref.extremes_as_of||"—"}）；最大回撤為人工整理，不自動更新。`;
@@ -263,8 +515,11 @@ Promise.all([
   /* 崩盤史 */
   document.getElementById("crashes").innerHTML = ref.crashes.map(c=>`
     <div class="crash">
-      <h3><span class="mkt ${c.market}">${c.market==="tw"?"台股":"美股"}</span>${c.name}</h3>
-      <div class="meta">${c.indexName}：${c.peakDate} 高點 ${fmt(c.peakValue)} → ${c.troughDate} 低點 ${fmt(c.troughValue)}，跌幅 <span class="down"><b>${c.declinePct}%</b></span><br>復原：${c.recoveryText}</div>
+      <div class="chead">
+        <h3><span class="mkt ${c.market}">${c.market==="tw"?"台股":"美股"}</span>${c.name}</h3>
+        <div class="drop down">${c.declinePct}%<small>峰 → 谷跌幅</small></div>
+      </div>
+      <div class="meta">${c.indexName}：${c.peakDate} 高點 ${fmt(c.peakValue)} <span class="arr">→</span> ${c.troughDate} 低點 ${fmt(c.troughValue)}<br><span class="rec">復原：${c.recoveryText}</span></div>
       <div class="cause">${c.cause}</div>
       ${c.note?`<div class="note">註：${c.note}</div>`:""}
       ${c.sourceUrl?`<div class="note">來源：<a href="${c.sourceUrl}" target="_blank" rel="noopener">${c.sourceUrl}</a></div>`:""}
