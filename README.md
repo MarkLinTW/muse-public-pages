@@ -62,8 +62,8 @@ CNN 是唯一未驗證的來源。腳本的處理方式：抓不到不報錯，�
 
 ## 共用站台結構（2026-12-04 起）
 
-這個 repo 是所有公開頁面共用的家，repo 名稱 `public-pages`，
-站台網址 `https://marklintw.github.io/public-pages/`，每頁一個子資料夾：
+這個 repo 是所有公開頁面共用的家，repo 名稱 `muse-public-pages`，
+站台網址 `https://marklintw.github.io/muse-public-pages/`，每頁一個子資料夾：
 
 - `tai-mei-gu/` — 台美股大盤監控公開快照（GitHub Actions 自動更新）
 - 之後新增的公開頁（例：文章分享頁）比照辦理，一頁一資料夾，並在
