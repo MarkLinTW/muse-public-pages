@@ -1,5 +1,5 @@
 {
- "generated_at_taipei": "2026-12-04 16:47",
+ "generated_at_taipei": "2026-12-04 17:45",
  "taiwan": {
   "date": "2026-12-04",
   "state": "收盤",
@@ -28,7 +28,7 @@
    "close": 10002.29,
    "change_pct": 3.9
   },
-  "vix_us": 21.36
+  "vix_us": 21.01
  },
  "taiwan_vix": {
   "date": "2026-12-04",
