@@ -1,0 +1,33 @@
+# 台美股大盤公開快照 — 自動更新
+# 手動按鈕：GitHub repo → Actions → 選這條工作流 → Run workflow
+# 定時：台股收盤後（週一至五 09:55 UTC＝17:55 台北）、
+#       美股收盤後（週一至五 21:20 UTC＝美東 16:20／台北次日 05:20）
+# GitHub 排程可能延遲數分鐘到數十分鐘，是平台特性，不是故障。
+name: 更新公開快照
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "55 9 * * 1-5"
+    - cron: "20 21 * * 1-5"
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 抓取最新數據
+        run: python3 scripts/fetch_data.py
+      - name: 存回 repo（有變動才 commit）
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add docs/data.json
+          git diff --cached --quiet || git commit -m "更新快照數據 $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          git push
