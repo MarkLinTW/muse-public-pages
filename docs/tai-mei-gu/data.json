@@ -1,5 +1,5 @@
 {
- "generated_at_taipei": "2026-12-04 15:56",
+ "generated_at_taipei": "2026-12-04 16:47",
  "taiwan": {
   "date": "2026-12-04",
   "state": "收盤",
@@ -28,11 +28,11 @@
    "close": 10002.29,
    "change_pct": 3.9
   },
-  "vix_us": 18.46
+  "vix_us": 21.36
  },
  "taiwan_vix": {
-  "date": "2026-12-03",
-  "close": 39.96,
+  "date": "2026-12-04",
+  "close": 42.77,
   "source": "期交所台指選擇權波動率指數月檔"
  },
  "foreign": {
