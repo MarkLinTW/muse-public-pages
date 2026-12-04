@@ -1,5 +1,5 @@
 {
- "generated_at_taipei": "2026-12-04 17:45",
+ "generated_at_taipei": "2026-12-04 23:00",
  "taiwan": {
   "date": "2026-12-04",
   "state": "收盤",
@@ -10,25 +10,25 @@
   "low": 40937.9
  },
  "us": {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "state": "盤中",
   "sp500": {
-   "close": 7405.98,
-   "change_pct": 0.06
+   "close": 7335.48,
+   "change_pct": -0.95
   },
   "nasdaq": {
-   "close": 24773.02,
-   "change_pct": 0.34
+   "close": 24299.15,
+   "change_pct": -1.91
   },
   "dow": {
-   "close": 51156.87,
-   "change_pct": -0.2
+   "close": 51205.84,
+   "change_pct": 0.1
   },
   "sox": {
-   "close": 10002.29,
-   "change_pct": 3.9
+   "close": 9417.56,
+   "change_pct": -5.85
   },
-  "vix_us": 21.01
+  "vix_us": 19.76
  },
  "taiwan_vix": {
   "date": "2026-12-04",
@@ -43,8 +43,8 @@
   "source": "證交所 BFI82U 三大法人買賣金額統計表"
  },
  "fear_greed": {
-  "score": 47,
-  "rating": "neutral",
+  "score": 43,
+  "rating": "fear",
   "as_of": "2026-12-04",
   "status": "updated"
  },
