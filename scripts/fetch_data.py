@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""台美股大盤公開快照：抓取最新數據，寫入 docs/data.json。
+"""台美股大盤公開快照：抓取最新數據，寫入 docs/tai-mei-gu/data.json。
 
 測試版範圍：只做「今日快照」這一頁需要的數字（指數收盤／盤中價、
 美台 VIX、CNN 恐懼與貪婪、外資買賣超）。歷年極值與崩盤史是私人空間裡
@@ -17,7 +17,7 @@
 - 期交所 TAIFEX 台指 VIX 月檔（Big5）：HTTP 200。
 - CNN 恐懼與貪婪 graphdata：從機房 IP 抓會被擋（HTTP 418），在
   Muse 空間的執行環境則可抓。本腳本抓不到時不報錯，沿用
-  docs/data.json 裡上一次的分數，並標示未更新與其日期。
+  docs/tai-mei-gu/data.json 裡上一次的分數，並標示未更新與其日期。
 
 口徑規則（2026-12-04 凌晨 01:06 那版把盤中誤標收盤的教訓）：
 - 台股：台北時間 13:30 後且資料日期是今天，才標「收盤」；否則「盤中」。
@@ -35,11 +35,11 @@ import urllib.request
 from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
 
-UA = {"User-Agent": "Mozilla/5.0 (tai-mei-gu-snapshot-test)"}
+UA = {"User-Agent": "Mozilla/5.0 (public-pages)"}
 TAIPEI = ZoneInfo("Asia/Taipei")
 NEW_YORK = ZoneInfo("America/New_York")
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DATA_PATH = os.path.join(ROOT, "docs", "data.json")
+DATA_PATH = os.path.join(ROOT, "docs", "tai-mei-gu", "data.json")
 
 YAHOO_SYMBOLS = {
     "taiwan": "^TWII",
