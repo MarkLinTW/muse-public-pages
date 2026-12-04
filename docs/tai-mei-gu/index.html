@@ -250,7 +250,7 @@
 
 <h2 class="sec">走勢對比</h2>
 <p class="secsub" id="histRange">歷史日資料載入中…</p>
-<p class="secsub">期間篩選為全域共用（比照私人空間）：一列按鈕同時控制下方全部走勢圖與區間統計，預設近6月。</p>
+<p class="secsub">期間篩選為全域共用（比照私人空間）：一列按鈕同時控制下方全部走勢圖，預設近6月。</p>
 <div class="tabs" id="rangeTabs"></div>
 
 <div class="chartgrid">
@@ -296,8 +296,6 @@
     </div>
   </div>
   <div class="chartbox" id="chartForeign"></div>
-  <div class="statgrid" id="frnStats"></div>
-  <p class="small" style="margin-top:8px">區間統計（台股加權，依目前期間篩選）：盤中高／低為當日最高／最低價，收盤高／低為收盤價，兩者不混用。</p>
 </div>
 
 <div class="panel">
@@ -527,7 +525,7 @@ function buildChart(el, series, opts={}){
 
 /* ---------- 載入與渲染 ---------- */
 /* 期間篩選：比照私人空間的單一全域 rangeDays（天數口徑 31/92/183/366，預設近6月），
-   一列按鈕同時驅動全部走勢圖與外資圖下方的區間統計 */
+   一列按鈕同時驅動全部走勢圖 */
 const RANGE_OPTS = [ {d:31,label:"近1月"}, {d:92,label:"近3月"}, {d:183,label:"近6月"}, {d:366,label:"近1年"} ];
 let rangeDays = 183;
 let globalMaxDate = null;
@@ -659,17 +657,6 @@ Promise.all([
     buildChart(document.getElementById("chartForeign"), [
       { data: tw, color:"#38bdf8", axis:"r", name:"台股加權" }
     ], { bars: { map: foreignMap, axis:"l", pos:"#f87171", neg:"#4ade80" }, id:"frn", area:true, areaColor:"#38bdf8" });
-    // 區間統計（比照私人空間 twiiRangeStats）：區間盤中高／低、收盤高／低
-    const withH = tw.filter(p=>p.high!=null), withL = tw.filter(p=>p.low!=null);
-    const mx = (arr, f) => arr.reduce((best,p)=> (best==null || f(p)>f(best))? p : best, null);
-    const mn = (arr, f) => arr.reduce((best,p)=> (best==null || f(p)<f(best))? p : best, null);
-    const cell = (k, p, f) => p? `<div class="stat"><div class="k">${k}</div><div class="v">${fmt(f(p))}</div><div class="d">${p.date}</div></div>`
-                               : `<div class="stat"><div class="k">${k}</div><div class="v">—</div><div class="d"></div></div>`;
-    document.getElementById("frnStats").innerHTML =
-      cell("區間盤中最高", mx(withH, p=>p.high), p=>p.high) +
-      cell("區間盤中最低", mn(withL, p=>p.low), p=>p.low) +
-      cell("區間收盤最高", mx(tw, p=>p.value), p=>p.value) +
-      cell("區間收盤最低", mn(tw, p=>p.value), p=>p.value);
   };
 
   const rebuildAllCharts = ()=>{ renderIndexChart(curIdxKey); buildFg(); buildVix(); buildFrn(); };
