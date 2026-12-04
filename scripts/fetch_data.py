@@ -23,8 +23,9 @@
 - 期交所 TAIFEX 台指 VIX 月檔（Big5）：HTTP 200。月檔內每一列
   （日期、時間、臺指選擇權波動率指數、收盤前1分鐘平均指數）都併入
   vix_tw series，不再只取最新一筆；月初會連上月檔一起抓，避免斷點。
-- CNN 恐懼與貪婪 graphdata：從機房 IP 抓會被擋（HTTP 418），
-  GitHub 機房也一樣。抓不到時不報錯，沿用 history／data.json 裡
+- CNN 恐懼與貪婪 graphdata：裸請求（預設 UA）會被擋（HTTP 418），
+  但帶完整瀏覽器標頭即可通過，本機與 GitHub runner 皆實測成功
+  （2026-12-04）。抓不到時不報錯，沿用 history／data.json 裡
   上一次的分數與日期並標示未更新，絕不假裝是新值。
 
 口徑規則（2026-12-04 凌晨 01:06 那版把盤中誤標收盤的教訓）：
@@ -359,7 +360,7 @@ def main():
         fg_points, fg = fetch_cnn_fear_greed()
         if fg_points:
             series["fear_greed"] = merge_points(series.get("fear_greed", []), fg_points)
-    except Exception as e:  # noqa: BLE001 - 機房 IP 被擋是已知常態，降級不報錯
+    except Exception as e:  # noqa: BLE001 - 來源異常時降級沿用上一次值，不報錯
         last_fg = (series.get("fear_greed") or [{}])[-1]
         prev_fg = previous_data.get("fear_greed") or {}
         score = last_fg.get("value", prev_fg.get("score"))
