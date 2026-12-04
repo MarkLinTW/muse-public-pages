@@ -1,0 +1,458 @@
+{
+ "generated_at_taipei": "2026-12-04 17:31",
+ "source_updated_at": "2026-12-03T22:53:46.574Z",
+ "totalArticles": 151,
+ "today": {
+  "date": "2026-12-04",
+  "articleCount": 16,
+  "axes": [
+   {
+    "headline": "黃仁勳聽證會引爆政治風暴",
+    "summary": "輝達執行長黃仁勳出席參院聽證會，遭兩黨議員圍攻，並否認停列星國營收是為掩蓋Megaspeed交易。川普持有數千萬美元輝達股票的爭議同步發酵，連川普挺黃仁勳的態度也鬆動，使晶片出口管制成為政治焦點。",
+    "theme": "AI／半導體",
+    "articleCount": 5,
+    "articles": [
+     {
+      "title": "「不信你任何一句話！」黃仁勳遭兩黨圍攻 聽證會五大重點一次看",
+      "url": "https://news.cnyes.com/news/id/6679933"
+     },
+     {
+      "title": "川普挺黃仁勳態度鬆動！稱聽證可能改變政府判斷",
+      "url": "https://news.cnyes.com/news/id/6679932"
+     },
+     {
+      "title": "川普持有數千萬美元輝達股票！黃仁勳聽證會稱「我不知情」",
+      "url": "https://news.cnyes.com/news/id/6679903"
+     },
+     {
+      "title": "「我們沒有不誠實」黃仁勳否認停列星國營收是為掩蓋Megaspeed交易",
+      "url": "https://news.cnyes.com/news/id/6679850"
+     },
+     {
+      "title": "「查無重大問題就結案」！川普憂金融崩盤力挺黃仁勳 華倫追打數千萬美元輝達持股",
+      "url": "https://news.cnyes.com/news/id/6679824"
+     }
+    ]
+   },
+   {
+    "headline": "前沿模型布局加速監管轉嚴",
+    "summary": "Anthropic前進印度設立前沿AI實驗室，MiniMax則在美國晶片限制下推出瞄準華為算力的M4。DeepSeek同時為高風險模型設下安全門檻、可能不再公開下載，顯示前沿AI競賽正走向海外布局、算力突圍與安全管控並行。",
+    "theme": "AI／半導體",
+    "articleCount": 3,
+    "articles": [
+     {
+      "title": "Anthropic前進印度設前沿AI實驗室 明年初啟用 瞄準政府入口網站與科研應用",
+      "url": "https://news.cnyes.com/news/id/6679925"
+     },
+     {
+      "title": "美國收緊晶片限制後拚突圍！MiniMax推M4 瞄準華為算力",
+      "url": "https://news.cnyes.com/news/id/6679815"
+     },
+     {
+      "title": "開源路線踩煞車？DeepSeek設安全門檻 高風險模型可能不公開下載",
+      "url": "https://news.cnyes.com/news/id/6679774"
+     }
+    ]
+   }
+  ]
+ },
+ "themeStats": [
+  {
+   "count30": 67,
+   "count7": 67,
+   "delta": 67,
+   "prev7": 0,
+   "streakDays": 3,
+   "theme": "AI／半導體",
+   "trend": "new"
+  },
+  {
+   "count30": 46,
+   "count7": 46,
+   "delta": 46,
+   "prev7": 0,
+   "streakDays": 3,
+   "theme": "美股科技",
+   "trend": "new"
+  },
+  {
+   "count30": 29,
+   "count7": 29,
+   "delta": 29,
+   "prev7": 0,
+   "streakDays": 4,
+   "theme": "陸港",
+   "trend": "new"
+  },
+  {
+   "count30": 29,
+   "count7": 29,
+   "delta": 29,
+   "prev7": 0,
+   "streakDays": 0,
+   "theme": "傳產／金融",
+   "trend": "new"
+  },
+  {
+   "count30": 17,
+   "count7": 17,
+   "delta": 17,
+   "prev7": 0,
+   "streakDays": 0,
+   "theme": "利率／央行",
+   "trend": "new"
+  },
+  {
+   "count30": 13,
+   "count7": 13,
+   "delta": 13,
+   "prev7": 0,
+   "streakDays": 3,
+   "theme": "台股法人",
+   "trend": "new"
+  },
+  {
+   "count30": 11,
+   "count7": 11,
+   "delta": 11,
+   "prev7": 0,
+   "streakDays": 3,
+   "theme": "能源／原物料",
+   "trend": "new"
+  },
+  {
+   "count30": 6,
+   "count7": 6,
+   "delta": 6,
+   "prev7": 0,
+   "streakDays": 0,
+   "theme": "匯率",
+   "trend": "new"
+  },
+  {
+   "count30": 3,
+   "count7": 3,
+   "delta": 3,
+   "prev7": 0,
+   "streakDays": 1,
+   "theme": "記憶體",
+   "trend": "new"
+  }
+ ],
+ "watchlist": [
+  {
+   "lastDate": "2026-12-04",
+   "mentions30": 37,
+   "mentions7": 37,
+   "name": "輝達",
+   "streakDays": 3
+  },
+  {
+   "lastDate": "2026-12-04",
+   "mentions30": 29,
+   "mentions7": 29,
+   "name": "黃仁勳",
+   "streakDays": 3
+  },
+  {
+   "lastDate": "2026-12-04",
+   "mentions30": 17,
+   "mentions7": 17,
+   "name": "人工智慧",
+   "streakDays": 3
+  },
+  {
+   "lastDate": "2026-12-04",
+   "mentions30": 15,
+   "mentions7": 15,
+   "name": "川普",
+   "streakDays": 3
+  },
+  {
+   "lastDate": "2026-12-03",
+   "mentions30": 15,
+   "mentions7": 15,
+   "name": "聯準會",
+   "streakDays": 0
+  },
+  {
+   "lastDate": "2026-12-04",
+   "mentions30": 15,
+   "mentions7": 15,
+   "name": "晶片",
+   "streakDays": 3
+  },
+  {
+   "lastDate": "2026-12-04",
+   "mentions30": 15,
+   "mentions7": 15,
+   "name": "科技",
+   "streakDays": 3
+  },
+  {
+   "lastDate": "2026-12-04",
+   "mentions30": 15,
+   "mentions7": 15,
+   "name": "產業",
+   "streakDays": 3
+  },
+  {
+   "lastDate": "2026-12-03",
+   "mentions30": 12,
+   "mentions7": 12,
+   "name": "升息",
+   "streakDays": 0
+  },
+  {
+   "lastDate": "2026-12-03",
+   "mentions30": 12,
+   "mentions7": 12,
+   "name": "半導體",
+   "streakDays": 0
+  },
+  {
+   "lastDate": "2026-12-03",
+   "mentions30": 10,
+   "mentions7": 10,
+   "name": "巴菲特",
+   "streakDays": 0
+  },
+  {
+   "lastDate": "2026-12-03",
+   "mentions30": 10,
+   "mentions7": 10,
+   "name": "Fed",
+   "streakDays": 0
+  },
+  {
+   "lastDate": "2026-12-04",
+   "mentions30": 10,
+   "mentions7": 10,
+   "name": "聽證會",
+   "streakDays": 3
+  },
+  {
+   "lastDate": "2026-12-04",
+   "mentions30": 9,
+   "mentions7": 9,
+   "name": "出口管制",
+   "streakDays": 3
+  },
+  {
+   "lastDate": "2026-12-04",
+   "mentions30": 8,
+   "mentions7": 8,
+   "name": "黃樂",
+   "streakDays": 3
+  }
+ ],
+ "recentDays": [
+  {
+   "articleCount": 16,
+   "axesCount": 2,
+   "date": "2026-12-04"
+  },
+  {
+   "articleCount": 54,
+   "axesCount": 2,
+   "date": "2026-12-03"
+  },
+  {
+   "articleCount": 76,
+   "axesCount": 3,
+   "date": "2026-12-02"
+  },
+  {
+   "articleCount": 5,
+   "axesCount": 0,
+   "date": "2026-12-01"
+  }
+ ],
+ "articles": [
+  {
+   "title": "「不信你任何一句話！」黃仁勳遭兩黨圍攻 聽證會五大重點一次看",
+   "url": "https://news.cnyes.com/news/id/6679933",
+   "category": "美股雷達",
+   "section": "headline",
+   "themes": [
+    "AI／半導體",
+    "美股科技"
+   ],
+   "summary": "黃仁勳赴美參院聽證會，承認搭載輝達晶片的電腦遭走私進中國，遭兩黨議員輪番質疑證詞可信度。他針對 Megaspeed、私人關係與風險管理說法前後不一，議員追問輝達是否曾接獲警告卻未採足夠措施。輝達稱將增設法遵長與國安團隊；市場憂國會調查擴大，輝達股價週四收跌約0.8%。",
+   "publishedAt": "2026-12-03T22:44:46.000Z"
+  },
+  {
+   "title": "Anthropic前進印度設前沿AI實驗室 明年初啟用 瞄準政府入口網站與科研應用",
+   "url": "https://news.cnyes.com/news/id/6679925",
+   "category": "美股雷達",
+   "section": "headline",
+   "themes": [
+    "AI／半導體"
+   ],
+   "summary": "Anthropic宣布2027年初在印度設「應用前沿AI實驗室」，與政府、研究單位及非營利組織合作，將現有AI模型導入公共部門。實驗室不開發新模型，初期聚焦公民服務、資安、多語言工具，政府入口網站與財產稅系統可望先導入。該司看好印度市場，稱其為Claude.ai第二大市場。",
+   "publishedAt": "2026-12-03T22:40:03.000Z"
+  },
+  {
+   "title": "貝佐斯左右手互捧 力拼低軌軍備賽！亞馬遜下訂120次發射 藍色起源奪史上最大火箭合約",
+   "url": "https://news.cnyes.com/news/id/6679924",
+   "category": "美股雷達",
+   "section": "headline",
+   "themes": [
+    "美股科技"
+   ],
+   "summary": "亞馬遜與藍色起源簽約購買120次新葛倫發射，2029年起送逾5000顆第二代Leo衛星入軌。合約含50次現役New Glenn 7x2與70次未試飛的9x4，估值可能逾100億美元，刷新亞馬遜發射採購紀錄。Leo部署受火箭故障拖累，ULA已失最大夥伴地位；藍色起源可靠性將左右亞馬遜全球覆蓋進度。",
+   "publishedAt": "2026-12-03T22:30:10.000Z"
+  },
+  {
+   "title": "川普持有數千萬美元輝達股票！黃仁勳聽證會稱「我不知情」",
+   "url": "https://news.cnyes.com/news/id/6679903",
+   "category": "美股雷達",
+   "section": "headline",
+   "themes": [
+    "AI／半導體",
+    "美股科技"
+   ],
+   "summary": "華倫在參院聽證會指控川普與盧特尼克家族持有輝達股票，稱川普介入黃仁勳復職涉及國安與貪腐醜聞。黃仁勳表示，川普與盧特尼克未談過持股；輝達將續查 Megaspeed 晶片疑似轉運中國並配合政府。輝達已增設法遵長、全球情報副總裁與國安/出口管制監督委員會；股價週四收跌約0.8%。",
+   "publishedAt": "2026-12-03T22:16:55.000Z"
+  },
+  {
+   "title": "川普挺黃仁勳態度鬆動！稱聽證可能改變政府判斷",
+   "url": "https://news.cnyes.com/news/id/6679932",
+   "category": "美股雷達",
+   "section": "headline",
+   "themes": [
+    "AI／半導體",
+    "美股科技"
+   ],
+   "summary": "川普對黃仁勳力挺態度鬆動，稱參議院聽證會「可能揭露某些事情」，讓政府高層改變看法。參院聽證會聚焦輝達AI晶片流向中國，以及黃仁勳與疑似中國間諜黃樂的關係。黃仁勳否認不實言論，強調輝達未明知將晶片轉運至中國的客戶銷售，並稱「美國的國家安全優先」。",
+   "publishedAt": "2026-12-03T22:04:16.000Z"
+  },
+  {
+   "title": "〈美股盤後〉比特幣暴跌 資安股狂飆 費半大漲3.9%重返萬點 道瓊終結七連紅",
+   "url": "https://news.cnyes.com/news/id/6679902",
+   "category": "美股雷達",
+   "section": "headline",
+   "themes": [
+    "美股科技",
+    "AI／半導體"
+   ],
+   "summary": "美股漲跌互見，費半勁揚 3.90% 收萬點上，資安與量子概念股強彈，銀行及加密貨幣股遭拋售。NSA 籲企業升級加密防護，Anthropic 等支持；AI、量子運算恐威脅現行加密系統，引發資金輪動。黃仁勳赴參院作證遭質疑輝達出口管制與安全措施，股價跌 0.76%；美光獲高盛升評漲 5.78%。",
+   "publishedAt": "2026-12-03T21:52:11.000Z"
+  },
+  {
+   "title": "〈能源盤後〉美原油庫存激增、產量連六周創高！中東戰火難敵供應過剩憂慮 油價挫逾2%",
+   "url": "https://news.cnyes.com/news/id/6679892",
+   "category": "能源",
+   "section": "headline",
+   "themes": [
+    "能源／原物料"
+   ],
+   "summary": "美原油庫存增330萬桶、產量連6周創高，抵銷荷姆茲海峽風險溢價，Brent、WTI周四雙雙挫逾2%。EIA指截至11/27美國原油產量達1408.8萬桶/日，煉油產能利用率97.8%，汽油與蒸餾油庫存也同步增加。IEA估第四季起全球石油市場恐轉供應過剩至2027年；中東遇襲、伊朗與沙國風險則縮限跌幅。",
+   "publishedAt": "2026-12-03T21:40:04.000Z"
+  },
+  {
+   "title": "比特幣暴跌15% 失守5.2萬美元！加密安全警訊引爆逾20億美元清算潮",
+   "url": "https://news.cnyes.com/news/id/6679910",
+   "category": "美股雷達",
+   "section": "headline",
+   "themes": [
+    "其他"
+   ],
+   "summary": "美國政府與科技巨頭呼籲加快後量子密碼導入，市場憂比特幣安全性受威脅。比特幣週四重挫約15%，跌破5.2萬美元，衍生品清算逾20億美元、多頭占19億美元。伯恩斯坦稱量子電腦可破解橢圓曲線簽章但目前不存在，比特幣開發者料加速升級。",
+   "publishedAt": "2026-12-03T21:31:50.000Z"
+  },
+  {
+   "title": "特斯拉恐面臨數百萬美元賠償！加州法官初步認定歧視黑人員工 種族騷擾近乎天天發生",
+   "url": "https://news.cnyes.com/news/id/6679901",
+   "category": "美股雷達",
+   "section": "headline",
+   "themes": [
+    "美股科技"
+   ],
+   "summary": "加州法官初步認定特斯拉在弗里蒙特工廠及加州據點長期歧視黑人員工，最快12月決定是否定案。法院認定黑人員工遭種族騷擾、薪酬與升遷不平等，並有解僱差異，特斯拉稱零容忍卻未有效阻止。若違法正式成立且進入賠償審判，因加州無賠償上限，特斯拉恐面臨數百萬美元損失。",
+   "publishedAt": "2026-12-03T21:30:06.000Z"
+  },
+  {
+   "title": "〈台股盤前要聞〉黃仁勳出席參院聽證會、南亞科11月營收473億元續創單月新高",
+   "url": "https://news.cnyes.com/news/id/6679783",
+   "category": "台股盤勢",
+   "section": "headline",
+   "themes": [
+    "台股法人",
+    "記憶體"
+   ],
+   "summary": "",
+   "publishedAt": "2026-12-03T21:10:03.000Z"
+  },
+  {
+   "title": "港股成交縮，沽壓不大",
+   "url": "https://news.cnyes.com/news/id/6679889",
+   "category": "港股",
+   "section": "cn",
+   "themes": [
+    "陸港"
+   ],
+   "summary": "港股周四跌，恒指收報22536點跌0.6%，成交額減9%至1742億元；南向資金淨買入約12億元，連5日淨買入。恒生科指跌0.6%，濠賭、內險、內銀及半導體股跑輸；AI股Minimax、智譜逆市急升，紫金礦業、招金礦業上揚。港交所就增設早晚交易時段諮詢兩個月；NSA警告後量子密碼威脅，加密貨幣急挫。",
+   "publishedAt": "2026-12-03T20:50:03.000Z"
+  },
+  {
+   "title": "「我們沒有不誠實」黃仁勳否認停列星國營收是為掩蓋Megaspeed交易",
+   "url": "https://news.cnyes.com/news/id/6679850",
+   "category": "美股雷達",
+   "section": "us",
+   "themes": [
+    "AI／半導體",
+    "美股科技"
+   ],
+   "summary": "議員質疑，輝達將 Megaspeed 列入禁售名單後不久就停止單列新加坡營收，是為掩蓋交易。黃仁勳否認，稱多企業只是在新加坡下單付款，晶片實際送往美國等地。輝達改按客戶總部統計營收後，美國占比升至 69%，新加坡不再單列。",
+   "publishedAt": "2026-12-03T18:55:41.000Z"
+  },
+  {
+   "title": "美國收緊晶片限制後拚突圍！MiniMax推M4 瞄準華為算力",
+   "url": "https://news.cnyes.com/news/id/6679815",
+   "category": "港股",
+   "section": "cn",
+   "themes": [
+    "AI／半導體",
+    "陸港"
+   ],
+   "summary": "MiniMax發布新一代基礎模型M4，約2.7兆參數，主打在華為昇騰950DT上高效率運行。公司稱M4在程式編寫與AI代理任務躋身中國開放權重模型第一梯隊，待安全評估後數周內將開放權重。受美國收緊中國取得AI加速器影響，M4成中國實驗室首個重大升級，MiniMax港股收漲19%。",
+   "publishedAt": "2026-12-03T18:34:52.000Z"
+  },
+  {
+   "title": "特斯拉股東會前傳大消息！與SpaceX合併案力拚聖誕節前敲定條件",
+   "url": "https://news.cnyes.com/news/id/6679839",
+   "category": "股票",
+   "section": "fx",
+   "themes": [
+    "美股科技"
+   ],
+   "summary": "知情人士稱，特斯拉與SpaceX加緊協商，力爭聖誕節前宣布合併，市場傳為史上最大合併案。兩家公司市值合計約3.6兆美元，馬斯克已證實設特別委員會談交易，股東關注換股比例。合併須獲過半流通股支持，且面臨國安監管；將整合特斯拉自駕與機器人、SpaceX火箭與電信AI事業。",
+   "publishedAt": "2026-12-03T17:10:03.000Z"
+  },
+  {
+   "title": "「查無重大問題就結案」！川普憂金融崩盤力挺黃仁勳 華倫追打數千萬美元輝達持股",
+   "url": "https://news.cnyes.com/news/id/6679824",
+   "category": "股票",
+   "section": "fx",
+   "themes": [
+    "AI／半導體",
+    "美股科技"
+   ],
+   "summary": "川普力挺黃仁勳，稱若國會查無重大問題就應結束對輝達調查，並警告不願在任內見到金融崩盤。華倫在聽證會指川普仍持有數千萬美元輝達股票，並稱商務部長盧特尼克家族也持股，批為國安與貪腐醜聞。事件聚焦政府晶片政策、企業領導與市場決策是否與官員投資利益衝突，輝達風波升高。",
+   "publishedAt": "2026-12-03T16:47:00.000Z"
+  },
+  {
+   "title": "開源路線踩煞車？DeepSeek設安全門檻 高風險模型可能不公開下載",
+   "url": "https://news.cnyes.com/news/id/6679774",
+   "category": "大陸政經",
+   "section": "cn",
+   "themes": [
+    "AI／半導體",
+    "陸港"
+   ],
+   "summary": "DeepSeek公布新安全政策，若先進模型在網攻、生化威脅等高風險領域達全球頂尖，且無法證明足夠安全餘裕，將不開放權重下載。公司將模型風險分三等級，針對網路攻擊、化學與生物威脅、有害操控及AI脫離人類控制四領域，須先完成「紅線」分析並留存評估紀錄。此舉反映中國AI業界對先進模型潛在危害更重視。",
+   "publishedAt": "2026-12-03T16:02:49.000Z"
+  }
+ ]
+}
