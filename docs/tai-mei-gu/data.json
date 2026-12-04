@@ -1,54 +1,54 @@
 {
-  "generated_at_taipei": "2026-12-04 14:20",
-  "taiwan": {
-    "date": "2026-12-04",
-    "state": "收盤",
-    "close": 40963.46,
-    "prev_close": 42043.09,
-    "change_pct": -2.57,
-    "high": 42466.63,
-    "low": 40937.9
+ "generated_at_taipei": "2026-12-04 14:33",
+ "taiwan": {
+  "date": "2026-12-04",
+  "state": "收盤",
+  "close": 40963.46,
+  "prev_close": 42043.09,
+  "change_pct": -2.57,
+  "high": 42466.63,
+  "low": 40937.9
+ },
+ "us": {
+  "date": "2026-12-03",
+  "state": "盤中",
+  "sp500": {
+   "close": 7405.98,
+   "change_pct": 0.06
   },
-  "us": {
-    "date": "2026-12-03",
-    "state": "盤中",
-    "sp500": {
-      "close": 7405.98,
-      "change_pct": 0.06
-    },
-    "nasdaq": {
-      "close": 24773.02,
-      "change_pct": 0.34
-    },
-    "dow": {
-      "close": 51156.87,
-      "change_pct": -0.2
-    },
-    "sox": {
-      "close": 10002.29,
-      "change_pct": 3.9
-    },
-    "vix_us": 18.46
+  "nasdaq": {
+   "close": 24773.02,
+   "change_pct": 0.34
   },
-  "taiwan_vix": {
-    "date": "2026-12-03",
-    "close": 39.96,
-    "source": "期交所台指選擇權波動率指數月檔"
+  "dow": {
+   "close": 51156.87,
+   "change_pct": -0.2
   },
-  "foreign": {
-    "date": "2026-12-03",
-    "net_buy_sell_100m_twd": 343.77,
-    "foreign_proprietary_100m_twd": 0.0,
-    "source": "證交所 BFI82U 三大法人買賣金額統計表"
+  "sox": {
+   "close": 10002.29,
+   "change_pct": 3.9
   },
-  "fear_greed": {
-    "score": null,
-    "rating": null,
-    "as_of": null,
-    "status": "unavailable (HTTPError)；沿用上次 無紀錄 的分數"
-  },
-  "notes": [
-    "台股／美股「盤中／收盤」以市場當地時間判斷，盤中價只是現價。",
-    "外資買賣超取證交所 BFI82U；同日新聞稿口徑（12/3 為 363.21 億）與此表不同，見 README。"
-  ]
+  "vix_us": 18.46
+ },
+ "taiwan_vix": {
+  "date": "2026-12-03",
+  "close": 39.96,
+  "source": "期交所台指選擇權波動率指數月檔"
+ },
+ "foreign": {
+  "date": "2026-12-03",
+  "net_buy_sell_100m_twd": 343.77,
+  "foreign_proprietary_100m_twd": 0.0,
+  "source": "證交所 BFI82U 三大法人買賣金額統計表"
+ },
+ "fear_greed": {
+  "score": 47.1,
+  "rating": "Neutral",
+  "as_of": "2026-12-04",
+  "status": "unavailable (HTTPError)；沿用上次 2026-12-04 的分數"
+ },
+ "notes": [
+  "台股／美股「盤中／收盤」以市場當地時間判斷，盤中價只是現價。",
+  "外資買賣超取證交所 BFI82U；同日新聞稿口徑（12/3 為 363.21 億）與此表不同，見 README。"
+ ]
 }
