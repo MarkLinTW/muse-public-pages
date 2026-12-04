@@ -246,10 +246,11 @@
   <div class="phead">
     <div>
       <h3>指數走勢</h3>
-      <p class="desc">收盤價走勢，點上方按鈕切換指數。滑鼠移到圖上可看每日數值。</p>
+      <p class="desc">收盤價走勢，點上方按鈕切換指數、下方按鈕切換期間（近1月／近3月／近6月／近1年）。滑鼠移到圖上可看每日數值。</p>
     </div>
   </div>
   <div class="tabs" id="idxTabs"></div>
+  <div class="tabs" id="idxRanges"></div>
   <div class="chartbox" id="chartIndex"></div>
 </div>
 
@@ -264,6 +265,7 @@
       <span class="li"><span class="sw" style="background:#38bdf8"></span>S&amp;P 500</span>
     </div>
   </div>
+  <div class="tabs" id="fgRanges"></div>
   <div class="chartbox" id="chartFg"></div>
 </div>
 
@@ -278,6 +280,7 @@
       <span class="li"><span class="sw" style="background:#fb7185"></span>台股 VIX</span>
     </div>
   </div>
+  <div class="tabs" id="vixRanges"></div>
   <div class="chartbox" id="chartVix"></div>
 </div>
 
@@ -293,6 +296,7 @@
       <span class="li"><span class="swb" style="background:#4ade80"></span>外資賣超</span>
     </div>
   </div>
+  <div class="tabs" id="frnRanges"></div>
   <div class="chartbox" id="chartForeign"></div>
 </div>
 
@@ -511,11 +515,38 @@ function buildChart(el, series, opts={}){
 }
 
 /* ---------- 載入與渲染 ---------- */
+/* 走勢圖期間篩選：近1月／近3月／近6月／近1年（比照私人空間），各圖獨立切換 */
+const RANGE_MONTHS = { m1:1, m3:3, m6:6, y1:12 };
+const RANGE_LABEL = { m1:"近1月", m3:"近3月", m6:"近6月", y1:"近1年" };
+const chartRange = { idx:"y1", fg:"y1", vix:"y1", frn:"y1" };
+function rangeCutoff(arrays, key){
+  let maxD = null;
+  (arrays||[]).forEach(a=>{ if(a && a.length){ const d = a[a.length-1].date; if(!maxD || d>maxD) maxD = d; } });
+  if(!maxD) return null;
+  const dt = new Date(maxD + "T00:00:00");
+  dt.setMonth(dt.getMonth() - RANGE_MONTHS[key]);
+  return dt.toISOString().slice(0,10);
+}
+function inRange(arr, cut){ return cut? arr.filter(p=>p.date>=cut) : arr; }
+function mountRange(elId, chartKey, rebuild){
+  const el = document.getElementById(elId);
+  if(!el) return;
+  el.innerHTML = Object.keys(RANGE_MONTHS).map(k=>
+    `<button data-r="${k}" class="${chartRange[chartKey]===k?"on":""}">${RANGE_LABEL[k]}</button>`).join("");
+  el.querySelectorAll("button").forEach(b=> b.addEventListener("click", ()=>{
+    chartRange[chartKey] = b.dataset.r;
+    el.querySelectorAll("button").forEach(x=> x.classList.toggle("on", x===b));
+    rebuild();
+  }));
+}
 let HIST = null;
+let curIdxKey = "twii";
 function renderIndexChart(key){
+  curIdxKey = key;
   document.querySelectorAll("#idxTabs button").forEach(b=> b.classList.toggle("on", b.dataset.k===key));
+  const arr = HIST.series[key];
   buildChart(document.getElementById("chartIndex"),
-    [{ data: HIST.series[key], color:"#38bdf8", axis:"l", name:NAMES[key] }],
+    [{ data: inRange(arr, rangeCutoff([arr], chartRange.idx)), color:"#38bdf8", axis:"l", name:NAMES[key] }],
     { id:"idx", area:true, areaColor:"#38bdf8" });
 }
 Promise.all([
@@ -603,24 +634,37 @@ Promise.all([
   tabs.innerHTML = Object.keys(NAMES).map(k=>`<button data-k="${k}">${NAMES[k]}</button>`).join("");
   tabs.querySelectorAll("button").forEach(b=> b.addEventListener("click", ()=> renderIndexChart(b.dataset.k)));
   renderIndexChart("twii");
+  mountRange("idxRanges", "idx", ()=> renderIndexChart(curIdxKey));
 
-  buildChart(document.getElementById("chartFg"), [
-    { data: s.fear_greed, color:"#f59e0b", axis:"l", name:"恐懼與貪婪", dec:0 },
-    { data: s.spx, color:"#38bdf8", axis:"r", name:"S&P 500" }
-  ], { fixed: { l:[0,100] }, id:"fg", area:true, areaIndex:0, areaColor:"#f59e0b", fillGaps:true });
+  const buildFg = ()=>{
+    const cut = rangeCutoff([s.fear_greed, s.spx], chartRange.fg);
+    buildChart(document.getElementById("chartFg"), [
+      { data: inRange(s.fear_greed, cut), color:"#f59e0b", axis:"l", name:"恐懼與貪婪", dec:0 },
+      { data: inRange(s.spx, cut), color:"#38bdf8", axis:"r", name:"S&P 500" }
+    ], { fixed: { l:[0,100] }, id:"fg", area:true, areaIndex:0, areaColor:"#f59e0b", fillGaps:true });
+  };
+  mountRange("fgRanges", "fg", buildFg); buildFg();
 
   // 台指 VIX 歷史只回溯到 2026-09（期交所月檔限制），本圖以兩者共同期間對比，避免單邊缺資料的斷層
   const vixStart = s.vix_tw.length? s.vix_tw[0].date : null;
   const fromVix = arr => vixStart? arr.filter(p=>p.date>=vixStart) : arr;
-  buildChart(document.getElementById("chartVix"), [
-    { data: fromVix(s.vix_us), color:"#a78bfa", axis:"l", name:"美股 VIX" },
-    { data: s.vix_tw, color:"#fb7185", axis:"l", name:"台股 VIX" }
-  ], { id:"vix", fillGaps:true });
+  const buildVix = ()=>{
+    const usArr = fromVix(s.vix_us), cut = rangeCutoff([usArr, s.vix_tw], chartRange.vix);
+    buildChart(document.getElementById("chartVix"), [
+      { data: inRange(usArr, cut), color:"#a78bfa", axis:"l", name:"美股 VIX" },
+      { data: inRange(s.vix_tw, cut), color:"#fb7185", axis:"l", name:"台股 VIX" }
+    ], { id:"vix", fillGaps:true });
+  };
+  mountRange("vixRanges", "vix", buildVix); buildVix();
 
-  const foreignMap = new Map(s.foreign_net.map(p=>[p.date, p.value]));
-  buildChart(document.getElementById("chartForeign"), [
-    { data: s.twii, color:"#38bdf8", axis:"l", name:"台股加權" }
-  ], { bars: { map: foreignMap, axis:"r", pos:"#f87171", neg:"#4ade80" }, id:"frn", area:true, areaColor:"#38bdf8" });
+  const buildFrn = ()=>{
+    const cut = rangeCutoff([s.twii], chartRange.frn);
+    const foreignMap = new Map(inRange(s.foreign_net, cut).map(p=>[p.date, p.value]));
+    buildChart(document.getElementById("chartForeign"), [
+      { data: inRange(s.twii, cut), color:"#38bdf8", axis:"l", name:"台股加權" }
+    ], { bars: { map: foreignMap, axis:"r", pos:"#f87171", neg:"#4ade80" }, id:"frn", area:true, areaColor:"#38bdf8" });
+  };
+  mountRange("frnRanges", "frn", buildFrn); buildFrn();
 
   /* 外資買賣超統計表：種子（reference.json）＋種子日之後的每日精確金額累加 */
   const seedM = ref.foreign_monthly_seed||{}, seedThru = ref.foreign_seed_through||{};
