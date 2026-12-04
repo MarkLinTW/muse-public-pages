@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>鉅亨趨勢追蹤｜公開版</title>
+<style>
+  :root{
+    color-scheme: dark;
+    --bg0:#060b16; --bg1:#0a1322;
+    --panel:#101c33; --panel2:#0d1730; --line:#1f2f52; --line2:#2b3f66;
+    --txt:#e8eef7; --mut:#9ca3af; --mut2:#8ea0b8;
+    --sky:#38bdf8; --amber:#f59e0b; --teal:#2dd4bf; --rose:#fb7185;
+    --shadow:0 6px 22px rgba(2,6,17,.45);
+  }
+  *{ box-sizing:border-box; }
+  body{
+    margin:0; color:var(--txt);
+    font-family:system-ui,"Segoe UI","PingFang TC","Microsoft JhengHei",sans-serif;
+    background:linear-gradient(180deg,var(--bg1),var(--bg0) 340px);
+  }
+  .wrap{ max-width:1080px; margin:0 auto; padding:26px 18px 60px; }
+  a{ color:var(--sky); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .backlink{ font-size:13px; color:var(--mut); }
+  h1{ font-size:27px; margin:10px 0 4px; letter-spacing:.01em; }
+  .sub{ color:var(--mut); font-size:13.5px; line-height:1.65; }
+  h2.sec{ font-size:19px; margin:30px 0 6px; display:flex; align-items:center; gap:9px; }
+  h2.sec::before{ content:""; width:4px; height:19px; border-radius:2px;
+    background:linear-gradient(180deg,var(--sky),#2563eb); }
+  .secsub{ color:var(--mut); font-size:13px; margin:0 0 12px; line-height:1.65; }
+
+  .axis{ position:relative; overflow:hidden; background:linear-gradient(160deg,#132241,var(--panel) 55%,var(--panel2));
+    border:1px solid var(--line); border-radius:14px; padding:16px 18px 14px; box-shadow:var(--shadow); margin-bottom:12px; }
+  .axis::before{ content:""; position:absolute; top:0; left:0; right:0; height:3px;
+    background:linear-gradient(90deg,var(--amber),#b45309); opacity:.9; }
+  .axis h3{ font-size:17.5px; margin:2px 0 8px; line-height:1.45; }
+  .axis p{ margin:0 0 10px; font-size:14px; line-height:1.75; color:#dbe4f0; }
+  .chip{ display:inline-block; font-size:11.5px; font-weight:650; color:#0b1220;
+    background:var(--amber); border-radius:999px; padding:2px 9px; margin-right:7px; vertical-align:2px; }
+  .chip.n{ background:#1e293b; color:var(--mut); border:1px solid var(--line2); }
+  .links{ font-size:13px; line-height:1.9; color:var(--mut); border-top:1px dashed var(--line2); padding-top:9px; }
+  .links a{ color:#a5cdf5; }
+
+  table{ width:100%; border-collapse:collapse; font-size:13.5px; }
+  th{ text-align:left; color:var(--mut); font-weight:600; font-size:12.5px; letter-spacing:.03em;
+    padding:7px 8px; border-bottom:1px solid var(--line2); background:rgba(56,189,248,.07); }
+  td{ padding:7px 8px; border-bottom:1px solid var(--line); font-variant-numeric:tabular-nums; }
+  tr:last-child td{ border-bottom:none; }
+  td.num, th.num{ text-align:right; }
+  .card{ background:linear-gradient(160deg,#132241,var(--panel) 55%,var(--panel2));
+    border:1px solid var(--line); border-radius:14px; padding:14px 17px; box-shadow:var(--shadow); }
+  .trend-new{ color:var(--amber); font-weight:650; }
+  .streak{ color:var(--teal); font-weight:650; }
+
+  .chips{ display:flex; flex-wrap:wrap; gap:8px; }
+  .wchip{ background:var(--panel); border:1px solid var(--line2); border-radius:999px;
+    padding:6px 12px; font-size:13px; }
+  .wchip b{ font-weight:680; }
+  .wchip span{ color:var(--mut); font-size:12px; margin-left:5px; }
+
+  .art{ padding:13px 2px; border-bottom:1px solid var(--line); }
+  .art:last-child{ border-bottom:none; }
+  .art h4{ margin:0 0 5px; font-size:15px; line-height:1.55; font-weight:650; }
+  .art h4 a{ color:var(--txt); }
+  .art h4 a:hover{ color:var(--sky); text-decoration:none; }
+  .art p{ margin:0; font-size:13px; line-height:1.7; color:var(--mut); }
+  .meta{ font-size:12px; color:var(--mut2); margin-bottom:4px; }
+  .tchip{ display:inline-block; font-size:11px; color:#a5cdf5; border:1px solid var(--line2);
+    border-radius:999px; padding:1px 7px; margin-left:5px; }
+  footer{ margin-top:36px; color:var(--mut2); font-size:12.5px; line-height:1.8;
+    border-top:1px solid var(--line); padding-top:14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="backlink" href="../">← 回公開站台首頁</a>
+  <h1>鉅亨趨勢追蹤</h1>
+  <p class="sub" id="headSub">載入中…</p>
+
+  <h2 class="sec">今日主軸</h2>
+  <p class="secsub">由當日鉅亨網頭條、台股、美股、陸港、期匯新聞歸納的 2–3 個趨勢主軸；每則主軸附其組成新聞（原文連結）。</p>
+  <div id="axes"></div>
+
+  <h2 class="sec">主題熱度榜</h2>
+  <p class="secsub">各主題在鉅亨新聞中被提及的篇數統計（近 7 天／近 30 天）與連續出現天數。</p>
+  <div class="card"><table>
+    <thead><tr><th>主題</th><th class="num">近 7 天</th><th class="num">近 30 天</th><th class="num">連續出現</th><th>趨勢</th></tr></thead>
+    <tbody id="heatBody"></tbody>
+  </table></div>
+
+  <h2 class="sec">續追清單</h2>
+  <p class="secsub">近 30 天被反覆點名的公司與話題，數字為提及篇數。</p>
+  <div class="chips" id="watchChips"></div>
+
+  <h2 class="sec">今日新聞存檔</h2>
+  <p class="secsub" id="artSub"></p>
+  <div class="card" id="articles"></div>
+
+  <h2 class="sec">近日存檔</h2>
+  <div class="card"><table>
+    <thead><tr><th>日期</th><th class="num">新聞篇數</th><th class="num">主軸數</th></tr></thead>
+    <tbody id="daysBody"></tbody>
+  </table></div>
+
+  <footer>
+    資料來源：鉅亨網（頭條、台股、美股、陸港、期匯），由「鉅亨趨勢追蹤」私人空間每日整理後同步至本頁；標題與摘要為該空間之歸納整理，原文請點連結至鉅亨網閱讀。本頁為公開鏡像，內容以私人空間為準。
+  </footer>
+</div>
+
+<script>
+const esc = s => String(s==null?"":s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+fetch("data.json").then(r=>r.json()).then(d=>{
+  const t = d.today||{};
+  document.getElementById("headSub").innerHTML =
+    `${esc(t.date||"")}・今日收錄 ${t.articleCount!=null?t.articleCount:"—"} 篇・累計存檔 ${d.totalArticles!=null?d.totalArticles:"—"} 篇<br>` +
+    `本頁同步時間：${esc(d.generated_at_taipei||"—")}（台北時間）`;
+
+  document.getElementById("axes").innerHTML = (t.axes||[]).map(ax=>`
+    <div class="axis">
+      <h3><span class="chip">${esc(ax.theme)}</span>${esc(ax.headline)}<span class="chip n">${ax.articleCount} 篇組成</span></h3>
+      <p>${esc(ax.summary)}</p>
+      ${(ax.articles&&ax.articles.length)?`<div class="links">相關新聞：${ax.articles.map(a=>`<a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.title)}</a>`).join("｜")}</div>`:""}
+    </div>`).join("") || "<p class='sub'>今日尚無主軸資料。</p>";
+
+  document.getElementById("heatBody").innerHTML = (d.themeStats||[]).map(x=>`
+    <tr><td>${esc(x.theme)}</td><td class="num">${x.count7}</td><td class="num">${x.count30}</td>
+    <td class="num">${x.streakDays?`<span class="streak">${x.streakDays} 天</span>`:"—"}</td>
+    <td>${x.trend==="new"?'<span class="trend-new">新上榜</span>':esc(x.trend||"")}</td></tr>`).join("");
+
+  document.getElementById("watchChips").innerHTML = (d.watchlist||[]).map(w=>
+    `<span class="wchip"><b>${esc(w.name)}</b><span>7 天 ${w.mentions7} 篇・30 天 ${w.mentions30} 篇${w.streakDays?`・連續 ${w.streakDays} 天`:""}</span></span>`).join("");
+
+  document.getElementById("artSub").textContent = `${t.date||""} 共 ${d.articles?d.articles.length:0} 篇，點標題看原文。`;
+  document.getElementById("articles").innerHTML = (d.articles||[]).map(a=>`
+    <div class="art">
+      <div class="meta">${esc(a.category)}${(a.themes||[]).map(x=>`<span class="tchip">${esc(x)}</span>`).join("")}</div>
+      <h4><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.title)}</a></h4>
+      ${a.summary?`<p>${esc(a.summary)}</p>`:""}
+    </div>`).join("");
+
+  document.getElementById("daysBody").innerHTML = (d.recentDays||[]).map(x=>
+    `<tr><td>${esc(x.date)}</td><td class="num">${x.articleCount}</td><td class="num">${x.axesCount}</td></tr>`).join("");
+}).catch(e=>{
+  document.getElementById("headSub").textContent = "資料載入失敗，請稍後再試。";
+});
+</script>
+</body>
+</html>
