@@ -308,17 +308,17 @@ def update_extremes(reference, series):
 # ---------------------------------------------------------------- 口徑
 
 def taiwan_state(today, data_date):
-    """台北 13:30 後且資料是今天 -> 收盤，否則盤中。"""
+    """資料日期早於今天（已是過去交易日）或今天台北 13:30 後 -> 收盤，否則盤中。"""
     now = datetime.now(TAIPEI)
-    if data_date == today and (now.hour, now.minute) >= (13, 30):
+    if data_date < today or (data_date == today and (now.hour, now.minute) >= (13, 30)):
         return "收盤"
     return "盤中"
 
 
 def us_state(today_ny, data_date):
-    """美東 16:00 後且資料是今天（美東日期）-> 收盤，否則盤中。"""
+    """資料日期早於今天（美東日期，已是過去交易日）或今天美東 16:00 後 -> 收盤，否則盤中。"""
     now = datetime.now(NEW_YORK)
-    if data_date == today_ny and (now.hour, now.minute) >= (16, 0):
+    if data_date < today_ny or (data_date == today_ny and (now.hour, now.minute) >= (16, 0)):
         return "收盤"
     return "盤中"
 
@@ -430,3 +430,4 @@ def main():
 
 if __name__ == "__main__":
     sys.exit(main())
+
