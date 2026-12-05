@@ -1,5 +1,5 @@
 {
- "generated_at_taipei": "2026-12-05 02:28",
+ "generated_at_taipei": "2026-12-05 10:13",
  "taiwan": {
   "date": "2026-12-04",
   "state": "盤中",
@@ -11,24 +11,24 @@
  },
  "us": {
   "date": "2026-12-04",
-  "state": "盤中",
+  "state": "收盤",
   "sp500": {
-   "close": 7302.97,
-   "change_pct": -1.39
+   "close": 7297.07,
+   "change_pct": -1.47
   },
   "nasdaq": {
-   "close": 24208.96,
-   "change_pct": -2.28
+   "close": 24186.78,
+   "change_pct": -2.37
   },
   "dow": {
-   "close": 50893.93,
-   "change_pct": -0.51
+   "close": 50760.79,
+   "change_pct": -0.77
   },
   "sox": {
-   "close": 9484.8,
-   "change_pct": -5.17
+   "close": 9362.48,
+   "change_pct": -6.4
   },
-  "vix_us": 21.24
+  "vix_us": 21.67
  },
  "taiwan_vix": {
   "date": "2026-12-04",
