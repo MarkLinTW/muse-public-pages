@@ -1,17 +1,25 @@
 {
- "generated_at_taipei": "2026-12-05 07:08",
- "source_updated_at": "2026-12-04T22:56:31.642Z",
- "totalArticles": 195,
+ "generated_at_taipei": "2026-12-05 21:18",
+ "source_updated_at": "2026-12-05T13:02:18.881Z",
+ "totalArticles": 215,
  "today": {
   "date": "2026-12-05",
-  "articleCount": 13,
+  "articleCount": 33,
   "axes": [
    {
-    "headline": "輝達延遲季報引爆費半崩跌",
-    "summary": "輝達確認延遲提交10-Q季報並揭內控重大缺失、將重查台灣出貨，黃仁勳也將赴國會機密聽證。消息拖累輝達大跌近8%、台積電ADR跌逾4%、費半崩逾6%。",
+    "headline": "黃仁勳國會風暴 輝達出口受查",
+    "summary": "黃仁勳連日出席國會聽證與閉門問訊，承認輝達晶片遭走私中國並遭撤銷安全許可，輝達更延遲提交10-Q並加強台灣AI伺服器出口審查。他12月10日還將出席眾院情報委員會機密聽證，顯示對中出口管制與公司內控已成市場焦點。",
     "theme": "AI／半導體",
-    "articleCount": 3,
+    "articleCount": 6,
     "articles": [
+     {
+      "title": "「我一個字也不信」！共和黨重砲質詢黃仁勳 川普力挺遇考驗",
+      "url": "https://news.cnyes.com/news/id/6681133"
+     },
+     {
+      "title": "黃仁勳安全許可遭撤銷！美能源部長：目前無恢復計畫",
+      "url": "https://news.cnyes.com/news/id/6681258"
+     },
      {
       "title": "最新！輝達確認延遲提交10-Q季報 揭內控重大缺失、將重查台灣出貨",
       "url": "https://news.cnyes.com/news/id/6681280"
@@ -21,28 +29,56 @@
       "url": "https://news.cnyes.com/news/id/6681281"
      },
      {
-      "title": "〈美股盤後〉非農意外爆冷 輝達下殺近8% 台積電ADR跌超4% 費半崩逾6%",
-      "url": "https://news.cnyes.com/news/id/6681027"
+      "title": "輝達加強台灣AI伺服器出口審查！要求仁寶、華碩暫停出貨",
+      "url": "https://news.cnyes.com/news/id/6681442"
+     },
+     {
+      "title": "黃仁勳閉門問訊重點一次看！承認輝達晶片遭走私中國、曾讓手機電腦離身、親自談妥川普25%抽成",
+      "url": "https://news.cnyes.com/news/id/6681473"
      }
     ]
    },
    {
-    "headline": "非農意外爆冷 美元黃金轉向",
-    "summary": "美國非農就業意外減少6000人，美元終止連六升、殖利率回落，黃金逆轉收高。美股同步受挫，輝達大跌近8%、費半崩逾6%，市場重新評估聯準會利率路徑。",
+    "headline": "非農意外爆冷 降息預期升溫",
+    "summary": "美國非農就業意外減少6000人，美元終止連六升、殖利率回落，黃金逆轉收高，輝達卻下殺近8%、費半崩逾6%，顯示就業爆冷正牽動降息預期與風險資產。",
     "theme": "利率／央行",
     "articleCount": 3,
     "articles": [
-     {
-      "title": "〈美股盤後〉非農意外爆冷 輝達下殺近8% 台積電ADR跌超4% 費半崩逾6%",
-      "url": "https://news.cnyes.com/news/id/6681027"
-     },
      {
       "title": "〈貴金屬盤後〉非農意外減少6000人！黃金逆轉收高 美元與殖利率回落助攻反彈",
       "url": "https://news.cnyes.com/news/id/6680982"
      },
      {
+      "title": "〈美股盤後〉非農意外爆冷 輝達下殺近8% 台積電ADR跌超4% 費半崩逾6%",
+      "url": "https://news.cnyes.com/news/id/6681027"
+     },
+     {
       "title": "〈紐約匯市〉美非農意外爆冷 美元終止連六升、週線仍連六紅",
       "url": "https://news.cnyes.com/news/id/6681028"
+     }
+    ]
+   },
+   {
+    "headline": "台積電加碼擴廠 AI需求強勁",
+    "summary": "台積電亞利桑那總投資擴至3650億美元並動土擴廠，蘋果、AMD、博通搶晶圓讓魏哲家直言沒晶圓可分，鴻海11月營收更創同期新高，反映AI需求持續推升台灣供應鏈產能與訂單。",
+    "theme": "AI／半導體",
+    "articleCount": 4,
+    "articles": [
+     {
+      "title": "台積電亞利桑那擴廠動土 魏哲家笑喊「沒晶圓可分了」 蘇姿丰一上台就要貨",
+      "url": "https://news.cnyes.com/news/id/6681103"
+     },
+     {
+      "title": "台積電再加碼千億美元！魏哲家：亞利桑那總投資擴至3650億美元",
+      "url": "https://news.cnyes.com/news/id/6681263"
+     },
+     {
+      "title": "蘋果、AMD、博通搶台積電晶圓！魏哲家急喊設備商加快交貨",
+      "url": "https://news.cnyes.com/news/id/6681420"
+     },
+     {
+      "title": "鴻海11月營收1.26兆元創同期新高年增49% 前11月突破10兆元",
+      "url": "https://news.cnyes.com/news/id/6681535"
      }
     ]
    }
@@ -50,38 +86,38 @@
  },
  "themeStats": [
   {
-   "count30": 92,
-   "count7": 92,
-   "delta": 92,
+   "count30": 104,
+   "count7": 104,
+   "delta": 104,
    "prev7": 0,
    "streakDays": 4,
    "theme": "AI／半導體",
    "trend": "new"
   },
   {
-   "count30": 59,
-   "count7": 59,
-   "delta": 59,
+   "count30": 66,
+   "count7": 66,
+   "delta": 66,
    "prev7": 0,
    "streakDays": 4,
    "theme": "美股科技",
    "trend": "new"
   },
   {
-   "count30": 37,
-   "count7": 37,
-   "delta": 37,
+   "count30": 38,
+   "count7": 38,
+   "delta": 38,
    "prev7": 0,
    "streakDays": 5,
    "theme": "陸港",
    "trend": "new"
   },
   {
-   "count30": 32,
-   "count7": 32,
-   "delta": 32,
+   "count30": 34,
+   "count7": 34,
+   "delta": 34,
    "prev7": 0,
-   "streakDays": 0,
+   "streakDays": 4,
    "theme": "傳產／金融",
    "trend": "new"
   },
@@ -95,21 +131,21 @@
    "trend": "new"
   },
   {
+   "count30": 16,
+   "count7": 16,
+   "delta": 16,
+   "prev7": 0,
+   "streakDays": 4,
+   "theme": "台股法人",
+   "trend": "new"
+  },
+  {
    "count30": 15,
    "count7": 15,
    "delta": 15,
    "prev7": 0,
    "streakDays": 4,
    "theme": "能源／原物料",
-   "trend": "new"
-  },
-  {
-   "count30": 14,
-   "count7": 14,
-   "delta": 14,
-   "prev7": 0,
-   "streakDays": 0,
-   "theme": "台股法人",
    "trend": "new"
   },
   {
@@ -122,11 +158,11 @@
    "trend": "new"
   },
   {
-   "count30": 4,
-   "count7": 4,
-   "delta": 4,
+   "count30": 5,
+   "count7": 5,
+   "delta": 5,
    "prev7": 0,
-   "streakDays": 0,
+   "streakDays": 2,
    "theme": "記憶體",
    "trend": "new"
   }
@@ -134,16 +170,23 @@
  "watchlist": [
   {
    "lastDate": "2026-12-05",
-   "mentions30": 47,
-   "mentions7": 47,
+   "mentions30": 53,
+   "mentions7": 53,
    "name": "輝達",
    "streakDays": 4
   },
   {
    "lastDate": "2026-12-05",
-   "mentions30": 36,
-   "mentions7": 36,
+   "mentions30": 41,
+   "mentions7": 41,
    "name": "黃仁勳",
+   "streakDays": 4
+  },
+  {
+   "lastDate": "2026-12-05",
+   "mentions30": 24,
+   "mentions7": 24,
+   "name": "人工智慧",
    "streakDays": 4
   },
   {
@@ -155,17 +198,17 @@
   },
   {
    "lastDate": "2026-12-05",
-   "mentions30": 21,
-   "mentions7": 21,
+   "mentions30": 22,
+   "mentions7": 22,
    "name": "晶片",
    "streakDays": 4
   },
   {
-   "lastDate": "2026-12-04",
-   "mentions30": 19,
-   "mentions7": 19,
-   "name": "人工智慧",
-   "streakDays": 0
+   "lastDate": "2026-12-05",
+   "mentions30": 21,
+   "mentions7": 21,
+   "name": "川普",
+   "streakDays": 4
   },
   {
    "lastDate": "2026-12-05",
@@ -192,14 +235,14 @@
    "lastDate": "2026-12-05",
    "mentions30": 17,
    "mentions7": 17,
-   "name": "川普",
+   "name": "Fed",
    "streakDays": 4
   },
   {
    "lastDate": "2026-12-05",
-   "mentions30": 17,
-   "mentions7": 17,
-   "name": "Fed",
+   "mentions30": 14,
+   "mentions7": 14,
+   "name": "半導體",
    "streakDays": 4
   },
   {
@@ -208,13 +251,6 @@
    "mentions7": 14,
    "name": "聽證會",
    "streakDays": 4
-  },
-  {
-   "lastDate": "2026-12-04",
-   "mentions30": 13,
-   "mentions7": 13,
-   "name": "半導體",
-   "streakDays": 0
   },
   {
    "lastDate": "2026-12-05",
@@ -231,17 +267,17 @@
    "streakDays": 4
   },
   {
-   "lastDate": "2026-12-03",
+   "lastDate": "2026-12-05",
    "mentions30": 10,
    "mentions7": 10,
-   "name": "巴菲特",
-   "streakDays": 0
+   "name": "黃樂",
+   "streakDays": 4
   }
  ],
  "recentDays": [
   {
-   "articleCount": 13,
-   "axesCount": 2,
+   "articleCount": 33,
+   "axesCount": 3,
    "date": "2026-12-05"
   },
   {
@@ -266,6 +302,234 @@
   }
  ],
  "articles": [
+  {
+   "title": "「我一個字也不信」！共和黨重砲質詢黃仁勳 川普力挺遇考驗",
+   "url": "https://news.cnyes.com/news/id/6681133",
+   "category": "美股雷達",
+   "section": "headline",
+   "themes": [
+    "AI／半導體",
+    "美股科技"
+   ],
+   "summary": "共和黨參議員在聽證會重砲質詢黃仁勳晶片走私與國安疑慮，瑞克茲直言「你說的話，我一個字也不信」。 班克斯、甘迺迪等人要求黃仁勳再度作證；參院也擬傳喚輝達董事會成員，調查恐難迅速收尾。 川普力挺黃仁勳但國會仍擴大追問，白宮持股、捐款與利益衝突也成焦點。",
+   "publishedAt": "2026-12-05T12:30:04.000Z"
+  },
+  {
+   "title": "長鑫科技傳量產32Gb DDR5晶片！搶攻AI伺服器市場、挑戰三星與SK海力士",
+   "url": "https://news.cnyes.com/news/id/6681412",
+   "category": "A股",
+   "section": "headline",
+   "themes": [
+    "記憶體",
+    "AI／半導體"
+   ],
+   "summary": "長鑫科技傳已量產32Gb DDR5 DRAM，採第五代1b製程，從24Gb升級、鎖定AI資料中心伺服器需求。 32Gb單顆約4GB，RDIMM規格32GB至128GB、MRDIMM 128GB至192GB；24Gb良率據報約90%。 長鑫擴大伺服器DRAM布局，與三星、SK海力士競爭升溫。",
+   "publishedAt": "2026-12-05T12:10:05.000Z"
+  },
+  {
+   "title": "福建隧道起火事故 遇難者家屬：大巴司機自行脫身 未通知乘客",
+   "url": "https://news.cnyes.com/news/id/6681630",
+   "category": "大陸政經",
+   "section": "headline",
+   "themes": [
+    "陸港"
+   ],
+   "summary": "沈海高速寧德福鼎段吉坑隧道內發生重型半掛貨車起火事故，已造成26人遇難。 沈海高速寧德福鼎段吉坑隧道內，有車輛著火，發生兩次爆炸聲。 上述大巴車上遇難和獲救乘客具體細節，尚有待官方調查核實。",
+   "publishedAt": "2026-12-05T11:26:56.000Z"
+  },
+  {
+   "title": "特斯拉合併SpaceX恐稀釋股權50%！馬斯克持股33%卻掌握76%投票權",
+   "url": "https://news.cnyes.com/news/id/6681409",
+   "category": "美股雷達",
+   "section": "headline",
+   "themes": [
+    "美股科技"
+   ],
+   "summary": "特斯拉與SpaceX傳出合併計畫，若以全股票交易，SpaceX股東持股恐被稀釋40%至50%。 Kedrosky質疑交易財務合理性；特斯拉估值約1.6兆美元，但2026年前9個月自由現金流僅18.8億美元。 市場估本月宣布合併機率61%，Robyn Denholm稱談判持續進展，但仍可能破局。",
+   "publishedAt": "2026-12-05T11:10:04.000Z"
+  },
+  {
+   "title": "Google、Mozilla將淘汰P-256加密標準！NSA警告AI威脅加劇",
+   "url": "https://news.cnyes.com/news/id/6681489",
+   "category": "美股雷達",
+   "section": "headline",
+   "themes": [
+    "AI／半導體",
+    "美股科技"
+   ],
+   "summary": "Google明年3月15日起，Chrome將對採用P-256憑證的網站顯示整頁警告。 Mozilla也將逐步替換依賴P-256的數位憑證與瀏覽器元件，時程未定。 NSA警告AI新興威脅恐危及現有加密，業界加速轉向後量子密碼學。",
+   "publishedAt": "2026-12-05T10:10:03.000Z"
+  },
+  {
+   "title": "伊朗稱擊落美軍F-16戰機！飛行員獲救、川普：不排除遭擊中",
+   "url": "https://news.cnyes.com/news/id/6681539",
+   "category": "國際政經",
+   "section": "headline",
+   "themes": [
+    "其他"
+   ],
+   "summary": "美軍1架F-16 4日在荷姆茲海峽附近墜毀，CENTCOM證實飛行員彈射後獲救，身體良好，原因仍調查中。 伊朗媒體稱戰機遭伊朗「霍爾達德15型」防空系統鎖定攻擊；美軍尚未證實是否被擊中。 川普稱戰機可能遭擊中也可能故障；《華爾街日報》稱飛行員由Saronic Corsair無人艇救起。",
+   "publishedAt": "2026-12-05T09:10:03.000Z"
+  },
+  {
+   "title": "黃仁勳閉門問訊重點一次看！承認輝達晶片遭走私中國、曾讓手機電腦離身、親自談妥川普25%抽成",
+   "url": "https://news.cnyes.com/news/id/6681473",
+   "category": "美股雷達",
+   "section": "headline",
+   "themes": [
+    "AI／半導體",
+    "美股科技"
+   ],
+   "summary": "黃仁勳閉門問訊逐字稿公開，內容涉及與中國間諜疑雲、黃樂接觸、Megaspeed列黑名單等敏感問題 他承認輝達晶片曾遭走私進中國，並稱美國出口限制催生非法轉運市場，另稱曾與川普協商對中晶片銷售抽成25% 黃仁勳還稱輝達每年評估50至100家投資標的，並預估今年營收可達5000億美元",
+   "publishedAt": "2026-12-05T08:10:05.000Z"
+  },
+  {
+   "title": "鴻海11月營收1.26兆元創同期新高年增49% 前11月突破10兆元",
+   "url": "https://news.cnyes.com/news/id/6681535",
+   "category": "台股新聞",
+   "section": "headline",
+   "themes": [
+    "AI／半導體"
+   ],
+   "summary": "",
+   "publishedAt": "2026-12-05T07:56:13.000Z"
+  },
+  {
+   "title": "黃仁勳揭輝達投資內幕！每年評估50至100家公司、親自參與重大交易",
+   "url": "https://news.cnyes.com/news/id/6681437",
+   "category": "美股雷達",
+   "section": "headline",
+   "themes": [
+    "AI／半導體",
+    "美股科技"
+   ],
+   "summary": "",
+   "publishedAt": "2026-12-05T07:10:06.000Z"
+  },
+  {
+   "title": "囤幣大戶Metaplanet 考慮出售15%比特幣持倉",
+   "url": "https://news.cnyes.com/news/id/6681524",
+   "category": "幣圈",
+   "section": "headline",
+   "themes": [
+    "其他"
+   ],
+   "summary": "日本比特幣儲備公司Metaplanet改寫資本配置規則，首次在政策中明確寫入賣幣條款，囤幣腳步隨之放緩。 Metaplanet目前持有約43,859枚比特幣，據此粗略估算可賣出約6,600枚。 Metaplanet同時撤回2026年底持有10萬枚比特幣的目標，持有21萬枚的長期目標保留。",
+   "publishedAt": "2026-12-05T07:02:58.000Z"
+  },
+  {
+   "title": "美股下周邁入23小時交易時代 亞洲投資者將迎來哪些變化？",
+   "url": "https://news.cnyes.com/news/id/6681426",
+   "category": "美股雷達",
+   "section": "us",
+   "themes": [
+    "美股科技"
+   ],
+   "summary": "全球資本市場即將迎來重要交易制度變革。 自美東時間6日晚間9點，即台灣時間7日上午10點起，那斯達克、紐約證券交易所旗下NYSE Arca等五家美國證券交易所計劃啟動每周五天、每天23小時交易機制。 美股將從目前以美國本土投資者作息為中心的交易模式，進一步向覆蓋全球主要時區的近全天候交易模式轉變。",
+   "publishedAt": "2026-12-05T06:35:22.000Z"
+  },
+  {
+   "title": "黃仁勳安全許可遭撤銷！美能源部長：目前無恢復計畫",
+   "url": "https://news.cnyes.com/news/id/6681258",
+   "category": "美股雷達",
+   "section": "us",
+   "themes": [
+    "AI／半導體",
+    "美股科技"
+   ],
+   "summary": "美國能源部長萊特稱，黃仁勳11月離開輝達時，進入政府實驗室所需安全許可已被撤銷。 萊特表示，能源部目前沒有恢復黃仁勳安全許可的計畫，但未排除未來重新核發。 黃仁勳因婚外情與國安疑慮受質詢，華倫稱他「明顯對國會說謊」，川普則為其辯護。",
+   "publishedAt": "2026-12-05T06:31:08.000Z"
+  },
+  {
+   "title": "蘋果、AMD、博通搶台積電晶圓！魏哲家急喊設備商加快交貨",
+   "url": "https://news.cnyes.com/news/id/6681420",
+   "category": "台股新聞",
+   "section": "tw",
+   "themes": [
+    "AI／半導體"
+   ],
+   "summary": "台積電宣布再加碼投資美國1000億美元，亞利桑那州布局擴至10座晶圓廠、2座先進封裝與1座研發中心。 蘋果、超微、博通、高通高層齊喊缺晶圓，魏哲家稱台積電已無更多晶圓可分配。 魏哲家要求ASML、AMAT、LRCX加快交貨，AI需求推升設備與先進製程擴產壓力。",
+   "publishedAt": "2026-12-05T05:10:07.000Z"
+  },
+  {
+   "title": "輝達加強台灣AI伺服器出口審查！要求仁寶、華碩暫停出貨",
+   "url": "https://news.cnyes.com/news/id/6681442",
+   "category": "台股新聞",
+   "section": "tw",
+   "themes": [
+    "AI／半導體"
+   ],
+   "summary": "輝達要求仁寶、華碩暫停出貨搭載先進晶片的AI伺服器，強化台灣出口合規審查。 美國新出口管制將於2026年11月19日生效，並將遠端存取、馬來西亞、新加坡、巴西納入管制。 若出貨延誤，台灣供應鏈每季恐面臨30億至40億美元營收風險。",
+   "publishedAt": "2026-12-05T04:42:39.000Z"
+  },
+  {
+   "title": "〈熱門股〉安碁資訊周漲逾4成 股價追平歷史前高",
+   "url": "https://news.cnyes.com/news/id/6681351",
+   "category": "台股新聞",
+   "section": "tw",
+   "themes": [
+    "AI／半導體"
+   ],
+   "summary": "安碁資訊前11月合併營收24.67億元，年增13.86%。 公司看好第四季傳統旺季，政府與SI大型專案陸續驗收可望帶動營收。 AI加速攻擊演變，資安防護需求升溫，本周股價大漲46%並追平歷史高點。",
+   "publishedAt": "2026-12-05T04:30:02.000Z"
+  },
+  {
+   "title": "黃仁勳赴美國參議院聽證會、金控法說周、0050換股 本周大事回顧",
+   "url": "https://news.cnyes.com/news/id/6680248",
+   "category": "台股新聞",
+   "section": "tw",
+   "themes": [
+    "AI／半導體",
+    "傳產／金融"
+   ],
+   "summary": "",
+   "publishedAt": "2026-12-05T04:10:03.000Z"
+  },
+  {
+   "title": "雙雄「土洋對決」！第一金獲00878納入強漲逾6% 兆豐金前10月賺贏去年配息看俏",
+   "url": "https://news.cnyes.com/news/id/6679589",
+   "category": "台股新聞",
+   "section": "tw",
+   "themes": [
+    "傳產／金融",
+    "台股法人"
+   ],
+   "summary": "第一金納入00878成分股，11/30至12/3投信狂掃逾19萬張，周五收38元單周漲6.44%。 第一金前三季稅後淨利262.25億元、EPS 1.82元，創同期新高。 兆豐金投信連10日買超、外資調節，周五收47.45元；前十月稅後純益343.31億元、EPS 2.31元，配息擬維持近7成。",
+   "publishedAt": "2026-12-05T02:00:06.000Z"
+  },
+  {
+   "title": "〈熱門股〉聯茂高階CCL產能持續上線衝鋒營收 股價周漲逾4成",
+   "url": "https://news.cnyes.com/news/id/6681370",
+   "category": "台股新聞",
+   "section": "tw",
+   "themes": [
+    "AI／半導體"
+   ],
+   "summary": "",
+   "publishedAt": "2026-12-05T01:57:19.000Z"
+  },
+  {
+   "title": "〈熱門股〉外資連11買！大銀微系統單周飆漲逾35% 法人看旺Q4表現",
+   "url": "https://news.cnyes.com/news/id/6680160",
+   "category": "台股新聞",
+   "section": "tw",
+   "themes": [
+    "台股法人"
+   ],
+   "summary": "",
+   "publishedAt": "2026-12-05T01:20:03.000Z"
+  },
+  {
+   "title": "〈熱門股〉金寶明年新品齊發力看好毛利率表現 周漲逾2成",
+   "url": "https://news.cnyes.com/news/id/6679777",
+   "category": "台股新聞",
+   "section": "tw",
+   "themes": [
+    "其他"
+   ],
+   "summary": "",
+   "publishedAt": "2026-12-05T01:10:04.000Z"
+  },
   {
    "title": "最新！輝達確認延遲提交10-Q季報 揭內控重大缺失、將重查台灣出貨",
    "url": "https://news.cnyes.com/news/id/6681280",
